@@ -1,0 +1,11 @@
+# 안드로이드 빌드 산출물 · 서명 키 (저장소에 올리지 않는다)
+android-app/build/
+android-app/.gradle/
+android-app/app/build/
+android-app/local.properties
+android-app/keystore.properties
+android-app/.signing/
+# 검증 스크린샷
+tools/out/
+.DS_Store
+android-app/app/src/main/assets/

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- adaptive 아이콘 배경색 — icons.py 의 NAVY_BOT 과 같은 값 -->
+    <color name="ic_launcher_background">#0D1C2E</color>
+    <color name="window_bg">#EEF1F6</color>
+</resources>
