@@ -733,6 +733,7 @@ function renderLayers() {
   }
   layers.innerHTML = html;
   if (sheetOpen) document.body.style.overflow = "hidden"; else document.body.style.overflow = "";
+  notifyNativeHome();
 }
 
 function drawSheet() { renderLayers(); }
@@ -1065,7 +1066,21 @@ document.addEventListener("click", e => {
 
 /* ─────────────────────────  ANDROID BACK  ───────────────────────── */
 // 안드로이드 앱의 뒤로가기 — 화면이 있으면 한 단계 되돌리고(진행 중이면 나가기 확인),
-// 홈이면 false 를 돌려 앱을 닫게 한다. 웹 브라우저에서는 쓰이지 않는다.
+// 홈이면 false 를 돌려 앱 쪽이 "한 번 더 누르면 종료됩니다"를 띄우게 한다. 웹 브라우저에서는 쓰이지 않는다.
+function cbtIsHome() {
+  return view === "home" && !modal && !sheetOpen && !(exam && exam.paused);
+}
+window.cbtIsHome = cbtIsHome;
+
+// 화면을 그릴 때마다 홈 여부를 네이티브에 알려 둔다(render·renderLayers에서 호출).
+function notifyNativeHome() {
+  try {
+    if (window.AndroidCBT && typeof window.AndroidCBT.setAtHome === "function") {
+      window.AndroidCBT.setAtHome(cbtIsHome());
+    }
+  } catch (e) {}
+}
+
 window.cbtBack = function () {
   if (modal) { closeModal(); return true; }
   if (sheetOpen) { sheetOpen = false; renderLayers(); return true; }

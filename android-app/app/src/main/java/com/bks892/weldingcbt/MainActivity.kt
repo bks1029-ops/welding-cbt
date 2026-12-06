@@ -9,6 +9,7 @@ import android.graphics.Color
 import android.net.Uri
 import android.os.Build
 import android.os.Bundle
+import android.os.SystemClock
 import android.util.Log
 import android.view.ViewGroup
 import android.webkit.JavascriptInterface
@@ -33,12 +34,19 @@ import androidx.webkit.WebViewAssetLoader
  *   — 문제 1,253문항·그림 137장이 앱 안에 들어 있어 비행기·지하에서도 바로 풀린다.
  * · 저장: localStorage(응시 기록·오답 노트·이어 풀기)가 앱 전용 저장소에 남는다.
  * · 복사: 결과 화면의 「틀린 문제 복사하기」를 네이티브 클립보드로 넘긴다(AndroidCBT.copyText).
- * · 뒤로가기: 웹의 cbtBack() 이 화면을 한 단계 되돌리고, 홈에서만 앱을 닫는다.
+ * · 뒤로가기: 웹의 cbtBack() 이 화면을 한 단계 되돌린다. 홈에서도 바로 끄지 않고
+ *   "한 번 더 누르면 종료됩니다" 안내 뒤 2초 안에 다시 누를 때만 앱을 닫는다.
  */
 class MainActivity : AppCompatActivity() {
 
     private lateinit var container: FrameLayout
     private lateinit var webView: WebView
+
+    /** 웹이 마지막으로 알려온 "지금 홈 화면" 여부. */
+    @Volatile private var atHome = false
+
+    /** 마지막 뒤로가기(종료 안내) 시각 — 이중 종료 판정용. */
+    private var lastBackPressAt = 0L
 
     @SuppressLint("SetJavaScriptEnabled")
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -108,16 +116,53 @@ class MainActivity : AppCompatActivity() {
         webView.loadUrl(ENTRY_URL)
 
         // 휴대폰 뒤로가기 — 웹 화면이 한 단계 되돌아갈 수 있으면 그쪽이 먼저다.
+        // 이 콜백은 끝까지 살려 둔다(isEnabled=false 로 껐다 켜지 않는다). 예전처럼 껐다가
+        // onBackPressedDispatcher.onBackPressed() 로 넘기면 targetSdk 36 · 예측 뒤로가기에서
+        // 콜백이 없는 것으로 처리돼 앱이 곧바로 꺼졌다.
         onBackPressedDispatcher.addCallback(this, object : OnBackPressedCallback(true) {
             override fun handleOnBackPressed() {
+                val now = SystemClock.elapsedRealtime()
+                // 홈이라는 것을 이미 알고 있으면 두 번째 누름을 바로 종료로 처리한다.
+                if (atHome && lastBackPressAt != 0L && now - lastBackPressAt <= EXIT_WINDOW_MS) {
+                    lastBackPressAt = 0L
+                    finish()
+                    return
+                }
                 webView.evaluateJavascript(BACK_JS) { result ->
-                    if (result?.contains("1") != true) {
-                        isEnabled = false
-                        onBackPressedDispatcher.onBackPressed()
+                    // "1" = 웹이 화면을 한 단계 되돌렸다(모달·OMR·일시정지·시험·결과·회차 목록)
+                    if (result?.trim()?.trim('"') == "1") {
+                        lastBackPressAt = 0L
+                        return@evaluateJavascript
+                    }
+                    // "0" = 홈 화면. 바로 finish() 하지 않고 한 번 더 누를 때만 닫는다.
+                    val pressedAt = SystemClock.elapsedRealtime()
+                    if (lastBackPressAt != 0L && pressedAt - lastBackPressAt <= EXIT_WINDOW_MS) {
+                        lastBackPressAt = 0L
+                        finish()
+                    } else {
+                        lastBackPressAt = pressedAt
+                        Toast.makeText(
+                            this@MainActivity,
+                            getString(R.string.back_again_to_exit),
+                            Toast.LENGTH_SHORT
+                        ).show()
                     }
                 }
             }
         })
+
+        syncHomeState()
+    }
+
+    /** 홈 여부를 웹에서 받아 둔다 — 뒤로가기 판정과 종료 안내 문구에 쓴다. */
+    private fun syncHomeState() {
+        webView.evaluateJavascript(HOME_JS) { atHome = it?.trim()?.trim('"') == "1" }
+    }
+
+    override fun onResume() {
+        super.onResume()
+        lastBackPressAt = 0L   // 앱으로 돌아오면 종료 대기는 처음부터
+        syncHomeState()
     }
 
     /** Android 15+ edge-to-edge 대응 — 상태바·내비바·키보드 높이만큼 여백을 준다. */
@@ -150,6 +195,12 @@ class MainActivity : AppCompatActivity() {
         fun toast(message: String) {
             runOnUiThread { Toast.makeText(this@MainActivity, message, Toast.LENGTH_SHORT).show() }
         }
+
+        /** 웹이 화면을 그릴 때마다 홈 여부를 알려 준다(render/renderLayers). */
+        @JavascriptInterface
+        fun setAtHome(home: Boolean) {
+            atHome = home
+        }
     }
 
     override fun onPause() {
@@ -161,7 +212,14 @@ class MainActivity : AppCompatActivity() {
     companion object {
         private const val TAG = "WeldingCBT"
         private const val ENTRY_URL = "https://appassets.androidplatform.net/assets/www/index.html"
+
+        /** 두 번째 뒤로가기로 앱을 닫는 시간 창(2초). */
+        private const val EXIT_WINDOW_MS = 2000L
+
         private const val BACK_JS =
             "(function(){try{return (window.cbtBack && window.cbtBack())?'1':'0'}catch(e){return '0'}})()"
+
+        private const val HOME_JS =
+            "(function(){try{return (window.cbtIsHome && window.cbtIsHome())?'1':'0'}catch(e){return '0'}})()"
     }
 }

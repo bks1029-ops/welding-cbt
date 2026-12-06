@@ -44,6 +44,15 @@ def check(name, cond, detail=''):
         print(f'  FAIL {name}' + (f' — {detail}' if detail else ''))
 
 
+
+def shot(page, name, full=True):
+    """스크린샷은 참고용 — 길이가 긴 화면에서 chromium 이 실패해도 검증은 이어 간다."""
+    try:
+        page.screenshot(path=os.path.join(OUT, name), full_page=full)
+    except Exception as e:  # noqa: BLE001
+        print(f'  note 스크린샷 생략({name}) — {str(e).splitlines()[0][:70]}')
+
+
 class Quiet(http.server.SimpleHTTPRequestHandler):
     def log_message(self, *a):
         pass
@@ -110,14 +119,14 @@ def main():
         check('제목', page.title() == '용접기능장 CBT 모의고사', page.title())
         check('홈 모드 버튼 3개', page.locator('[data-act="open-rounds"], [data-act="random"], [data-act="wrong"]').count() == 3)
         check('오답 노트 비어 있으면 비활성', page.locator('[data-act="wrong"]').is_disabled())
-        page.screenshot(path=os.path.join(OUT, 'v1-01-home.png'), full_page=True)
+        shot(page, 'v1-01-home.png')
         page.click('[data-act="open-rounds"]')
         page.wait_for_timeout(250)
         rows = page.locator('[data-act="start-round"]')
         check('회차 행 21개', rows.count() == 21, str(rows.count()))
         check('57회 복원 표시', '복원문제' in page.locator('[data-act="start-round"]').first.inner_text(),
               page.locator('[data-act="start-round"]').first.inner_text().replace('\n', ' '))
-        page.screenshot(path=os.path.join(OUT, 'v1-02-rounds.png'), full_page=True)
+        shot(page, 'v1-02-rounds.png')
 
         print('\nC. 시험 화면 (57회)')
         rows.first.click()
@@ -132,7 +141,7 @@ def main():
         page.click('[data-act="omr"]')
         page.wait_for_timeout(200)
         check('OMR 답안지 60칸', page.locator('[data-act="omr-jump"]').count() == 60, str(page.locator('[data-act="omr-jump"]').count()))
-        page.screenshot(path=os.path.join(OUT, 'v1-03-omr.png'))
+        shot(page, 'v1-03-omr.png', full=False)
         page.click('[data-act="omr-close"]')
         page.wait_for_timeout(200)
 
@@ -142,7 +151,7 @@ def main():
             saveSession(); render();
         }''')
         page.wait_for_timeout(150)
-        page.screenshot(path=os.path.join(OUT, 'v1-04-exam.png'), full_page=True)
+        shot(page, 'v1-04-exam.png')
 
         print('\nD. 제출 · 채점')
         page.click('[data-act="submit"]')
@@ -155,7 +164,7 @@ def main():
         correct = page.evaluate('() => result.correct')
         check('점수 계산', abs(score - correct / 60 * 100) < 0.05, f'{score}점 · {correct}/60')
         check('과목별 막대 6개', page.locator('.subj').count() == 6, str(page.locator('.subj').count()))
-        page.screenshot(path=os.path.join(OUT, 'v1-05-result.png'), full_page=True)
+        shot(page, 'v1-05-result.png')
 
         print('\nE. 틀린 문제 복사')
         wrong_n = page.evaluate('() => result.items.filter(x => !x.ok).length')
@@ -174,7 +183,7 @@ def main():
         check('요청 문장', '설명해 주세요' in clip)
         check('토스트 표시', page.locator('#toast.on').count() == 1 and '복사했습니다' in page.locator('#toast').inner_text(),
               page.locator('#toast').inner_text() if page.locator('#toast').count() else '없음')
-        page.screenshot(path=os.path.join(OUT, 'v1-06-copied.png'), full_page=True)
+        shot(page, 'v1-06-copied.png')
         print('  ── 복사된 내용 미리보기 ──')
         print('\n'.join('  | ' + l for l in clip.split('\n')[:6]))
 
@@ -191,6 +200,29 @@ def main():
         page.wait_for_timeout(250)
         check('홈으로 돌아감', page.locator('[data-act="random"]').count() == 1)
         check('홈에서는 false (앱 종료)', page.evaluate('() => cbtBack()') is False)
+        check('홈 판별 cbtIsHome', page.evaluate('() => window.cbtIsHome()') is True)
+        # 회차 목록 → 뒤로 → 홈
+        page.click('[data-act="open-rounds"]')
+        page.wait_for_timeout(250)
+        check('회차 목록 열림', page.locator('[data-act="start-round"]').count() == 21,
+              str(page.locator('[data-act="start-round"]').count()))
+        check('회차 목록은 홈 아님', page.evaluate('() => window.cbtIsHome()') is False)
+        check('회차 목록에서 한 단계 뒤로 → true', page.evaluate('() => cbtBack()') is True)
+        page.wait_for_timeout(250)
+        check('회차 목록 → 홈', page.locator('[data-act="open-rounds"]').count() == 1)
+        # 시험 중 → 뒤로 → 나가기 확인 모달 → 뒤로 → 모달 닫힘
+        page.click('[data-act="random"]')
+        page.wait_for_timeout(300)
+        check('시험 중 뒤로 → true', page.evaluate('() => cbtBack()') is True)
+        page.wait_for_timeout(200)
+        check('나가기 확인 모달', page.locator('.modal').count() == 1)
+        check('모달에서 뒤로 → true · 닫힘',
+              page.evaluate('() => cbtBack()') is True and page.locator('.modal').count() == 0)
+        check('모달 닫힌 뒤에도 시험 중', page.evaluate('() => view') == 'exam')
+        page.click('[data-act="leave"]')
+        page.wait_for_timeout(200)
+        page.click('[data-act="leave-yes"]')
+        page.wait_for_timeout(250)
         check('오답 노트 활성화', not page.locator('[data-act="wrong"]').is_disabled())
         page.locator('[data-act="wrong"]').click()
         page.wait_for_timeout(250)
@@ -209,14 +241,14 @@ def main():
         check('랜덤은 여러 회차에서', rounds > 5, f'{rounds}개 회차')
         overflow = page.evaluate('() => document.documentElement.scrollWidth - document.documentElement.clientWidth')
         check('가로 넘침 없음', overflow <= 1, f'{overflow}px')
-        page.screenshot(path=os.path.join(OUT, 'v1-07-random-exam.png'))
+        shot(page, 'v1-07-random-exam.png', full=False)
         check('콘솔 오류 없음', len(console_errors) == 0, ' / '.join(console_errors[:3]))
 
         print('\nI. download.html')
         page.goto(BASE + 'download.html', wait_until='load')
         page.wait_for_timeout(300)
         href = page.get_attribute('#apkBtn', 'href')
-        check('APK 링크 경로', href.endswith('downloads/welding-cbt-v1.0.0.apk'), href)
+        check('APK 링크 경로', href.endswith('downloads/welding-cbt-v1.0.1.apk'), href)
         apk_url = href if href.startswith('http') else BASE + href.lstrip('./')
         resp = page.request.get(apk_url)
         check('APK 200 OK', resp.status == 200, str(resp.status))
@@ -224,7 +256,7 @@ def main():
         check('APK 크기 4MB 이상', len(body) > 4 * 1024 * 1024, f'{len(body)/1048576:.1f}MB')
         check('APK zip 서명 블록', body[:2] == b'PK', body[:2].hex())
         check('웹 버튼 → ./', page.get_attribute('#webBtn', 'href') == './', page.get_attribute('#webBtn', 'href'))
-        page.screenshot(path=os.path.join(OUT, 'v1-08-download.png'), full_page=True)
+        shot(page, 'v1-08-download.png')
         page.goto(BASE + 'privacy.html', wait_until='load')
         check('개인정보처리방침 열림', '개인정보처리방침' in page.content())
 

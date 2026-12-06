@@ -11,9 +11,9 @@
 | 저장소 | `bks1029-ops/welding-cbt` (public, `main` → GitHub Pages) |
 | 앱 이름 | **용접기능장 CBT** |
 | 패키지(applicationId) | `com.bks892.weldingcbt` |
-| 버전 | versionCode `1` · versionName `1.0.0` |
+| 버전 | versionCode `2` · versionName `1.0.1` |
 | SDK | minSdk 24 · targetSdk 36 · compileSdk 36 |
-| APK | `downloads/welding-cbt-v1.0.0.apk` (4.8MB · SHA-256 `b3a2cd197cda743fa62b759a0c889705faada2fbf2ca113490a0e1ce9dd344b0`) |
+| APK | `downloads/welding-cbt-v1.0.1.apk` (4.62MB · SHA-256 `8f1ee6aed4bb77fa90e47d43948c324ad872a03b1f17e33f47d10eb06a4f9209`) |
 | 진입 화면 | `https://appassets.androidplatform.net/assets/www/index.html` (WebViewAssetLoader) |
 
 ## 파일
@@ -28,7 +28,8 @@
 | `privacy.html` | 개인정보처리방침 |
 | `favicon.svg` · `icon-*.png` · `manifest.webmanifest` | 아이콘·PWA 매니페스트 |
 | `tools/make_icons.py` | 아이콘 일괄 생성(웹 PNG + 안드로이드 mipmap) |
-| `tools/verify-web.py` | Playwright 검증 — 21회차·1,253문항·오답 복사·콘솔 오류 (`--live` 로 배포본 확인) |
+| `tools/verify-web.py` | Playwright 검증 — 21회차·1,253문항·오답 복사·뒤로가기·콘솔 오류 (`--live` 로 배포본 확인) |
+| `tools/verify-back.py` | 뒤로가기(cbtBack) 집중 검증 — 홈/회차/시험/일시정지/OMR/결과 (`--live` 가능) |
 | `tools/verify-apk-assets.py` | APK 안의 index.html·data.js 가 저장소와 같은지, 앱 브리지로 복사가 넘어가는지 |
 | `android-app/` | 안드로이드 앱 소스(웹 파일을 assets로 복사해 빌드) |
 | `downloads/` | 배포한 APK 보관 |
@@ -39,8 +40,11 @@
   (미니앱 전용이던 `prompt:` 복습 링크는 독립 웹·APK에서 동작하지 않아 이 버튼으로 바꿨다.)
   앱에서는 `AndroidCBT.copyText()` 네이티브 브리지가 받고, 웹에서는 `navigator.clipboard` → `execCommand` 순서로 시도한다.
 * 저장 키(localStorage): `cbt_history`(응시 기록 300건) · `cbt_wrong_ids`(누적 오답) · `cbt_last_wrong`(방금 틀린 문항)
-* 앱 뒤로가기: 웹의 `window.cbtBack()`이 모달 → OMR → 일시정지 → 시험 나가기 확인 → 홈 순으로 되돌리고,
-  홈에서만 앱이 닫힌다.
+* 앱 뒤로가기(v1.0.1): `window.cbtBack()`이 모달 → OMR → 일시정지 → 시험 나가기 확인 → 결과 → 회차 목록 순으로 되돌리고,
+  홈에서는 `cbtIsHome()` 이 `true`가 된다. `renderLayers()`가 그릴 때마다 `AndroidCBT.setAtHome()`으로 네이티브에 알린다.
+* 앱은 홈에서도 바로 끄지 않는다 — `"한 번 더 누르면 종료됩니다"` 안내 뒤 **2초 안에 다시 누를 때만** 종료한다.
+  예측 뒤로가기(Android 13+)가 콜백을 우회하지 않도록 매니페스트에 `android:enableOnBackInvokedCallback="false"`를 둔다.
+  (v1.0.0은 `isEnabled = false` + `onBackPressedDispatcher.onBackPressed()` 로 넘겨 앱이 곧바로 꺼졌다.)
 
 ## 빌드 (안드로이드)
 

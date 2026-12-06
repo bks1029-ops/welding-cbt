@@ -20,7 +20,7 @@ import zipfile
 from playwright.sync_api import sync_playwright
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-APK = sys.argv[1] if len(sys.argv) > 1 else os.path.join(ROOT, 'downloads', 'welding-cbt-v1.0.0.apk')
+APK = sys.argv[1] if len(sys.argv) > 1 else os.path.join(ROOT, 'downloads', 'welding-cbt-v1.0.1.apk')
 PORT = 8793
 
 
@@ -72,12 +72,19 @@ def main():
         pg = ctx.new_page()
         pg.on('console', lambda m: errors.append(m.text) if m.type == 'error' else None)
         pg.on('pageerror', lambda e: errors.append(str(e)))
-        # 앱이 넣는 네이티브 브리지와 같은 모양
-        pg.add_init_script('window.__nativeCopied = null; window.AndroidCBT = { copyText: function(t){ window.__nativeCopied = t; } };')
+        # 앱이 넣는 네이티브 브리지와 같은 모양 (v1.0.1: setAtHome 추가)
+        pg.add_init_script('window.__nativeCopied = null; window.__atHome = null; window.AndroidCBT = { copyText: function(t){ window.__nativeCopied = t; }, setAtHome: function(h){ window.__atHome = h; } };')
         pg.goto(f'http://127.0.0.1:{PORT}/index.html', wait_until='load')
         pg.wait_for_timeout(400)
         check('문항 1,253', pg.evaluate('() => CBT_DATA.questions.length') == 1253)
         check('회차 21', pg.evaluate('() => CBT_DATA.rounds.length') == 21)
+        check('홈 여부를 네이티브에 알림', pg.evaluate('() => window.__atHome') is True, str(pg.evaluate('() => window.__atHome')))
+        pg.click('[data-act="open-rounds"]')
+        pg.wait_for_timeout(200)
+        check('회차 목록에서는 홈 아님을 알림', pg.evaluate('() => window.__atHome') is False, str(pg.evaluate('() => window.__atHome')))
+        check('회차 목록 뒤로 → true', pg.evaluate('() => window.cbtBack()') is True)
+        pg.wait_for_timeout(200)
+        check('홈 복귀 후 다시 알림', pg.evaluate('() => window.__atHome') is True, str(pg.evaluate('() => window.__atHome')))
         pg.click('[data-act="open-rounds"]')
         pg.wait_for_timeout(200)
         pg.locator('[data-act="start-round"]').first.click()
