@@ -13,7 +13,7 @@
 | 패키지(applicationId) | `com.bks892.weldingcbt` |
 | 버전 | versionCode `1` · versionName `1.0.0` |
 | SDK | minSdk 24 · targetSdk 36 · compileSdk 36 |
-| APK | `downloads/welding-cbt-v1.0.0.apk` (4.8MB) |
+| APK | `downloads/welding-cbt-v1.0.0.apk` (4.8MB · SHA-256 `151313dfb9de67960443e3dfb093eb3e3a594d66b5156b44b5e37215a54e3817`) |
 | 진입 화면 | `https://appassets.androidplatform.net/assets/www/index.html` (WebViewAssetLoader) |
 
 ## 파일
@@ -28,7 +28,8 @@
 | `privacy.html` | 개인정보처리방침 |
 | `favicon.svg` · `icon-*.png` · `manifest.webmanifest` | 아이콘·PWA 매니페스트 |
 | `tools/make_icons.py` | 아이콘 일괄 생성(웹 PNG + 안드로이드 mipmap) |
-| `tools/verify-web.py` | Playwright 검증 — 21회차·1,253문항·오답 복사·콘솔 오류 |
+| `tools/verify-web.py` | Playwright 검증 — 21회차·1,253문항·오답 복사·콘솔 오류 (`--live` 로 배포본 확인) |
+| `tools/verify-apk-assets.py` | APK 안의 index.html·data.js 가 저장소와 같은지, 앱 브리지로 복사가 넘어가는지 |
 | `android-app/` | 안드로이드 앱 소스(웹 파일을 assets로 복사해 빌드) |
 | `downloads/` | 배포한 APK 보관 |
 

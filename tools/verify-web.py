@@ -26,7 +26,9 @@ from playwright.sync_api import sync_playwright
 
 PORT = 8791
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-BASE = f'http://127.0.0.1:{PORT}/'
+LIVE = 'https://bks1029-ops.github.io/welding-cbt/'
+IS_LIVE = '--live' in sys.argv
+BASE = LIVE if IS_LIVE else f'http://127.0.0.1:{PORT}/'
 OUT = os.path.join(ROOT, 'tools', 'out')
 
 fails = []
@@ -58,7 +60,8 @@ def serve():
 
 def main():
     os.makedirs(OUT, exist_ok=True)
-    httpd = serve()
+    print(f'대상: {BASE}')
+    httpd = None if IS_LIVE else serve()
     console_errors = []
 
     with sync_playwright() as p:
@@ -214,7 +217,8 @@ def main():
         page.wait_for_timeout(300)
         href = page.get_attribute('#apkBtn', 'href')
         check('APK 링크 경로', href.endswith('downloads/welding-cbt-v1.0.0.apk'), href)
-        resp = page.request.get(BASE + href.lstrip('./'))
+        apk_url = href if href.startswith('http') else BASE + href.lstrip('./')
+        resp = page.request.get(apk_url)
         check('APK 200 OK', resp.status == 200, str(resp.status))
         body = resp.body()
         check('APK 크기 4MB 이상', len(body) > 4 * 1024 * 1024, f'{len(body)/1048576:.1f}MB')
@@ -226,7 +230,8 @@ def main():
 
         browser.close()
 
-    httpd.shutdown()
+    if httpd:
+        httpd.shutdown()
 
     print(f'\n결과: {len(oks)} 통과 / {len(fails)} 실패')
     if fails:
