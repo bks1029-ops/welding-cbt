@@ -848,7 +848,7 @@ function qcHTML(it, mode) {
   const opts = q.choices.map((c, k) => optRowHTML(c, k, it.my, q.ans)).join("");
   const exp = q.exp
     ? `<div class="exp"><span class="k">해설 · 원리</span>${esc(q.exp)}</div>`
-    : `<div class="exp none">공단 공개 기출에는 해설이 없습니다. 아래 <b>틀린 문제 복사하기</b>로 문제를 복사해 원리를 찾아보세요.</div>`;
+    : `<div class="exp none">공단 공개 기출에는 해설이 없습니다.</div>`;
   return `<article class="qcard">
     <div class="qc-head">
       <span class="qc-no mono">${String(q.no).padStart(2, "0")}</span><span class="chip">${esc(q.subject)}</span>
@@ -992,7 +992,7 @@ function copyWrong() {
   const btn = document.querySelector('[data-act="copy-wrong"]');
   copyText(wrongCopyText()).then(ok => {
     if (!ok) { toast("복사하지 못했습니다 — 화면에서 문제를 길게 눌러 직접 복사해 주세요"); return; }
-    toast(`틀린 ${wrong.length}문항을 복사했습니다 · 메모장이나 챗봇에 붙여넣으세요`);
+    toast(`틀린 ${wrong.length}문항을 복사했습니다`);
     if (btn) {
       const b = btn.querySelector(".tx b");
       const before = b ? b.textContent : "";
