@@ -2,8 +2,8 @@
 """웹 버전 검증 — 용접기능장 CBT (GitHub Pages 배포 전 로컬 확인).
 
 검사 항목
- A. 데이터 — 21회차 · 1,253문항 · 그림 137장(문제 34 + 보기 103)이 data: URI로 들어 있나
- B. 홈/회차 목록 — 회차 21개가 모두 보이고, 57회(복원) 표시가 있다
+ A. 데이터 — 31회차 · 1,853문항 · 그림 183장(문제 48 + 보기 135)이 data: URI로 들어 있나
+ B. 홈/회차 목록 — 회차 31개가 모두 보이고, 57·78회(복원) 표시가 있다
  C. 시험 — 57회 시작 시 60문항·60:00 타이머·OMR 답안지, 보기 선택·문항 이동
  D. 제출·채점 — 확인 모달 → 결과 화면(점수·과목별 정답률·틀린 문제 탭)
  E. 오답 복사 — 「틀린 문제 복사하기」 클릭 시 클립보드에 회차·점수·틀린 문항이 들어가고 토스트가 뜬다
@@ -103,16 +103,16 @@ def main():
             exp: CBT_DATA.questions.filter(q => q.exp).length,
             ids: new Set(CBT_DATA.questions.map(q => q.id)).size,
         })''')
-        check('21회차', meta['rounds'] == 21, str(meta['rounds']))
-        check('1,253문항', meta['qs'] == 1253, str(meta['qs']))
+        check('31회차', meta['rounds'] == 31, str(meta['rounds']))
+        check('1,853문항', meta['qs'] == 1853, str(meta['qs']))
         check('문항 ID 중복 없음', meta['ids'] == meta['qs'], f"{meta['ids']}/{meta['qs']}")
         check('정답 번호 1~4', meta['missingAns'] == 0, f"이상 {meta['missingAns']}건")
-        check('문제 그림 문항 34개', meta['figQ'] == 34, str(meta['figQ']))
-        check('보기 그림 103개', meta['choiceImgs'] == 103, str(meta['choiceImgs']))
-        check('그림 137장 모두 data: URI로 내장',
-              meta['figInlined'] + meta['choiceImgInlined'] == 137,
-              f"{meta['figInlined'] + meta['choiceImgInlined']}/137")
-        check('그림 있는 문항 58개', meta['imageQs'] == 58, str(meta['imageQs']))
+        check('문제 그림 문항 48개', meta['figQ'] == 48, str(meta['figQ']))
+        check('보기 그림 135개', meta['choiceImgs'] == 135, str(meta['choiceImgs']))
+        check('그림 183장 모두 data: URI로 내장',
+              meta['figInlined'] + meta['choiceImgInlined'] == 183,
+              f"{meta['figInlined'] + meta['choiceImgInlined']}/183")
+        check('그림 있는 문항 77개', meta['imageQs'] == 77, str(meta['imageQs']))
         check('57회 해설 수록', meta['exp'] == 60, str(meta['exp']))
 
         print('\nB. 홈 / 회차 목록')
@@ -123,13 +123,15 @@ def main():
         page.click('[data-act="open-rounds"]')
         page.wait_for_timeout(250)
         rows = page.locator('[data-act="start-round"]')
-        check('회차 행 21개', rows.count() == 21, str(rows.count()))
-        check('57회 복원 표시', '복원문제' in page.locator('[data-act="start-round"]').first.inner_text(),
+        check('회차 행 31개', rows.count() == 31, str(rows.count()))
+        check('맨 윗줄 78회 복원 표시', '78' in page.locator('[data-act="start-round"]').first.inner_text()
+              and '복원문제' in page.locator('[data-act="start-round"]').first.inner_text(),
               page.locator('[data-act="start-round"]').first.inner_text().replace('\n', ' '))
         shot(page, 'v1-02-rounds.png')
 
         print('\nC. 시험 화면 (57회)')
-        rows.first.click()
+        row57 = page.locator('[data-act="start-round"]').filter(has_text='57회').first
+        row57.click()
         page.wait_for_timeout(300)
         check('문제 수 60', page.evaluate('() => exam.qs.length') == 60)
         clock = page.locator('.clock, .timer').first.inner_text().strip()
@@ -204,7 +206,7 @@ def main():
         # 회차 목록 → 뒤로 → 홈
         page.click('[data-act="open-rounds"]')
         page.wait_for_timeout(250)
-        check('회차 목록 열림', page.locator('[data-act="start-round"]').count() == 21,
+        check('회차 목록 열림', page.locator('[data-act="start-round"]').count() == 31,
               str(page.locator('[data-act="start-round"]').count()))
         check('회차 목록은 홈 아님', page.evaluate('() => window.cbtIsHome()') is False)
         check('회차 목록에서 한 단계 뒤로 → true', page.evaluate('() => cbtBack()') is True)
@@ -244,11 +246,58 @@ def main():
         shot(page, 'v1-07-random-exam.png', full=False)
         check('콘솔 오류 없음', len(console_errors) == 0, ' / '.join(console_errors[:3]))
 
+        print('\nH2. 새 회차(78회) 문제 풀이 · 그림 표시')
+        page.evaluate('() => { localStorage.clear(); sessionStorage.clear(); }')
+        page.goto(BASE + 'index.html', wait_until='load')
+        page.wait_for_timeout(600)
+        page.evaluate('() => { if (typeof exam !== "undefined" && exam) { exam = null; view = "home"; render(); } }')
+        page.wait_for_timeout(200)
+        page.click('[data-act="open-rounds"]')
+        page.wait_for_timeout(250)
+        first = page.locator('[data-act="start-round"]').first
+        check('맨 윗줄이 78회', '78' in first.inner_text(), first.inner_text().replace('\n', ' '))
+        first.click()
+        page.wait_for_timeout(300)
+        check('78회 60문항', page.evaluate('() => exam.qs.length') == 60)
+        check('78회 문항 ID', page.evaluate('() => exam.qs.every(q => q.id.startsWith("78-"))'))
+        page.evaluate('() => go(42)')
+        page.wait_for_timeout(300)
+        fig_ok = page.evaluate('''() => {
+            const im = document.querySelector('.qfig img');
+            return im ? {src: im.src.slice(0, 22), w: im.naturalWidth, h: im.naturalHeight,
+                         shown: im.getBoundingClientRect().width} : null;
+        }''')
+        check('43번 문제 그림 표시', bool(fig_ok) and fig_ok['w'] > 200,
+              (('%dx%d 표시폭 %.0fpx' % (fig_ok['w'], fig_ok['h'], fig_ok['shown'])) if fig_ok else '없음'))
+        check('그림이 data: URI', bool(fig_ok) and fig_ok['src'].startswith('data:image'),
+              fig_ok['src'] if fig_ok else '')
+        page.evaluate('() => go(48)')
+        page.wait_for_timeout(300)
+        opt_imgs = page.evaluate('() => [...document.querySelectorAll(".opt .imgwrap img")].map(i => i.naturalWidth)')
+        check('49번 보기 그림 4개', len(opt_imgs) == 4 and all(w > 100 for w in opt_imgs), str(opt_imgs))
+        page.evaluate('() => { exam.ans = exam.qs.map((q, i) => (i === 42 || i === 44 || i === 48) ? q.ans : 1); render(); }')
+        page.wait_for_timeout(200)
+        page.click('[data-act="submit"]')
+        page.wait_for_timeout(200)
+        page.click('[data-act="do-submit"]')
+        page.wait_for_timeout(400)
+        res = page.evaluate('() => ({score: result.score, correct: result.correct, total: result.total})')
+        check('78회 채점', res['total'] == 60 and abs(res['score'] - res['correct'] / 60 * 100) < 0.05, str(res))
+        fig_ok_n = page.evaluate('() => result.items.filter(x => x.q.fig && x.ok).length')
+        check('그림 문항 정답 반영', fig_ok_n >= 3, '그림 문항 정답 %d개' % fig_ok_n)
+        shot(page, 'v2-02-78-result.png')
+        page.click('[data-act="copy-wrong"]')
+        page.wait_for_timeout(400)
+        clip2 = page.evaluate('() => navigator.clipboard.readText()')
+        check('78회 복사에 78회 표기', '78회' in clip2, clip2.split('\n')[0])
+        page.evaluate('() => cbtBack()')
+        page.wait_for_timeout(250)
+
         print('\nI. download.html')
         page.goto(BASE + 'download.html', wait_until='load')
         page.wait_for_timeout(300)
         href = page.get_attribute('#apkBtn', 'href')
-        check('APK 링크 경로', href.endswith('downloads/welding-cbt-v1.0.1.apk'), href)
+        check('APK 링크 경로', href.endswith('downloads/welding-cbt-v1.0.2.apk'), href)
         apk_url = href if href.startswith('http') else BASE + href.lstrip('./')
         resp = page.request.get(apk_url)
         check('APK 200 OK', resp.status == 200, str(resp.status))

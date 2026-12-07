@@ -1,6 +1,6 @@
 # 용접기능장 CBT — 웹사이트 · 안드로이드 앱
 
-용접기능장 필기 CBT 모의고사. 공단 공개 기출 **21회차 1,253문항**(그림 있는 문항 58개 · 그림 137장)을
+용접기능장 필기 CBT 모의고사. 공단 기출 **31회차 1,853문항**(그림 있는 문항 77개 · 그림 183장)을
 60분 실전 타이머·OMR 답안지·오답 노트와 함께 푸는 정적 웹앱이고, 같은 파일을 안드로이드 앱에
 그대로 담아 오프라인에서도 돌아갑니다.
 
@@ -11,9 +11,9 @@
 | 저장소 | `bks1029-ops/welding-cbt` (public, `main` → GitHub Pages) |
 | 앱 이름 | **용접기능장 CBT** |
 | 패키지(applicationId) | `com.bks892.weldingcbt` |
-| 버전 | versionCode `2` · versionName `1.0.1` |
+| 버전 | versionCode `3` · versionName `1.0.2` |
 | SDK | minSdk 24 · targetSdk 36 · compileSdk 36 |
-| APK | `downloads/welding-cbt-v1.0.1.apk` (4.62MB · SHA-256 `8f1ee6aed4bb77fa90e47d43948c324ad872a03b1f17e33f47d10eb06a4f9209`) |
+| APK | `downloads/welding-cbt-v1.0.2.apk` (6.01MB · SHA-256 `d8f83b6bd4a60332cfdea87a7b54bde62e94d31c6fa11448eed562dc3c359e7a`) |
 | 진입 화면 | `https://appassets.androidplatform.net/assets/www/index.html` (WebViewAssetLoader) |
 
 ## 파일
@@ -28,7 +28,7 @@
 | `privacy.html` | 개인정보처리방침 |
 | `favicon.svg` · `icon-*.png` · `manifest.webmanifest` | 아이콘·PWA 매니페스트 |
 | `tools/make_icons.py` | 아이콘 일괄 생성(웹 PNG + 안드로이드 mipmap) |
-| `tools/verify-web.py` | Playwright 검증 — 21회차·1,253문항·오답 복사·뒤로가기·콘솔 오류 (`--live` 로 배포본 확인) |
+| `tools/verify-web.py` | Playwright 검증 — 31회차·1,853문항·새 회차 그림 표시·오답 복사·뒤로가기·콘솔 오류 (`--live` 로 배포본 확인) |
 | `tools/verify-back.py` | 뒤로가기(cbtBack) 집중 검증 — 홈/회차/시험/일시정지/OMR/결과 (`--live` 가능) |
 | `tools/verify-apk-assets.py` | APK 안의 index.html·data.js 가 저장소와 같은지, 앱 브리지로 복사가 넘어가는지 |
 | `android-app/` | 안드로이드 앱 소스(웹 파일을 assets로 복사해 빌드) |
