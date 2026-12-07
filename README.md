@@ -11,17 +11,21 @@
 | 저장소 | `bks1029-ops/welding-cbt` (public, `main` → GitHub Pages) |
 | 앱 이름 | **용접기능장 CBT** |
 | 패키지(applicationId) | `com.bks892.weldingcbt` |
-| 버전 | versionCode `4` · versionName `1.0.3` |
+| 버전 | versionCode `5` · versionName `1.0.4` |
 | SDK | minSdk 24 · targetSdk 36 · compileSdk 36 |
-| APK | `downloads/welding-cbt-v1.0.3.apk` (6.46MB · SHA-256 `240b621c30df23156ea7489d5a1014304804f28caac3d4eb34c2db6230dbda4b`) |
+| APK | `downloads/welding-cbt-v1.0.4.apk` (6.53MB · SHA-256 `d8d132ed7e51836a9ec609ef4e0e9099f3b4a6ae1e8ab0f510b5eb6787aa8f74`) |
 | 진입 화면 | `https://appassets.androidplatform.net/assets/www/index.html` (WebViewAssetLoader) |
 
 ## 파일
 
 | 경로 | 내용 |
 | --- | --- |
-| `index.html` | 화면 전체(HTML+CSS+JS 한 파일). `data.js`를 `<script>`로 읽는다 |
+| `index.html` | 화면 전체(HTML+CSS+JS 한 파일). `data.js`·`study.js`를 `<script>`로 읽는다 |
 | `data.js` | `questions.json` + 그림 137장(base64) — `pack.py`가 만든다 |
+| `study.js` | 학습실 30주제 원고(원리·함정·기출 ID·빈도) — `tools/build_study.py`가 `questions.json`과 대조해 만든다 |
+| `tools/study_topics.py` | 학습실 30주제 원고(편집용) |
+| `tools/build_study.py` | 원고 검증(문항 ID·빈도) → `study.js` 생성 |
+| `tools/verify-study.py` | 학습실 검증 — 홈 진입·필터·상세·기출 정답·이해 완료·뒤로가기·콘솔·가로 넘침 (`--live` 가능) |
 | `questions.json` | 문항 원본(편집용). 회차를 추가하면 `pack.py`로 `data.js` 재생성 |
 | `pack.py` | `questions.json` → `data.js` (그림 인라인) |
 | `download.html` | 설치 안내 페이지(APK 내려받기·아이폰 웹 안내) |
@@ -38,6 +42,12 @@
 
 ## 웹/앱 공통 동작
 
+* **📖 학습실(v1.0.4)**: 홈의 **학습실 (최근 기출 원리 공부)** 카드로 들어가 30개 주제를 읽는다.
+  과목 필터(전체·용접공학·용접재료·용접설계시공·검사·자동화·공업경영)와 주제 카드의 **최근 N회 출제** 배지가 있고,
+  상세 화면은 **① 핵심 원리(왜 그럴까) → ② 시험 함정·공식 → ③ 최근 기출 2~3문항(보기를 눌러 정답·해설 확인)** 순서다.
+  하단의 **[이해 완료 ✓]** 토글이 `cbt_study_done`(주제 id → 시각)에 저장되어 홈·목록의 `완료 N / 30` 진도에 반영되고,
+  **[이 개념 AI한테 더 쉽게 물어보기 (복사)]** 는 원리·기준·공식을 한글 질문으로 클립보드에 넣는다(미니앱은 `prompt:` 링크도 함께).
+  빈도 배지는 `tools/build_study.py`가 최근 11회차(57·59·61·64·66·67·69·72·74·75·78회) 660문항을 주제별 정규식으로 훑어 센 실제 회차 수다.
 * 결과 화면의 **틀린 문제 복사하기** — 회차·점수·틀린 문항 번호와 문제 요약을 클립보드에 넣고 토스트로 알린다.
   (미니앱 전용이던 `prompt:` 복습 링크는 독립 웹·APK에서 동작하지 않아 이 버튼으로 바꿨다.)
   앱에서는 `AndroidCBT.copyText()` 네이티브 브리지가 받고, 웹에서는 `navigator.clipboard` → `execCommand` 순서로 시도한다.
@@ -50,9 +60,9 @@
   2002~2014년 1,193문항은 문항의 주제·보기·정답을 바탕으로 원리와 정답 이유를 새로 썼다(`tools/exp/*.json`).
 * **AI 질문 복사(v1.0.3)**: 해설을 펼치면 **[AI한테 추가 설명 질문하기 (복사)]** 가 나온다. 회차·번호·과목·문제·보기·내 답·정답·해설·요청 문장을 클립보드에 넣고
   `복사됐어요! 피클 채팅창에 붙여넣기 하세요` 토스트를 띄운다. 미니앱 빌드(`MINI_APP = true`)에서는 같은 화면에 `prompt:` 링크도 함께 붙는다.
-* 저장 키(localStorage): `cbt_history`(응시 기록 300건 · 회차별 `wrongIds`·`lastAnswers` 포함) · `cbt_wrong_ids`(누적 오답) · `cbt_last_wrong`(방금 틀린 문항)
+* 저장 키(localStorage): `cbt_history`(응시 기록 300건 · 회차별 `wrongIds`·`lastAnswers` 포함) · `cbt_wrong_ids`(누적 오답) · `cbt_last_wrong`(방금 틀린 문항) · `cbt_study_done`(학습실 이해 완료)
 * 앱 뒤로가기(v1.0.1): `window.cbtBack()`이 모달 → OMR → 일시정지 → 시험 나가기 확인 → 결과 → 회차 목록 순으로 되돌리고,
-  홈에서는 `cbtIsHome()` 이 `true`가 된다. `renderLayers()`가 그릴 때마다 `AndroidCBT.setAtHome()`으로 네이티브에 알린다.
+  학습실은 **상세 → 목록 → 홈** 순으로 되돌린다. 홈에서는 `cbtIsHome()` 이 `true`가 된다. `renderLayers()`가 그릴 때마다 `AndroidCBT.setAtHome()`으로 네이티브에 알린다.
 * 앱은 홈에서도 바로 끄지 않는다 — `"한 번 더 누르면 종료됩니다"` 안내 뒤 **2초 안에 다시 누를 때만** 종료한다.
   예측 뒤로가기(Android 13+)가 콜백을 우회하지 않도록 매니페스트에 `android:enableOnBackInvokedCallback="false"`를 둔다.
   (v1.0.0은 `isEnabled = false` + `onBackPressedDispatcher.onBackPressed()` 로 넘겨 앱이 곧바로 꺼졌다.)
@@ -67,7 +77,7 @@ cd projects/welding-cbt/android-app
 /workspace/.cache/android-build/gradle-8.4/bin/gradle assembleRelease --no-daemon
 ```
 
-* `preBuild`의 `syncWebAssets`가 `projects/welding-cbt/`의 `index.html · data.js · 아이콘 · 매니페스트`를
+* `preBuild`의 `syncWebAssets`가 `projects/welding-cbt/`의 `index.html · data.js · study.js · 아이콘 · 매니페스트`를
   `app/src/main/assets/www/`로 복사한다. **웹을 고치고 다시 빌드하면 앱에도 그대로 반영**된다.
 * 산출물: `app/build/outputs/apk/release/app-release.apk`
 
@@ -82,7 +92,8 @@ cd projects/welding-cbt/android-app
 
 1. `questions.json`의 `questions` 배열에 문항 추가 (`rounds`에도 회차 추가)
 2. `python3 pack.py` → `data.js` 재생성 (그림은 `../welding-cbt/fig/`, 앱 폴더 안 `fig/`)
-3. 웹: `git commit && git push` / 앱: `versionCode`+1, `versionName` 올려 다시 빌드
+3. 학습실 원고를 고쳤으면 `python3 tools/build_study.py` → `study.js` 재생성
+4. 웹: `git commit && git push` / 앱: `versionCode`+1, `versionName` 올려 다시 빌드
 
 ## 데이터 출처와 검증
 

@@ -9,3 +9,7 @@ android-app/.signing/
 tools/out/
 .DS_Store
 android-app/app/src/main/assets/
+
+# 파이썬 캐시
+tools/__pycache__/
+__pycache__/

@@ -12,7 +12,7 @@
  H. 이전 버전 기록(wrongIds 없음) — 안내 문구 + 전체 풀기
  I. 뒤로가기(cbtBack) — review→rounds→home
  J. 콘솔 오류 0 · 가로 넘침 0
- K. download.html — APK v1.0.3 링크 200·크기
+ K. download.html — APK v1.0.4 링크 200·크기
 
 로컬: python3 tools/verify-v103.py      배포본: python3 tools/verify-v103.py --live
 """
@@ -245,14 +245,14 @@ def main():
         page.goto(BASE + 'download.html', wait_until='load')
         page.wait_for_timeout(300)
         href = page.get_attribute('#apkBtn', 'href')
-        check('APK 링크 v1.0.3', href.endswith('downloads/welding-cbt-v1.0.3.apk'), href)
+        check('APK 링크 v1.0.4', href.endswith('downloads/welding-cbt-v1.0.4.apk'), href)
         apk_url = href if href.startswith('http') else BASE + href.lstrip('./')
         resp = page.request.get(apk_url)
         size = len(resp.body()) if resp.status == 200 else 0
         check('APK 200 OK', resp.status == 200, str(resp.status))
         check('APK 6MB 이상', size > 6 * 1024 * 1024, f'{size / 1048576:.2f}MB')
         check('웹 버튼 → ./', page.get_attribute('#webBtn', 'href') == './')
-        check('버전 표기 v1.0.3', 'v1.0.3' in page.content())
+        check('버전 표기 v1.0.4', 'v1.0.4' in page.content())
         shot(page, 'v3-05-download.png')
 
         browser.close()

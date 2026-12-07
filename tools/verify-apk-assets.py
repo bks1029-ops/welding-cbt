@@ -20,7 +20,7 @@ import zipfile
 from playwright.sync_api import sync_playwright
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-APK = sys.argv[1] if len(sys.argv) > 1 else os.path.join(ROOT, 'downloads', 'welding-cbt-v1.0.3.apk')
+APK = sys.argv[1] if len(sys.argv) > 1 else os.path.join(ROOT, 'downloads', 'welding-cbt-v1.0.4.apk')
 PORT = 8793
 
 
@@ -45,14 +45,17 @@ def main():
     tmp = tempfile.mkdtemp(prefix='cbt-apk-')
     with zipfile.ZipFile(APK) as z:
         names = z.namelist()
-        for need in ('assets/www/index.html', 'assets/www/data.js'):
+        for need in ('assets/www/index.html', 'assets/www/data.js', 'assets/www/study.js'):
             check(f'{need} 포함', need in names)
         z.extract('assets/www/index.html', tmp)
         z.extract('assets/www/data.js', tmp)
+        z.extract('assets/www/study.js', tmp)
         check('앱에 든 index.html == 저장소 index.html',
               sha(os.path.join(tmp, 'assets/www/index.html')) == sha(os.path.join(ROOT, 'index.html')))
         check('앱에 든 data.js == 저장소 data.js',
               sha(os.path.join(tmp, 'assets/www/data.js')) == sha(os.path.join(ROOT, 'data.js')))
+        check('앱에 든 study.js == 저장소 study.js',
+              sha(os.path.join(tmp, 'assets/www/study.js')) == sha(os.path.join(ROOT, 'study.js')))
     # v2/v3 서명은 zip 안이 아니라 파일 끝의 APK Signing Block 에 들어간다
     with open(APK, 'rb') as f:
         blob = f.read()
@@ -78,7 +81,20 @@ def main():
         pg.wait_for_timeout(400)
         check('문항 1,853', pg.evaluate('() => CBT_DATA.questions.length') == 1853)
         check('회차 31', pg.evaluate('() => CBT_DATA.rounds.length') == 31)
+        check('학습실 30주제', pg.evaluate('() => CBT_STUDY.topics.length') == 30)
         check('홈 여부를 네이티브에 알림', pg.evaluate('() => window.__atHome') is True, str(pg.evaluate('() => window.__atHome')))
+        pg.click('[data-act="study-open"]')
+        pg.wait_for_timeout(200)
+        check('학습실 목록 30행', pg.locator('.srow').count() == 30)
+        check('학습실에서는 홈 아님을 알림', pg.evaluate('() => window.__atHome') is False, str(pg.evaluate('() => window.__atHome')))
+        pg.locator('.srow').first.click()
+        pg.wait_for_timeout(150)
+        check('학습실 상세 열림', pg.locator('.sd-k').count() == 3)
+        check('학습실 상세 뒤로 → 목록', pg.evaluate('() => window.cbtBack()') is True)
+        pg.wait_for_timeout(150)
+        check('학습실 목록 뒤로 → 홈', pg.evaluate('() => window.cbtBack()') is True)
+        pg.wait_for_timeout(150)
+        check('학습실에서 홈 복귀 후 알림', pg.evaluate('() => window.__atHome') is True, str(pg.evaluate('() => window.__atHome')))
         pg.click('[data-act="open-rounds"]')
         pg.wait_for_timeout(200)
         check('회차 목록에서는 홈 아님을 알림', pg.evaluate('() => window.__atHome') is False, str(pg.evaluate('() => window.__atHome')))

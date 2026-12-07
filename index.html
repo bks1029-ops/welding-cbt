@@ -37,6 +37,9 @@
   --bad:#b3261e;
   --bad-soft:#fbe7e5;
   --warn:#9a5f0c;
+  --book:#8a5a13;
+  --book-2:#c98a2b;
+  --book-soft:#fdf3df;
   --dot:rgba(47,111,159,.13);
   --shadow:0 1px 2px rgba(15,35,56,.05),0 10px 28px -20px rgba(15,35,56,.45);
   --r:16px;
@@ -61,6 +64,9 @@
     --bad:#ff928a;
     --bad-soft:#2b1512;
     --warn:#e0a94a;
+    --book:#e0b264;
+    --book-2:#f0c987;
+    --book-soft:#2a2013;
     --dot:rgba(111,169,216,.10);
     --shadow:0 1px 2px rgba(0,0,0,.4),0 12px 30px -22px rgba(0,0,0,.9);
   }
@@ -412,6 +418,98 @@ img{max-width:100%;height:auto}
 .result-actions{display:flex;gap:8px;margin-top:16px}
 .result-actions .btn{height:48px}
 
+/* ── 학습실 ─────────────────────────────────────────── */
+.study-card{
+  display:flex;align-items:center;gap:13px;width:100%;text-align:left;margin-top:14px;
+  border-radius:18px;padding:16px 15px;color:#fff;position:relative;overflow:hidden;
+  background:linear-gradient(150deg,#2c2110 0%,#3d2c12 55%,#66481a 100%);
+  box-shadow:0 1px 2px rgba(15,35,56,.08),0 16px 34px -24px rgba(80,55,15,.9);
+}
+.study-card:active{transform:scale(.992)}
+.study-card::after{content:"";position:absolute;inset:0;pointer-events:none;
+  background:radial-gradient(120% 90% at 100% 0%,rgba(255,214,140,.18),transparent 62%)}
+.study-card .ic{flex:0 0 auto;width:44px;height:44px;border-radius:13px;display:grid;place-items:center;
+  font-size:22px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.14);position:relative;z-index:1}
+.study-card .body{flex:1 1 auto;min-width:0;position:relative;z-index:1}
+.study-card .t{font-size:16.5px;font-weight:800;letter-spacing:-.01em;display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+.study-card .t .tag{font-size:10px;font-weight:800;letter-spacing:.02em;color:#3a2a10;background:#f0c987;border-radius:999px;padding:2px 7px}
+.study-card .s{display:block;font-size:11.8px;color:#e8d5ae;margin-top:3px;line-height:1.45}
+.study-card .study-bar{display:block;height:6px;border-radius:99px;background:rgba(255,255,255,.16);margin:9px 0 5px;overflow:hidden}
+.study-card .study-bar i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,#f2c46a,#ffe9bb);transition:width .25s ease}
+.study-card .cnt{display:block;font-size:11px;color:#f0d9ab;font-weight:700}
+.study-card .go{flex:0 0 auto;font-size:20px;color:#e8d5ae;position:relative;z-index:1}
+
+.sfilter{display:flex;gap:6px;overflow-x:auto;padding:2px 1px 8px;margin:2px -1px 8px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.sfilter::-webkit-scrollbar{display:none}
+.sfilter button{flex:0 0 auto;font-size:12.5px;font-weight:700;padding:8px 13px;border-radius:999px;background:var(--paper);border:1px solid var(--line);color:var(--muted);white-space:nowrap}
+.sfilter button.on{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.slist{display:flex;flex-direction:column;gap:8px}
+.srow{display:flex;align-items:flex-start;gap:11px;width:100%;text-align:left;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:12px 13px;box-shadow:var(--shadow)}
+.srow:active{border-color:var(--book-2)}
+.srow .em{flex:0 0 auto;width:38px;height:38px;border-radius:11px;display:grid;place-items:center;font-size:18px;background:var(--book-soft);border:1px solid color-mix(in srgb,var(--book) 18%,transparent)}
+.srow .mid{flex:1 1 auto;min-width:0}
+.srow .tt{display:block;font-size:14.5px;font-weight:700;line-height:1.36;letter-spacing:-.01em;overflow-wrap:anywhere}
+.srow .ld{display:block;font-size:11.5px;color:var(--muted);margin-top:3px;line-height:1.45;overflow-wrap:anywhere}
+.srow .meta{display:flex;gap:5px;flex-wrap:wrap;margin-top:7px}
+.srow .fpill{font-size:10px;font-weight:800;letter-spacing:.01em;color:var(--book);background:var(--book-soft);border-radius:999px;padding:2px 7px;white-space:nowrap}
+.srow .gpill{font-size:10px;font-weight:700;color:var(--muted);background:var(--paper-2);border:1px solid var(--line);border-radius:999px;padding:2px 7px;white-space:nowrap}
+.srow .done-pill{font-size:10px;font-weight:800;color:var(--ok);background:var(--ok-soft);border-radius:999px;padding:2px 7px;white-space:nowrap}
+.srow .ck{flex:0 0 auto;color:var(--line-2);font-size:16px;line-height:1.5;padding-left:1px}
+.srow.done .ck{color:var(--ok);font-weight:800}
+
+.sd-head{margin:2px 1px 0;display:flex;gap:11px;align-items:flex-start}
+.sd-head .em{flex:0 0 auto;width:42px;height:42px;border-radius:12px;display:grid;place-items:center;font-size:21px;background:var(--book-soft);border:1px solid color-mix(in srgb,var(--book) 20%,transparent);margin-top:2px}
+.sd-head .ht{flex:1 1 auto;min-width:0}
+.sd-head h2{font-size:20.5px;line-height:1.32;font-weight:800;letter-spacing:-.02em;margin:0 0 4px;overflow-wrap:anywhere}
+.sd-lead{font-size:13px;color:var(--muted);line-height:1.55;margin:0 0 2px}
+.sd-why,.sd-box{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:14px 14px 15px;margin-top:12px;box-shadow:var(--shadow)}
+.sd-k{display:flex;align-items:center;gap:7px;font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--book);margin-bottom:10px}
+.sd-k .no{flex:0 0 auto;width:20px;height:20px;border-radius:50%;display:grid;place-items:center;font-size:10.5px;color:#fff;background:var(--book);letter-spacing:0}
+.sd-k .sub{font-size:10.5px;font-weight:600;letter-spacing:0;text-transform:none;color:var(--muted)}
+.sd-why p{font-size:14.3px;line-height:1.78;color:var(--ink-2);margin:0 0 10px;overflow-wrap:anywhere}
+.sd-why p:last-child{margin-bottom:0}
+.sd-why b{color:var(--ink);font-weight:700}
+.pt{display:flex;gap:9px;padding:7px 0;border-top:1px dashed var(--line);font-size:13.2px;line-height:1.55}
+.pt:first-of-type{border-top:0;padding-top:1px}
+.pt .k{flex:0 0 88px;font-weight:700;color:var(--ink);overflow-wrap:anywhere}
+.pt .v{flex:1 1 auto;min-width:0;color:var(--ink-2);overflow-wrap:anywhere}
+.fbox{margin-top:10px;background:var(--book-soft);border:1px solid color-mix(in srgb,var(--book) 24%,transparent);border-radius:11px;padding:10px 12px;font-size:13px;line-height:1.6;color:var(--ink)}
+.fbox .fk{display:block;font-size:9.5px;font-weight:800;letter-spacing:.1em;color:var(--book);margin-bottom:3px}
+.fbox .fx{display:block;font-size:11.8px;color:var(--ink-2);margin-top:5px;line-height:1.55}
+.traps{list-style:none;margin:11px 0 0;padding:0}
+.traps li{position:relative;padding:5px 0 5px 19px;font-size:13px;line-height:1.62;color:var(--ink-2);overflow-wrap:anywhere}
+.traps li::before{content:"⚠";position:absolute;left:0;top:5px;font-size:10.5px;color:var(--warn)}
+.traps b{color:var(--ink)}
+
+.sq{background:var(--paper-2);border:1px solid var(--line);border-radius:13px;padding:12px 12px 11px;margin-top:10px}
+.sq:first-of-type{margin-top:0}
+.sq-head{display:flex;align-items:center;gap:7px;margin-bottom:6px;flex-wrap:wrap}
+.sq-round{font-size:10.5px;font-weight:800;color:#fff;background:var(--navy-2);border-radius:6px;padding:2px 7px;white-space:nowrap}
+.sq-head .topic{font-size:10.5px;color:var(--muted)}
+.sq-q{font-size:13.8px;line-height:1.62;color:var(--ink);overflow-wrap:anywhere}
+.sq-qfig img{display:block;max-width:100%;margin:9px auto 2px;background:#fff;border:1px solid var(--line);border-radius:9px;padding:5px}
+.sq-opts{display:flex;flex-direction:column;gap:6px;margin-top:9px}
+.sq-opt{display:flex;align-items:flex-start;gap:8px;width:100%;text-align:left;border:1.5px solid var(--line);background:var(--paper);border-radius:10px;padding:8px 9px;font-size:13px;line-height:1.5;transition:border-color .12s ease,background .12s ease,opacity .12s ease}
+.sq-opt .b{flex:0 0 auto;width:21px;height:21px;border-radius:50%;border:1px solid var(--line-2);display:grid;place-items:center;font-size:11px;color:var(--ink-2);background:var(--paper-2)}
+.sq-opt img{display:block;max-width:100%;max-height:150px;margin-top:4px;background:#fff;border-radius:6px;padding:3px;border:1px solid var(--line)}
+.sq-opt.right{border-color:var(--ok);background:var(--ok-soft)}
+.sq-opt.right .b{background:var(--ok);border-color:var(--ok);color:#fff}
+.sq-opt.wrong{border-color:var(--bad);background:var(--bad-soft)}
+.sq-opt.wrong .b{background:var(--bad);border-color:var(--bad);color:#fff}
+.sq-opt.dim{opacity:.55}
+.sq-reveal{display:block;width:100%;margin-top:9px;padding:9px;border-radius:10px;border:1px dashed var(--line-2);background:var(--paper);font-size:12.5px;font-weight:700;color:var(--steel)}
+.sq-exp{margin-top:10px;border-top:1px dashed var(--line);padding-top:9px;font-size:12.8px;line-height:1.68;color:var(--ink-2);overflow-wrap:anywhere}
+.sq-exp .ansline{font-size:12.5px;font-weight:800;color:var(--ok);margin-bottom:4px}
+.sq-exp[hidden]{display:none}
+
+.sd-actions{margin-top:16px;display:flex;flex-direction:column;gap:8px}
+.donebtn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;height:52px;border-radius:14px;border:1.5px solid var(--line-2);background:var(--paper);font-size:15px;font-weight:800;color:var(--ink-2)}
+.donebtn:active{transform:scale(.995)}
+.donebtn.on{background:var(--ok-soft);border-color:var(--ok);color:var(--ok)}
+.sd-nav{display:flex;gap:8px;margin-top:10px}
+.sd-nav .btn{height:46px;font-size:13.5px}
+.sd-note{font-size:11px;color:var(--muted);line-height:1.55;margin:10px 3px 0;text-align:center}
+
 .foot{margin:24px 4px 0;font-size:11.5px;color:var(--muted);line-height:1.65}
 .foot b{color:var(--ink-2);font-weight:700}
 .foot .badgei{display:inline-block;border:1px solid var(--line);border-radius:6px;padding:0 5px;margin-right:4px;font-size:10.5px}
@@ -421,6 +519,7 @@ img{max-width:100%;height:auto}
 <div id="app"></div>
 <div id="layers"></div>   <!-- OMR sheet / pause / modal -->
 <script src="data.js"></script>
+<script src="study.js"></script>
 <script>
 "use strict";
 /* ══════════════════════════════════════════════════════
@@ -428,10 +527,11 @@ img{max-width:100%;height:auto}
    data: data.js (window.CBT_DATA) ← questions.json
    ══════════════════════════════════════════════════════ */
 const D = window.CBT_DATA;
+const SD = window.CBT_STUDY || { topics: [], groups: [["all", "전체"]] };
 const ALL = D.questions;
 const BY_ID = new Map(ALL.map(q => [q.id, q]));
 const SUBJECTS = D.meta.subjects;
-const K = { hist: "cbt_history", wrong: "cbt_wrong_ids", last: "cbt_last_wrong" };
+const K = { hist: "cbt_history", wrong: "cbt_wrong_ids", last: "cbt_last_wrong", study: "cbt_study_done" };
 const CIRC = ["①", "②", "③", "④"];
 
 function read(k, fb) { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : fb; } catch (e) { return fb; } }
@@ -456,6 +556,12 @@ let timerId = null;
 let sheetOpen = false;
 let modal = null;       // {title, body, klass, actions:[{label,act,primary,round}]}
 let review = null;      // {round, title, score, items:[{q,my,ok}]}  회차 오답만 보기
+
+/* ── 학습실 상태 (화면 전환용, 저장하지 않음) ── */
+let studyFilter = "all";   // all | 공학 | 재료 | 설계 | 검사 | 경영
+let studyId = null;        // 열린 주제 id
+const studyPicked = {};    // qid -> 고른 보기 index(0~3)
+const studyShown = {};     // qid -> 해설만 펼침
 
 /* ── in-progress exam survives a reload (per device only) ── */
 const SK = "cbt_session";
@@ -493,6 +599,16 @@ function restoreSession() {
 /* ─────────────────────────  HOME  ───────────────────────── */
 function history() { return read(K.hist, []); }
 function wrongIds() { const w = read(K.wrong, {}); return Object.keys(w).filter(id => BY_ID.has(id)); }
+
+/* ── 학습실 저장·계산 ───────────────────────────────── */
+function studyDoneMap() { const v = read(K.study, {}); return v && typeof v === "object" && !Array.isArray(v) ? v : {}; }
+function studyDoneCount() { const d = studyDoneMap(); return SD.topics.filter(t => d[t.id]).length; }
+function studyTopic(id) { return SD.topics.find(t => t.id === id) || null; }
+function studyNextOf(id, step) {
+  const i = SD.topics.findIndex(t => t.id === id);
+  if (i < 0) return null;
+  return SD.topics[i + step] || null;
+}
 
 function homeHTML() {
   const h = history();
@@ -532,8 +648,9 @@ function homeHTML() {
       <span class="d mono">${fmtDate(r.ts)}</span>
     </div>`).join("")}</div>` : ""}
 
-  <div class="section-title"><h2>모의고사 시작</h2><span style="font-size:11.5px;color:var(--muted)">실제 CBT 화면과 같게</span></div>
-  <div class="modes">
+  ${studyCardHTML()}
+
+  <div class="section-title"><h2>모의고사 시작</h2><span style="font-size:11.5px;color:var(--muted)">실제 CBT 화면과 같게</span></div>  <div class="modes">
     <button class="mode" data-act="open-rounds">
       <span class="mode-no mono">01</span>
       <span class="mode-body">
@@ -565,6 +682,181 @@ function homeHTML() {
     원문에서 보기가 복원되지 않은 <b>${D.meta.excluded}문항</b>은 넣지 않았습니다.<br>
     2015년 제57회와 2016~2025년 제59·61·64·66·67·69·72·74·75·78회는 공단 비공개 회차의 <b>복원문제</b>입니다.
   </p>`;
+}
+
+/* ─────────────────────────  학습실  ───────────────────────── */
+function studyCardHTML() {
+  if (!SD.topics.length) return "";
+  const n = studyDoneCount(), m = SD.topics.length;
+  const pct = m ? Math.round(n / m * 100) : 0;
+  return `<button class="study-card" data-act="study-open">
+    <span class="ic">📖</span>
+    <span class="body">
+      <span class="t">학습실 <span class="tag">최근 기출 원리</span></span>
+      <span class="s">외우기 전에 ‘왜 그런지’부터 — ${m}개 주제 · 최근 ${(SD.recentRounds || []).length || 11}회차 기준</span>
+      <span class="study-bar"><i style="width:${pct}%"></i></span>
+      <span class="cnt mono">완료 ${n} / ${m}</span>
+    </span>
+    <span class="go">›</span>
+  </button>`;
+}
+
+function studyHTML() {
+  if (!SD.topics.length) return `<div class="topbar"><button class="back" data-act="home" aria-label="뒤로">‹</button><h2>학습실</h2></div><p class="hint">학습실 데이터를 읽지 못했습니다.</p>`;
+  const done = studyDoneMap();
+  const n = studyDoneCount(), m = SD.topics.length;
+  const list = SD.topics.filter(t => studyFilter === "all" || t.g === studyFilter);
+  const tabs = (SD.groups || [["all", "전체"]]).map(g =>
+    `<button class="${studyFilter === g[0] ? "on" : ""}" data-act="study-filter" data-g="${esc(g[0])}">${esc(g[1])}</button>`).join("");
+  const rows = list.map(t => `
+    <button class="srow${done[t.id] ? " done" : ""}" data-act="study-topic" data-topic="${esc(t.id)}">
+      <span class="em">${t.e || "📖"}</span>
+      <span class="mid">
+        <span class="tt">${esc(t.t)}</span>
+        <span class="ld">${esc(t.lead)}</span>
+        <span class="meta">
+          <span class="fpill">최근 ${t.freq}회 출제</span>
+          <span class="gpill">${esc(t.gl || "")}</span>
+          ${done[t.id] ? `<span class="done-pill">✓ 이해 완료</span>` : ""}
+        </span>
+      </span>
+      <span class="ck">${done[t.id] ? "✓" : "›"}</span>
+    </button>`).join("");
+  return `
+  <div class="topbar">
+    <button class="back" data-act="home" aria-label="뒤로">‹</button>
+    <h2>📖 학습실</h2>
+    <span class="count mono">완료 ${n} / ${m}</span>
+  </div>
+  <p class="hint">최근 ${(SD.recentRounds || []).length || 11}회차(57~78회) 기출을 <b>원리 → 함정 → 기출</b> 순서로 묶었습니다. 시험을 풀기 전에 과목별로 훑어보세요.</p>
+  <div class="sfilter">${tabs}</div>
+  <div class="slist">${rows || `<p class="hint" style="margin:12px 2px">이 과목군에는 아직 주제가 없습니다.</p>`}</div>`;
+}
+
+function sQHTML(qid) {
+  const q = BY_ID.get(qid);
+  if (!q) return "";
+  const picked = studyPicked[qid];
+  const shown = !!studyShown[qid] || picked != null;
+  const opts = q.choices.map((c, k) => {
+    let cls = "sq-opt";
+    if (shown) {
+      if (k + 1 === q.ans) cls += " right";
+      else if (picked === k) cls += " wrong";
+      else cls += " dim";
+    }
+    return `<button class="${cls}" data-act="study-pick" data-qid="${esc(qid)}" data-idx="${k}">
+      <span class="b">${CIRC[k]}</span>
+      <span style="flex:1 1 auto;min-width:0">${c.t ? esc(c.t) : ""}${c.img ? `<img src="${esc(c.img)}" alt="보기 ${CIRC[k]} 그림">` : ""}</span>
+    </button>`;
+  }).join("");
+  const ansTxt = lblOf(q, q.ans - 1);
+  return `<div class="sq" data-sq="${esc(qid)}">
+    <div class="sq-head"><span class="sq-round mono">${q.round}회 ${q.no}번</span><span class="topic">${esc(q.subject)} · ${esc(q.topic)}</span></div>
+    <p class="sq-q">${esc(q.q)}</p>
+    ${q.fig ? `<div class="sq-qfig"><img src="${esc(q.fig)}" alt="문제 그림"></div>` : ""}
+    <div class="sq-opts">${opts}</div>
+    ${shown ? "" : `<button class="sq-reveal" data-act="study-reveal" data-qid="${esc(qid)}">정답·해설 보기</button>`}
+    <div class="sq-exp" data-exp="${esc(qid)}"${shown ? "" : " hidden"}>
+      <div class="ansline">정답 ${ansTxt}</div>
+      <div>${esc(q.exp || "이 문항의 해설이 없습니다.")}</div>
+    </div>
+  </div>`;
+}
+
+function studyDetailHTML() {
+  const t = studyTopic(studyId);
+  if (!t) return studyHTML();
+  const i = SD.topics.indexOf(t);
+  const doneMap = studyDoneMap();
+  const done = !!doneMap[t.id];
+  const why = (t.why || []).map(p => `<p>${p}</p>`).join("");
+  const pts = (t.pts || []).map(p => `<div class="pt"><span class="k">${esc(p[0])}</span><span class="v">${esc(p[1])}</span></div>`).join("");
+  const fbox = t.f ? `<div class="fbox"><span class="fk">꼭 외울 공식·기준</span>${esc(t.f)}${t.fx ? `<span class="fx">${esc(t.fx)}</span>` : ""}</div>` : "";
+  const traps = (t.traps || []).map(x => `<li>${x}</li>`).join("");
+  const prev = studyNextOf(t.id, -1), next = studyNextOf(t.id, 1);
+  return `
+  <div class="topbar">
+    <button class="back" data-act="study-list" aria-label="학습실 목록">‹</button>
+    <h2>학습실</h2>
+    <span class="count mono">${i + 1} / ${SD.topics.length}</span>
+  </div>
+  <div class="sd-head">
+    <span class="em">${t.e || "📖"}</span>
+    <div class="ht">
+      <h2>${esc(t.t)}</h2>
+      <p class="sd-lead">${esc(t.lead)} · ${esc(t.gl || "")} · 최근 ${t.freq}회 출제</p>
+    </div>
+  </div>
+
+  <section class="sd-why">
+    <div class="sd-k"><span class="no">1</span>핵심 원리 <span class="sub">— 왜 그럴까?</span></div>
+    ${why}
+  </section>
+
+  <section class="sd-box">
+    <div class="sd-k"><span class="no">2</span>시험 함정 &amp; 기준 <span class="sub">— 여기서 갈립니다</span></div>
+    ${pts}
+    ${fbox}
+    <ul class="traps">${traps}</ul>
+  </section>
+
+  <section class="sd-box">
+    <div class="sd-k"><span class="no">3</span>최근 기출로 확인 <span class="sub">— ${(t.q || []).length}문항</span></div>
+    ${(t.q || []).map(sQHTML).join("")}
+  </section>
+
+  <div class="sd-actions">
+    <button class="donebtn${done ? " on" : ""}" data-act="study-done" data-topic="${esc(t.id)}">${done ? "✓ 이해 완료 (누르면 해제)" : "이해 완료 ✓"}</button>
+    <button class="aibtn" type="button" data-act="study-ai" data-topic="${esc(t.id)}">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M15 5.5A2.5 2.5 0 0 0 12.5 3H5a2 2 0 0 0-2 2v7.5A2.5 2.5 0 0 0 5.5 15"/></svg>
+      <span class="albl">이 개념 AI한테 더 쉽게 물어보기 (복사)</span>
+    </button>
+    ${MINI_APP ? `<a class="aibtn alt" href="prompt:용접기능장 CBT 학습실의 ‘${esc(t.t)}’ 개념을 현장 작업에 비유해서 더 쉽게 설명해 줘">피클 채팅으로 바로 물어보기</a>` : ""}
+  </div>
+  <div class="sd-nav">
+    <button class="btn ghost" data-act="study-step" data-topic="${esc(t.id)}" data-step="-1" ${prev ? "" : "disabled"}>‹ 이전 주제</button>
+    <button class="btn primary" data-act="study-step" data-topic="${esc(t.id)}" data-step="1" ${next ? "" : "disabled"}>다음 주제 ›</button>
+  </div>
+  <p class="sd-note">이해 완료를 누르면 홈의 학습실 진도(완료 ${studyDoneCount()} / ${SD.topics.length})에 반영됩니다.</p>`;
+}
+
+function refreshStudyCard(qid) {
+  const card = document.querySelector('[data-sq="' + qid + '"]');
+  if (!card) return;
+  const wrap = document.createElement("div");
+  wrap.innerHTML = sQHTML(qid);
+  card.replaceWith(wrap.firstElementChild);
+}
+
+function studyAskText(t) {
+  const plain = s => String(s || "").replace(/<[^>]+>/g, "").replace(/\s+/g, " ").trim();
+  const out = [
+    "[용접기능장 CBT 학습실 질문]",
+    `${t.gl} · ${t.t}`,
+    "",
+    `핵심 원리: ${(t.why || []).map(plain).join(" ")}`,
+    `시험 기준: ${(t.pts || []).map(p => p[0] + " = " + p[1]).join(" / ")}`
+  ];
+  if (t.f) out.push(`공식: ${t.f}`);
+  out.push("", "→ 이 개념이 왜 그런지, 현장 작업 비유와 인과관계로 더 쉽게 설명해 주세요. 헷갈리는 함정도 하나 짚어 주세요.");
+  return out.join("\n");
+}
+
+function askStudyAI(t, el) {
+  const text = studyAskText(t);
+  copyText(text).then(ok => {
+    if (!ok) { toast("복사하지 못했습니다 — 화면의 글을 길게 눌러 직접 복사해 주세요"); return; }
+    toast("복사됐어요! 피클 채팅창에 붙여넣기 하세요");
+    if (MINI_APP) { try { localStorage.setItem("cbt_last_ask", text); } catch (e) {} }
+    if (!el) return;
+    const l = el.querySelector(".albl");
+    if (l) {
+      const before = l.textContent;
+      l.textContent = "질문을 복사했습니다";
+      setTimeout(() => { l.textContent = before; }, 2400);
+    }
+  });
 }
 
 /* ─────────────────────────  ROUNDS  ───────────────────────── */
@@ -1061,6 +1353,8 @@ function render() {
   else if (view === "exam") { app.innerHTML = examHTML(); updateClock(); }
   else if (view === "result") app.innerHTML = resultHTML();
   else if (view === "review") app.innerHTML = reviewHTML();
+  else if (view === "study") app.innerHTML = studyHTML();
+  else if (view === "studyDetail") app.innerHTML = studyDetailHTML();
   renderLayers();
 }
 
@@ -1189,6 +1483,57 @@ function act(a, el) {
       if (view === "result") clearSession();
       view = "home"; clearInterval(timerId); render(); break;
     case "open-rounds": view = "rounds"; render(); break;
+    case "study-open": view = "study"; window.scrollTo(0, 0); render(); break;
+    case "study-list": view = "study"; window.scrollTo(0, 0); render(); break;
+    case "study-filter": studyFilter = el.dataset.g || "all"; render(); break;
+    case "study-topic": {
+      const t = studyTopic(el.dataset.topic);
+      if (!t) break;
+      studyId = t.id;
+      Object.keys(studyPicked).forEach(k => delete studyPicked[k]);
+      Object.keys(studyShown).forEach(k => delete studyShown[k]);
+      view = "studyDetail";
+      window.scrollTo(0, 0);
+      render();
+      break;
+    }
+    case "study-step": {
+      const n = studyNextOf(el.dataset.topic, Number(el.dataset.step));
+      if (!n) break;
+      studyId = n.id;
+      Object.keys(studyPicked).forEach(k => delete studyPicked[k]);
+      Object.keys(studyShown).forEach(k => delete studyShown[k]);
+      view = "studyDetail";
+      window.scrollTo(0, 0);
+      render();
+      break;
+    }
+    case "study-pick": {
+      const qid = el.dataset.qid;
+      studyPicked[qid] = Number(el.dataset.idx);
+      refreshStudyCard(qid);
+      break;
+    }
+    case "study-reveal": {
+      const qid = el.dataset.qid;
+      studyShown[qid] = true;
+      refreshStudyCard(qid);
+      break;
+    }
+    case "study-done": {
+      const id = el.dataset.topic;
+      const m = studyDoneMap();
+      if (m[id]) delete m[id]; else m[id] = Date.now();
+      write(K.study, m);
+      render();
+      if (m[id]) toast("이해 완료로 표시했습니다");
+      break;
+    }
+    case "study-ai": {
+      const t = studyTopic(el.dataset.topic);
+      if (t) askStudyAI(t, el);
+      break;
+    }
     case "start-round": askRound(Number(el.dataset.round)); break;
     case "round-wrong": closeModal(); startRoundWrong(Number(el.dataset.round)); break;
     case "round-full": {
@@ -1297,6 +1642,8 @@ window.cbtBack = function () {
   if (view === "exam") { askLeave(); return true; }
   if (view === "result") { clearSession(); view = "home"; clearInterval(timerId); render(); return true; }
   if (view === "review") { view = "rounds"; render(); return true; }
+  if (view === "studyDetail") { view = "study"; render(); return true; }
+  if (view === "study") { view = "home"; render(); return true; }
   if (view === "rounds") { view = "home"; render(); return true; }
   return false;
 };
