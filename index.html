@@ -375,6 +375,9 @@ img{max-width:100%;height:auto}
 .aibtn:active{transform:scale(.995)}
 .aibtn svg{width:15px;height:15px;flex:0 0 auto}
 .aibtn.alt{background:var(--paper);color:var(--steel);border-color:var(--line-2);text-decoration:none}
+.askraw{margin-top:8px;border:1px solid var(--line);border-radius:11px;background:var(--paper-2);padding:2px 10px}
+.askraw summary{font-size:12px;color:var(--muted);font-weight:700;padding:8px 0;cursor:pointer}
+.askraw pre{margin:0 0 10px;white-space:pre-wrap;word-break:break-word;font:inherit;font-size:12.5px;line-height:1.6;color:var(--ink-2);user-select:text;-webkit-user-select:text}
 .review-top{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:10px}
 .review-score{font-size:12.5px;color:var(--muted)}
 .review-score b{color:var(--ink);font-size:15px}
@@ -963,7 +966,8 @@ function qcHTML(it, mode) {
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M15 5.5A2.5 2.5 0 0 0 12.5 3H5a2 2 0 0 0-2 2v7.5A2.5 2.5 0 0 0 5.5 15"/></svg>
           <span class="albl">AI한테 추가 설명 질문하기 (복사)</span>
         </button>
-        ${MINI_APP ? `<a class="aibtn alt" href="prompt:용접기능장 CBT ${q.round}회 ${q.no}번 문제 해설을 더 쉽게 설명해 줘">피클 채팅으로 바로 물어보기</a>` : ""}
+        ${MINI_APP ? `<a class="aibtn alt" href="prompt:용접기능장 CBT ${q.round}회 ${q.no}번 문제 해설을 더 쉽게 설명해 줘">피클 채팅으로 바로 물어보기</a>
+        <details class="askraw"><summary>질문 원문 보기 (길게 눌러 복사)</summary><pre>${esc(aiAskText(q, it.my))}</pre></details>` : ""}
       </div>
     </div>`;
   return `<article class="qcard">
