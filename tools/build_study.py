@@ -40,7 +40,7 @@ def main():
         key = t["id"]
         assert t["g"] in GROUPS, f"{key}: 잘못된 과목군 {t['g']}"
         pat = re.compile(t["pat"])
-        hits = [q for q in recent if pat.search((q.get("topic") or "") + " " + q["q"])]
+        hits = [q for q in recent if pat.search(q.get("topic") or "")]
         rounds = sorted({q["round"] for q in hits})
         qids = t["q"]
         assert 2 <= len(qids) <= 3, f"{key}: 기출 {len(qids)}개"
