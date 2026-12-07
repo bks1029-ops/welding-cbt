@@ -13,7 +13,7 @@
 | 패키지(applicationId) | `com.bks892.weldingcbt` |
 | 버전 | versionCode `5` · versionName `1.0.4` |
 | SDK | minSdk 24 · targetSdk 36 · compileSdk 36 |
-| APK | `downloads/welding-cbt-v1.0.4.apk` (6.53MB · SHA-256 `d8d132ed7e51836a9ec609ef4e0e9099f3b4a6ae1e8ab0f510b5eb6787aa8f74`) |
+| APK | `downloads/welding-cbt-v1.0.4.apk` (6.53MB · SHA-256 `cf81d5b85f06acbc79802e6c32c9685dc9906511dd4d61f7f5abbe5949ce2cde`) |
 | 진입 화면 | `https://appassets.androidplatform.net/assets/www/index.html` (WebViewAssetLoader) |
 
 ## 파일

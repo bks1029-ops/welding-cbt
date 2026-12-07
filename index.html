@@ -812,7 +812,8 @@ function studyDetailHTML() {
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M15 5.5A2.5 2.5 0 0 0 12.5 3H5a2 2 0 0 0-2 2v7.5A2.5 2.5 0 0 0 5.5 15"/></svg>
       <span class="albl">이 개념 AI한테 더 쉽게 물어보기 (복사)</span>
     </button>
-    ${MINI_APP ? `<a class="aibtn alt" href="prompt:용접기능장 CBT 학습실의 ‘${esc(t.t)}’ 개념을 현장 작업에 비유해서 더 쉽게 설명해 줘">피클 채팅으로 바로 물어보기</a>` : ""}
+    ${MINI_APP ? `<a class="aibtn alt" href="prompt:용접기능장 CBT 학습실의 ‘${esc(t.t)}’ 개념을 현장 작업에 비유해서 더 쉽게 설명해 줘">피클 채팅으로 바로 물어보기</a>
+    <details class="askraw"><summary>질문 원문 보기 (길게 눌러 복사)</summary><pre>${esc(studyAskText(t))}</pre></details>` : ""}
   </div>
   <div class="sd-nav">
     <button class="btn ghost" data-act="study-step" data-topic="${esc(t.id)}" data-step="-1" ${prev ? "" : "disabled"}>‹ 이전 주제</button>
