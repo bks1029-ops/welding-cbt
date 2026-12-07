@@ -444,7 +444,6 @@ const layers = document.getElementById("layers");
 
 const MINI_APP = false; /*__MINI__*/
 const ASK_LINE = "→ 이 문제 원리가 아직 헷갈리는데 더 쉽게 설명해 주세요!";
-const PROMPT_LINK = "prompt:용접기능장 CBT에서 방금 본 문항을 더 쉽게 설명해 줘";
 
 let view = "home";      // home | rounds | exam | result | review
 let exam = null;        // {mode,title,sub,round,qs,ans,i,left,paused,count}
@@ -964,7 +963,7 @@ function qcHTML(it, mode) {
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M15 5.5A2.5 2.5 0 0 0 12.5 3H5a2 2 0 0 0-2 2v7.5A2.5 2.5 0 0 0 5.5 15"/></svg>
           <span class="albl">AI한테 추가 설명 질문하기 (복사)</span>
         </button>
-        ${MINI_APP ? `<a class="aibtn alt" href="${PROMPT_LINK}">피클 채팅으로 바로 보내기</a>` : ""}
+        ${MINI_APP ? `<a class="aibtn alt" href="prompt:용접기능장 CBT ${q.round}회 ${q.no}번 문제 해설을 더 쉽게 설명해 줘">피클 채팅으로 바로 물어보기</a>` : ""}
       </div>
     </div>`;
   return `<article class="qcard">
