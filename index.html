@@ -284,8 +284,13 @@ img{max-width:100%;height:auto}
 .modal h3{font-size:17px;font-weight:800;margin-bottom:6px}
 .modal p{font-size:14px;color:var(--ink-2);line-height:1.55}
 .modal p b{color:var(--ink)}
-.modal-btns{display:flex;gap:8px;margin-top:16px}
+.modal-btns{display:flex;gap:8px;margin-top:16px;flex-wrap:wrap}
 .modal-btns .btn{height:46px;font-size:14.5px}
+.modal-btns.stacked{flex-direction:column}
+.modal-btns.stacked .btn{width:100%;flex:0 0 auto}
+.modal .rstat{display:flex;gap:14px;margin-top:10px;padding:10px 12px;background:var(--paper-2);border:1px solid var(--line);border-radius:11px}
+.modal .rstat div{font-size:11.5px;color:var(--muted)}
+.modal .rstat b{display:block;font-size:16px;color:var(--ink);font-weight:700;margin-top:1px}
 
 /* ── result ──────────────────────────────────────────── */
 .scorecard{
@@ -349,6 +354,32 @@ img{max-width:100%;height:auto}
 .exp .k{font-size:10.5px;font-weight:800;letter-spacing:.1em;color:var(--steel);text-transform:uppercase;display:block;margin-bottom:4px}
 .exp.none{color:var(--muted);font-size:12.5px}
 
+/* ── 해설 보기 토글 · AI 질문 ─────────────────────────── */
+.expbtn{
+  display:flex;align-items:center;gap:8px;width:100%;margin-top:12px;
+  padding:11px 12px;border:1px dashed var(--line-2);border-radius:11px;
+  background:var(--paper-2);font-size:13.5px;font-weight:700;color:var(--steel);
+  transition:border-color .12s ease,background .12s ease;
+}
+.expbtn:active{transform:scale(.995)}
+.expbtn.on{border-style:solid;border-color:var(--steel);background:var(--steel-soft)}
+.expbtn .lbl{flex:1 1 auto;text-align:left}
+.expbtn .arw{flex:0 0 auto;font-size:11px;color:var(--muted);transition:transform .15s ease}
+.expbtn.on .arw{transform:rotate(180deg)}
+.expbody[hidden]{display:none}
+.aibtn{
+  display:flex;align-items:center;justify-content:center;gap:8px;width:100%;margin-top:10px;
+  padding:11px 12px;border-radius:11px;background:var(--navy);color:#fff;
+  font-size:13px;font-weight:700;border:1px solid var(--navy);
+}
+.aibtn:active{transform:scale(.995)}
+.aibtn svg{width:15px;height:15px;flex:0 0 auto}
+.aibtn.alt{background:var(--paper);color:var(--steel);border-color:var(--line-2);text-decoration:none}
+.review-top{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.review-score{font-size:12.5px;color:var(--muted)}
+.review-score b{color:var(--ink);font-size:15px}
+.hint{margin:0 2px 10px;font-size:11.5px;color:var(--muted);line-height:1.5}
+
 .ask{
   display:flex;align-items:center;gap:11px;margin-top:14px;text-decoration:none;
   background:linear-gradient(140deg,var(--navy),var(--navy-2));color:#fff;
@@ -411,13 +442,18 @@ function scoreOf(correct, total) { return Math.round((correct / total) * 1000) /
 const app = document.getElementById("app");
 const layers = document.getElementById("layers");
 
-let view = "home";      // home | rounds | exam | result
+const MINI_APP = false; /*__MINI__*/
+const ASK_LINE = "→ 이 문제 원리가 아직 헷갈리는데 더 쉽게 설명해 주세요!";
+const PROMPT_LINK = "prompt:용접기능장 CBT에서 방금 본 문항을 더 쉽게 설명해 줘";
+
+let view = "home";      // home | rounds | exam | result | review
 let exam = null;        // {mode,title,sub,round,qs,ans,i,left,paused,count}
 let result = null;      // result object
 let rtab = "wrong";     // result tab
 let timerId = null;
 let sheetOpen = false;
-let modal = null;       // {title, body, actions:[{label,act,primary}]}
+let modal = null;       // {title, body, klass, actions:[{label,act,primary,round}]}
+let review = null;      // {round, title, score, items:[{q,my,ok}]}  회차 오답만 보기
 
 /* ── in-progress exam survives a reload (per device only) ── */
 const SK = "cbt_session";
@@ -530,12 +566,22 @@ function homeHTML() {
 }
 
 /* ─────────────────────────  ROUNDS  ───────────────────────── */
+function roundRec(rn) {
+  const recs = history().filter(x => x.mode === "round" && x.round === rn);
+  return recs.length ? recs[recs.length - 1] : null;
+}
+function recWrongIds(rec) {
+  return rec && Array.isArray(rec.wrongIds) ? rec.wrongIds.filter(id => BY_ID.has(id)) : null;
+}
+
 function roundsHTML() {
   const h = history();
   const rows = D.rounds.map(r => {
     const recs = h.filter(x => x.mode === "round" && x.round === r.round);
     const last = recs.length ? recs[recs.length - 1] : null;
     const best = recs.length ? Math.max.apply(null, recs.map(x => x.score)) : null;
+    const wids = recWrongIds(last);
+    const nwTxt = wids ? (wids.length ? ` · 오답 ${wids.length}` : " · 전부 정답") : "";
     let badge = `<span class="badge none">미응시</span>`;
     if (last) badge = `<span class="badge ${last.score >= 60 ? "pass" : "fail"}">최근 ${last.score}점</span>`;
     return `
@@ -543,7 +589,7 @@ function roundsHTML() {
       <span class="rnum"><b class="mono">${r.round}</b><small>회</small></span>
       <span class="rmid">
         <span class="d">${esc(r.date || "2015")}${r.restored ? " · 복원문제" : ""}</span>
-        <span class="n mono">${r.count}문항${best != null ? ` · 최고 ${best}점` : ""}</span>
+        <span class="n mono">${r.count}문항${best != null ? ` · 최고 ${best}점` : ""}${nwTxt}</span>
       </span>
       ${badge}
     </button>`;
@@ -555,6 +601,7 @@ function roundsHTML() {
     <h2>회차별 풀기</h2>
     <span class="count mono">${D.rounds.length}회차</span>
   </div>
+  <p class="hint">푼 회차를 누르면 <b>전체 60문항</b>과 <b>틀린 문항만 보기</b> 중에서 고를 수 있어요.</p>
   <div class="roundlist">${rows}</div>`;
 }
 
@@ -575,6 +622,55 @@ function startRandom() {
   }
   picked.sort((a, b) => SUBJECTS.indexOf(a.subject) - SUBJECTS.indexOf(b.subject));
   openExam({ mode: "random", title: "랜덤 모의고사", sub: "6과목 비율 60문항", round: null, qs: picked, minutes: D.meta.exam_minutes });
+}
+function askRound(rn) {
+  const r = D.rounds.find(x => x.round === rn);
+  if (!r) return;
+  const rec = roundRec(rn);
+  if (!rec) { startRound(r); return; }
+  const wids = recWrongIds(rec);
+  const head = `<strong>${rn}회</strong> · 최근 <strong>${rec.score}점</strong>`;
+  if (!wids) {
+    modal = {
+      title: `${rn}회 · 최근 ${rec.score}점`,
+      body: `${head}<br><br>이전 버전에서 푼 기록이라 오답 목록이 저장되지 않았어요. 한 번 더 풀면 오답만 모아 볼 수 있어요.`,
+      actions: [{ label: "닫기", act: "close" }, { label: "전체 60문항 풀기", act: "round-full", round: rn, primary: true }]
+    };
+    renderLayers(); return;
+  }
+  if (!wids.length) {
+    modal = {
+      title: `${rn}회 · 전부 정답`,
+      body: `${head}<br><br>저장된 오답이 없습니다. 이 회차는 <strong>60문항 모두 맞혔어요</strong>.`,
+      actions: [{ label: "닫기", act: "close" }, { label: "전체 60문항 다시 풀기", act: "round-full", round: rn, primary: true }]
+    };
+    renderLayers(); return;
+  }
+  modal = {
+    title: `${rn}회 · 최근 ${rec.score}점`,
+    body: `<div class="rstat"><div>맞힌 문항<b>${rec.correct != null ? rec.correct : r.count - wids.length} / ${rec.total || r.count}</b></div><div>틀린 문항<b>${wids.length}</b></div></div>
+      <br>어떻게 볼까요? <strong>틀린 문항만 보기</strong>는 해설을 접었다 펼치며 복습할 수 있어요.`,
+    klass: "stacked",
+    actions: [
+      { label: "틀린 문항만 보기", act: "round-wrong", round: rn, primary: true },
+      { label: `전체 ${r.count}문항 풀기`, act: "round-full", round: rn },
+      { label: "닫기", act: "close" }
+    ]
+  };
+  renderLayers();
+}
+function startRoundWrong(rn) {
+  const rec = roundRec(rn);
+  const wids = recWrongIds(rec);
+  if (!rec || !wids || !wids.length) { askRound(rn); return; }
+  const answers = rec.lastAnswers || {};
+  const items = wids.map(id => BY_ID.get(id)).filter(Boolean)
+    .sort((a, b) => a.no - b.no)
+    .map(q => ({ q, my: answers[q.id] == null ? null : answers[q.id], ok: false }));
+  review = { round: rn, title: `${rn}회`, score: rec.score, items };
+  view = "review";
+  window.scrollTo(0, 0);
+  render();
 }
 function startWrong() {
   const qs = shuffle(wrongIds().map(id => BY_ID.get(id)));
@@ -726,8 +822,8 @@ function renderLayers() {
     html += `<div class="modal-veil"><div class="modal">
       <h3>${esc(modal.title)}</h3>
       <p>${modal.body}</p>
-      <div class="modal-btns">
-        ${modal.actions.map(a => `<button class="btn ${a.primary ? "primary" : "ghost"}" data-act="${a.act}">${esc(a.label)}</button>`).join("")}
+      <div class="modal-btns${modal.klass ? " " + modal.klass : ""}">
+        ${modal.actions.map(a => `<button class="btn ${a.primary ? "primary" : "ghost"}" data-act="${a.act}"${a.round != null ? ` data-round="${a.round}"` : ""}>${esc(a.label)}</button>`).join("")}
       </div>
     </div></div>`;
   }
@@ -796,7 +892,15 @@ function doSubmit() {
 
   // history
   const h = history();
-  h.push({ ts, mode: exam.mode, round: exam.round, title: exam.mode === "wrong" ? "오답 노트" : exam.title, total: n, correct, score });
+  const lastAnswers = {};
+  items.forEach(it => { lastAnswers[it.q.id] = it.my; });
+  h.push({
+    ts, mode: exam.mode, round: exam.round,
+    title: exam.mode === "wrong" ? "오답 노트" : exam.title,
+    total: n, correct, score,
+    wrongIds: items.filter(it => !it.ok).map(it => it.q.id),
+    lastAnswers
+  });
   write(K.hist, h.slice(-300));
 
   // wrong note: resolved ones leave the list
@@ -847,9 +951,22 @@ function optRowHTML(c, k, my, ans) {
 function qcHTML(it, mode) {
   const q = it.q;
   const opts = q.choices.map((c, k) => optRowHTML(c, k, it.my, q.ans)).join("");
-  const exp = q.exp
+  const expBody = q.exp
     ? `<div class="exp"><span class="k">해설 · 원리</span>${esc(q.exp)}</div>`
-    : `<div class="exp none">공단 공개 기출에는 해설이 없습니다.</div>`;
+    : `<div class="exp none">이 문항은 아직 해설이 없습니다. 아래 버튼으로 AI에게 원리를 물어보세요.</div>`;
+  const panel = `<div class="expwrap">
+      <button class="expbtn" type="button" data-act="exp-toggle" aria-expanded="false" aria-controls="exp-${esc(q.id)}">
+        <span class="lbl">해설 보기</span><span class="arw" aria-hidden="true">▼</span>
+      </button>
+      <div class="expbody" id="exp-${esc(q.id)}" hidden>
+        ${expBody}
+        <button class="aibtn" type="button" data-act="ask-ai" data-qid="${esc(q.id)}" data-my="${it.my == null ? "" : it.my}">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M15 5.5A2.5 2.5 0 0 0 12.5 3H5a2 2 0 0 0-2 2v7.5A2.5 2.5 0 0 0 5.5 15"/></svg>
+          <span class="albl">AI한테 추가 설명 질문하기 (복사)</span>
+        </button>
+        ${MINI_APP ? `<a class="aibtn alt" href="${PROMPT_LINK}">피클 채팅으로 바로 보내기</a>` : ""}
+      </div>
+    </div>`;
   return `<article class="qcard">
     <div class="qc-head">
       <span class="qc-no mono">${String(q.no).padStart(2, "0")}</span><span class="chip">${esc(q.subject)}</span>
@@ -859,8 +976,27 @@ function qcHTML(it, mode) {
     <p class="qc-text">${esc(q.q)}</p>
     ${q.fig ? `<div class="qc-fig"><img src="${esc(q.fig)}" alt="문제 그림"></div>` : ""}
     <div class="qc-opts">${opts}</div>
-    ${exp}
+    ${panel}
   </article>`;
+}
+
+function reviewHTML() {
+  const v = review;
+  return `
+  <div class="topbar">
+    <button class="back" data-act="back-rounds" aria-label="뒤로">‹</button>
+    <h2>${v.round}회 · 틀린 문항</h2>
+    <span class="count mono">${v.items.length}문항</span>
+  </div>
+  <div class="review-top">
+    <span class="review-score">최근 <b class="mono">${v.score}점</b> · 틀린 ${v.items.length}문항만 모았습니다</span>
+  </div>
+  <p class="hint">문항마다 <b>해설 보기</b>를 눌러 원리를 확인하고, 막히면 <b>AI한테 추가 설명 질문하기</b>로 복사해 물어보세요.</p>
+  ${v.items.map(it => qcHTML(it, "wrong")).join("")}
+  <div class="result-actions">
+    <button class="btn ghost" data-act="round-full" data-round="${v.round}">이 회차 전체 풀기</button>
+    <button class="btn primary" data-act="round-retry" data-round="${v.round}">틀린 ${v.items.length}문항 다시 풀기</button>
+  </div>`;
 }
 
 function resultHTML() {
@@ -908,6 +1044,7 @@ function resultHTML() {
   <div class="result-actions">
     ${r.mode === "round" ? `<button class="btn ghost" data-act="home">홈으로</button><button class="btn primary" data-act="again">같은 회차 다시 풀기</button>`
       : r.mode === "random" ? `<button class="btn ghost" data-act="home">홈으로</button><button class="btn primary" data-act="again">새 랜덤 60문제</button>`
+      : r.mode === "roundwrong" ? `<button class="btn ghost" data-act="home">홈으로</button><button class="btn primary" data-act="again">${r.round}회 전체 풀기</button>`
       : `<button class="btn ghost" data-act="home">홈으로</button>${wrongIds().length ? `<button class="btn primary" data-act="again">남은 오답 다시 풀기</button>` : ""}`}
   </div>
   <p class="foot">합격 기준은 100점 만점에 평균 60점 이상이며, 과목별 40% 미만이면 과락입니다. 이 화면의 합격 표시는 총점 60점 기준입니다.</p>`;
@@ -920,6 +1057,7 @@ function render() {
   else if (view === "rounds") app.innerHTML = roundsHTML();
   else if (view === "exam") { app.innerHTML = examHTML(); updateClock(); }
   else if (view === "result") app.innerHTML = resultHTML();
+  else if (view === "review") app.innerHTML = reviewHTML();
   renderLayers();
 }
 
@@ -988,6 +1126,43 @@ function toast(msg) {
   toast._t = setTimeout(() => el.classList.remove("on"), 2800);
 }
 
+/* ─────────────────────────  AI 질문 복사  ───────────────────────── */
+function oneLine(t) { return String(t == null ? "" : t).replace(/\s+/g, " ").trim(); }
+function lblOf(q, i) {
+  const c = q.choices[i];
+  if (!c) return "—";
+  return CIRC[i] + " " + (c.t ? oneLine(c.t) : "(그림 보기)");
+}
+function aiAskText(q, my) {
+  const where = `${q.round ? q.round + "회 " : ""}${q.no}번 (${q.subject})`;
+  const choices = q.choices.map((c, k) => lblOf(q, k)).join(" ");
+  return [
+    "[용접기능장 CBT 질문]",
+    where,
+    `문제: ${oneLine(q.q)}`,
+    `보기: ${choices}`,
+    `내 답: ${my == null ? "무응답" : lblOf(q, my - 1)} / 정답: ${lblOf(q, q.ans - 1)}`,
+    `해설: ${oneLine(q.exp) || "(해설 없음)"}`,
+    ASK_LINE
+  ].join("\n");
+}
+function askAI(q, my, el) {
+  const text = aiAskText(q, my);
+  copyText(text).then(ok => {
+    if (!ok) { toast("복사하지 못했습니다 — 해설을 길게 눌러 직접 복사해 주세요"); return; }
+    toast("복사됐어요! 피클 채팅창에 붙여넣기 하세요");
+    if (MINI_APP) { try { localStorage.setItem("cbt_last_ask", text); } catch (e) {} }
+    if (!el) return;
+    el.classList.add("done");
+    const l = el.querySelector(".albl");
+    if (l) {
+      const before = l.textContent;
+      l.textContent = "질문을 복사했습니다";
+      setTimeout(() => { l.textContent = before; el.classList.remove("done"); }, 2400);
+    }
+  });
+}
+
 function copyWrong() {
   const wrong = result.items.filter(x => !x.ok);
   const btn = document.querySelector('[data-act="copy-wrong"]');
@@ -1011,10 +1186,41 @@ function act(a, el) {
       if (view === "result") clearSession();
       view = "home"; clearInterval(timerId); render(); break;
     case "open-rounds": view = "rounds"; render(); break;
-    case "start-round": {
+    case "start-round": askRound(Number(el.dataset.round)); break;
+    case "round-wrong": closeModal(); startRoundWrong(Number(el.dataset.round)); break;
+    case "round-full": {
       const rn = Number(el.dataset.round);
       const r = D.rounds.find(x => x.round === rn);
-      if (r) { startRound(r); }
+      closeModal();
+      if (r) startRound(r);
+      break;
+    }
+    case "round-retry": {
+      const rn = Number(el.dataset.round);
+      const r = D.rounds.find(x => x.round === rn);
+      const rec = roundRec(rn), wids = recWrongIds(rec);
+      if (!r || !wids || !wids.length) break;
+      const qs = wids.map(id => BY_ID.get(id)).filter(Boolean).sort((a, b) => a.no - b.no);
+      openExam({ mode: "roundwrong", title: `${rn}회 오답`, sub: `틀린 ${qs.length}문항 다시 풀기`, round: rn, qs, minutes: Math.max(5, qs.length) });
+      break;
+    }
+    case "back-rounds": view = "rounds"; render(); break;
+    case "exp-toggle": {
+      const body = el.parentNode.querySelector(".expbody");
+      if (!body) break;
+      const open = body.hidden;
+      body.hidden = !open;
+      el.classList.toggle("on", open);
+      el.setAttribute("aria-expanded", String(open));
+      const lbl = el.querySelector(".lbl");
+      if (lbl) lbl.textContent = open ? "해설 접기" : "해설 보기";
+      break;
+    }
+    case "ask-ai": {
+      const q = BY_ID.get(el.dataset.qid);
+      if (!q) break;
+      const my = el.dataset.my === "" ? null : Number(el.dataset.my);
+      askAI(q, my, el);
       break;
     }
     case "random": startRandom(); break;
@@ -1035,7 +1241,7 @@ function act(a, el) {
     case "tab": rtab = el.dataset.tab; render(); break;
     case "copy-wrong": copyWrong(); break;
     case "again": {
-      if (result.mode === "round") {
+      if (result.mode === "round" || result.mode === "roundwrong") {
         const r = D.rounds.find(x => x.round === result.round);
         if (r) { startRound(r); break; }
       } else if (result.mode === "random") { startRandom(); break; }
@@ -1087,6 +1293,7 @@ window.cbtBack = function () {
   if (exam && exam.paused) { exam.paused = false; saveSession(); renderLayers(); return true; }
   if (view === "exam") { askLeave(); return true; }
   if (view === "result") { clearSession(); view = "home"; clearInterval(timerId); render(); return true; }
+  if (view === "review") { view = "rounds"; render(); return true; }
   if (view === "rounds") { view = "home"; render(); return true; }
   return false;
 };

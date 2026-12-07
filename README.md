@@ -11,9 +11,9 @@
 | 저장소 | `bks1029-ops/welding-cbt` (public, `main` → GitHub Pages) |
 | 앱 이름 | **용접기능장 CBT** |
 | 패키지(applicationId) | `com.bks892.weldingcbt` |
-| 버전 | versionCode `3` · versionName `1.0.2` |
+| 버전 | versionCode `4` · versionName `1.0.3` |
 | SDK | minSdk 24 · targetSdk 36 · compileSdk 36 |
-| APK | `downloads/welding-cbt-v1.0.2.apk` (6.01MB · SHA-256 `d8f83b6bd4a60332cfdea87a7b54bde62e94d31c6fa11448eed562dc3c359e7a`) |
+| APK | `downloads/welding-cbt-v1.0.3.apk` (6.46MB · SHA-256 `e671a4ec3be3756238118d7716f07c047e226e2562c3d1ac9bd60635def157c4`) |
 | 진입 화면 | `https://appassets.androidplatform.net/assets/www/index.html` (WebViewAssetLoader) |
 
 ## 파일
@@ -28,6 +28,8 @@
 | `privacy.html` | 개인정보처리방침 |
 | `favicon.svg` · `icon-*.png` · `manifest.webmanifest` | 아이콘·PWA 매니페스트 |
 | `tools/make_icons.py` | 아이콘 일괄 생성(웹 PNG + 안드로이드 mipmap) |
+| `tools/verify-v103.py` | v1.0.3 기능 검증 — 오답만 보기 모달·해설 토글·AI 질문 복사·콘솔 오류·가로 넘침 (`--live` 가능) |
+| `tools/exp/*.json` | 2002~2014년 회차 해설 원본(회차별) — `tools/merge_exp.py`가 `questions.json`에 병합 |
 | `tools/verify-web.py` | Playwright 검증 — 31회차·1,853문항·새 회차 그림 표시·오답 복사·뒤로가기·콘솔 오류 (`--live` 로 배포본 확인) |
 | `tools/verify-back.py` | 뒤로가기(cbtBack) 집중 검증 — 홈/회차/시험/일시정지/OMR/결과 (`--live` 가능) |
 | `tools/verify-apk-assets.py` | APK 안의 index.html·data.js 가 저장소와 같은지, 앱 브리지로 복사가 넘어가는지 |
@@ -39,7 +41,16 @@
 * 결과 화면의 **틀린 문제 복사하기** — 회차·점수·틀린 문항 번호와 문제 요약을 클립보드에 넣고 토스트로 알린다.
   (미니앱 전용이던 `prompt:` 복습 링크는 독립 웹·APK에서 동작하지 않아 이 버튼으로 바꿨다.)
   앱에서는 `AndroidCBT.copyText()` 네이티브 브리지가 받고, 웹에서는 `navigator.clipboard` → `execCommand` 순서로 시도한다.
-* 저장 키(localStorage): `cbt_history`(응시 기록 300건) · `cbt_wrong_ids`(누적 오답) · `cbt_last_wrong`(방금 틀린 문항)
+* **회차별 오답만 보기(v1.0.3)**: `회차별 풀기`에서 이미 푼 회차를 누르면 모달이 떠 **[틀린 문항만 보기]** 와 **[전체 60문항 풀기]** 를 고른다.
+  채점할 때 `cbt_history`의 회차 기록에 `wrongIds`(틀린 문항 ID)와 `lastAnswers`(내가 고른 답)를 함께 저장한다.
+  v1.0.3 이전에 푼 기록에는 `wrongIds`가 없어 "이전 버전에서 푼 기록이라 오답 목록이 저장되지 않았어요"를 안내하고 전체 풀기로 보낸다.
+  오답만 보기 화면 아래에는 **[틀린 N문항 다시 풀기]**(mode `roundwrong`)와 **[이 회차 전체 풀기]** 가 있다.
+* **해설 보기(v1.0.3)**: 결과 화면과 회차 오답만 보기 화면의 모든 문항 카드에 **[해설 보기]** 버튼이 있고, 누르면 원리 해설이 펼쳐진다(다시 누르면 접힘).
+  해설은 1,853문항 전부 들어 있다 — 2016~2025년 600문항은 `study/tig-master-welder/20*_용접기능장_기출.md`의 `**해설**`을 그대로 옮겼고,
+  2002~2014년 1,193문항은 문항의 주제·보기·정답을 바탕으로 원리와 정답 이유를 새로 썼다(`tools/exp/*.json`).
+* **AI 질문 복사(v1.0.3)**: 해설을 펼치면 **[AI한테 추가 설명 질문하기 (복사)]** 가 나온다. 회차·번호·과목·문제·보기·내 답·정답·해설·요청 문장을 클립보드에 넣고
+  `복사됐어요! 피클 채팅창에 붙여넣기 하세요` 토스트를 띄운다. 미니앱 빌드(`MINI_APP = true`)에서는 같은 화면에 `prompt:` 링크도 함께 붙는다.
+* 저장 키(localStorage): `cbt_history`(응시 기록 300건 · 회차별 `wrongIds`·`lastAnswers` 포함) · `cbt_wrong_ids`(누적 오답) · `cbt_last_wrong`(방금 틀린 문항)
 * 앱 뒤로가기(v1.0.1): `window.cbtBack()`이 모달 → OMR → 일시정지 → 시험 나가기 확인 → 결과 → 회차 목록 순으로 되돌리고,
   홈에서는 `cbtIsHome()` 이 `true`가 된다. `renderLayers()`가 그릴 때마다 `AndroidCBT.setAtHome()`으로 네이티브에 알린다.
 * 앱은 홈에서도 바로 끄지 않는다 — `"한 번 더 누르면 종료됩니다"` 안내 뒤 **2초 안에 다시 누를 때만** 종료한다.
@@ -77,5 +88,5 @@ cd projects/welding-cbt/android-app
 
 * 2002~2014년 공개 기출 **20회차 1,200문항** — 공단 공개 기출 PDF에서 문제·보기·정답 추출.
   정답은 PDF 정답표와 **1,193문항 전수 대조, 불일치 0건**.
-* 2015년 제57회 **60문항** — 교재 사진으로 복원(이 60문항만 해설 수록).
-* 합계 **21회차 1,253문항**, 그림 있는 문항 58개 — 문제 그림 34 + 보기 그림 26(겹침 2), 그림 파일 137장.
+* 2015년 제57회 **60문항** — 교재 사진으로 복원.
+* 합계 **31회차 1,853문항**(그림 문항 77개 · 그림 183장) — **전 문항 해설 수록**.

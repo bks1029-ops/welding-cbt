@@ -20,7 +20,7 @@ import zipfile
 from playwright.sync_api import sync_playwright
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-APK = sys.argv[1] if len(sys.argv) > 1 else os.path.join(ROOT, 'downloads', 'welding-cbt-v1.0.1.apk')
+APK = sys.argv[1] if len(sys.argv) > 1 else os.path.join(ROOT, 'downloads', 'welding-cbt-v1.0.3.apk')
 PORT = 8793
 
 
