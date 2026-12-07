@@ -100,7 +100,7 @@ def main():
             choiceImgInlined: CBT_DATA.questions.reduce((n, q) => n + q.choices.filter(c => c.img && c.img.startsWith("data:image")).length, 0),
             imageQs: CBT_DATA.questions.filter(q => q.fig || q.choices.some(c => c.img)).length,
             missingAns: CBT_DATA.questions.filter(q => !(q.ans >= 1 && q.ans <= 4)).length,
-            exp: CBT_DATA.questions.filter(q => q.exp).length,
+            exp: CBT_DATA.questions.filter(q => q.exp && q.exp.length > 10).length,
             ids: new Set(CBT_DATA.questions.map(q => q.id)).size,
         })''')
         check('31회차', meta['rounds'] == 31, str(meta['rounds']))
@@ -113,7 +113,7 @@ def main():
               meta['figInlined'] + meta['choiceImgInlined'] == 183,
               f"{meta['figInlined'] + meta['choiceImgInlined']}/183")
         check('그림 있는 문항 77개', meta['imageQs'] == 77, str(meta['imageQs']))
-        check('57회 해설 수록', meta['exp'] == 60, str(meta['exp']))
+        check('전 문항 해설(1,853)', meta['exp'] == 1853, str(meta['exp']))
 
         print('\nB. 홈 / 회차 목록')
         check('제목', page.title() == '용접기능장 CBT 모의고사', page.title())
