@@ -20,7 +20,7 @@ import zipfile
 from playwright.sync_api import sync_playwright
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-APK = sys.argv[1] if len(sys.argv) > 1 else os.path.join(ROOT, 'downloads', 'welding-cbt-v1.0.4.apk')
+APK = sys.argv[1] if len(sys.argv) > 1 else os.path.join(ROOT, 'downloads', 'welding-cbt-v1.0.5.apk')
 PORT = 8793
 
 
@@ -45,17 +45,25 @@ def main():
     tmp = tempfile.mkdtemp(prefix='cbt-apk-')
     with zipfile.ZipFile(APK) as z:
         names = z.namelist()
-        for need in ('assets/www/index.html', 'assets/www/data.js', 'assets/www/study.js'):
+        mats = [n for n in names if n.startswith('assets/www/assets/materials/') and n.endswith('.png')]
+        for need in ('assets/www/index.html', 'assets/www/data.js', 'assets/www/study.js', 'assets/www/materials.js'):
             check(f'{need} 포함', need in names)
-        z.extract('assets/www/index.html', tmp)
-        z.extract('assets/www/data.js', tmp)
-        z.extract('assets/www/study.js', tmp)
+        check('그림 도해 5장 포함', len(mats) == 5, str(len(mats)))
+        for need in ('assets/www/index.html', 'assets/www/data.js', 'assets/www/study.js', 'assets/www/materials.js'):
+            z.extract(need, tmp)
+        for need in mats:
+            z.extract(need, tmp)
         check('앱에 든 index.html == 저장소 index.html',
               sha(os.path.join(tmp, 'assets/www/index.html')) == sha(os.path.join(ROOT, 'index.html')))
         check('앱에 든 data.js == 저장소 data.js',
               sha(os.path.join(tmp, 'assets/www/data.js')) == sha(os.path.join(ROOT, 'data.js')))
         check('앱에 든 study.js == 저장소 study.js',
               sha(os.path.join(tmp, 'assets/www/study.js')) == sha(os.path.join(ROOT, 'study.js')))
+        check('앱에 든 materials.js == 저장소 materials.js',
+              sha(os.path.join(tmp, 'assets/www/materials.js')) == sha(os.path.join(ROOT, 'materials.js')))
+        same_png = all(sha(os.path.join(tmp, n)) == sha(os.path.join(ROOT, 'assets', 'materials', os.path.basename(n)))
+                       for n in mats)
+        check('앱에 든 도해 PNG == 저장소 assets/materials', same_png)
     # v2/v3 서명은 zip 안이 아니라 파일 끝의 APK Signing Block 에 들어간다
     with open(APK, 'rb') as f:
         blob = f.read()
@@ -83,6 +91,14 @@ def main():
         check('회차 31', pg.evaluate('() => CBT_DATA.rounds.length') == 31)
         check('학습실 30주제', pg.evaluate('() => CBT_STUDY.topics.length') == 30)
         check('홈 여부를 네이티브에 알림', pg.evaluate('() => window.__atHome') is True, str(pg.evaluate('() => window.__atHome')))
+        check('그림으로 이해하기 데이터', pg.evaluate('() => CBT_MATERIALS.topics.length') == 5
+              and pg.evaluate('() => CBT_MATERIALS.quiz.length') == 24)
+        pg.click('.mat-entry')
+        pg.wait_for_timeout(400)
+        imgs = pg.evaluate("() => [...document.querySelectorAll('.mat-fig img')].map(i => i.naturalWidth)")
+        check('앱 안에서 도해 5장 로드', len(imgs) == 5 and all(w >= 2000 for w in imgs), str(imgs))
+        check('그림 화면 뒤로 → 홈', pg.evaluate('() => window.cbtBack()') is True)
+        pg.wait_for_timeout(200)
         pg.click('[data-act="study-open"]')
         pg.wait_for_timeout(200)
         check('학습실 목록 30행', pg.locator('.srow').count() == 30)

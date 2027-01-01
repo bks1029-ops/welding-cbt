@@ -513,6 +513,146 @@ img{max-width:100%;height:auto}
 .foot{margin:24px 4px 0;font-size:11.5px;color:var(--muted);line-height:1.65}
 .foot b{color:var(--ink-2);font-weight:700}
 .foot .badgei{display:inline-block;border:1px solid var(--line);border-radius:6px;padding:0 5px;margin-right:4px;font-size:10.5px}
+
+/* ── 그림으로 이해하기 · 용접재료 ─────────────────────── */
+.mat-entry{
+  display:flex;align-items:center;gap:13px;width:100%;text-align:left;margin-top:10px;
+  border-radius:18px;padding:16px 15px;color:#fff;position:relative;overflow:hidden;
+  background:linear-gradient(150deg,#0c2a3a 0%,#123d52 55%,#1f6278 100%);
+  box-shadow:0 1px 2px rgba(15,35,56,.08),0 16px 34px -24px rgba(10,60,80,.9);
+}
+.mat-entry:active{transform:scale(.992)}
+.mat-entry::after{content:"";position:absolute;inset:0;pointer-events:none;
+  background:radial-gradient(120% 90% at 100% 0%,rgba(140,230,255,.20),transparent 62%)}
+.mat-entry .ic{flex:0 0 auto;width:44px;height:44px;border-radius:13px;display:grid;place-items:center;
+  font-size:22px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.14);position:relative;z-index:1}
+.mat-entry .body{flex:1 1 auto;min-width:0;position:relative;z-index:1}
+.mat-entry .t{font-size:16.5px;font-weight:800;letter-spacing:-.01em;display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+.mat-entry .t .tag{font-size:10px;font-weight:800;letter-spacing:.02em;color:#06303d;background:#8fe0f0;border-radius:999px;padding:2px 7px}
+.mat-entry .s{display:block;font-size:11.8px;color:#c9e7f1;margin-top:3px;line-height:1.45}
+.mat-entry .cnt{display:block;font-size:11px;color:#9fd2e2;font-weight:700;margin-top:6px}
+.mat-entry .go{flex:0 0 auto;font-size:20px;color:#bfe6f2;position:relative;z-index:1}
+
+.mat-banner{display:flex;align-items:center;gap:11px;width:100%;text-align:left;margin:0 0 10px;padding:12px 13px;border-radius:14px;
+  border:1px solid #b9dce6;background:linear-gradient(135deg,#e8f6fa,#f5fbfd);box-shadow:var(--shadow)}
+.mat-banner:active{transform:scale(.995)}
+.mat-banner .ic{width:36px;height:36px;border-radius:10px;display:grid;place-items:center;font-size:18px;background:#fff;border:1px solid #bfe0ea;flex:0 0 auto}
+.mat-banner .t{display:block;font-size:14px;font-weight:800;color:#0d3b4a}
+.mat-banner .s{display:block;font-size:11.5px;color:#3f6472;margin-top:2px;line-height:1.4}
+.mat-banner .go{margin-left:auto;color:#2b7a90;font-size:18px}
+@media (prefers-color-scheme: dark){
+  .mat-banner{background:linear-gradient(135deg,#102a35,#0d1f29);border-color:#234653}
+  .mat-banner .ic{background:#0d1f29;border-color:#2a4f5e}
+  .mat-banner .t{color:#cfeef7}
+  .mat-banner .s{color:#8fb3c1}
+}
+
+.mat-tabs{margin:10px 0 8px}
+.tab .tcount{font-size:11px;font-weight:800;color:#1c7c95}
+.mat-chips{display:flex;gap:6px;overflow-x:auto;padding:2px 1px 8px;margin:2px -1px 2px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.mat-chips::-webkit-scrollbar{display:none}
+.mat-chips button{flex:0 0 auto;font-size:12px;font-weight:700;padding:7px 11px;border-radius:999px;background:var(--paper);border:1px solid var(--line);color:var(--muted);white-space:nowrap}
+.mat-chips button b{color:#1c7c95;margin-right:4px;font-weight:800}
+.mat-card{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:14px;margin-top:10px;box-shadow:var(--shadow);scroll-margin-top:10px}
+.mat-top{display:flex;align-items:center;gap:8px;margin-bottom:7px;flex-wrap:wrap}
+.mat-no{font-size:11px;font-weight:800;color:#fff;background:#1c7c95;border-radius:6px;padding:2px 7px;white-space:nowrap}
+.mat-tag{font-size:11px;color:var(--muted)}
+.mat-title{font-size:17px;font-weight:800;letter-spacing:-.01em;line-height:1.35;overflow-wrap:anywhere}
+.mat-fig{display:block;width:100%;margin-top:10px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:6px;position:relative}
+.mat-fig:active{transform:scale(.997)}
+.mat-fig img{display:block;width:100%;height:auto;border-radius:8px}
+.mat-fig .zoomhint{display:block;text-align:right;font-size:10.5px;font-weight:700;color:#3f6b7a;padding:5px 4px 1px}
+.mat-lines{list-style:none;margin:10px 0 0;padding:0;display:flex;flex-direction:column;gap:7px}
+.mat-lines li{position:relative;font-size:13.3px;line-height:1.68;color:var(--ink-2);padding-left:15px;overflow-wrap:anywhere}
+.mat-lines li::before{content:"";position:absolute;left:2px;top:.62em;width:6px;height:6px;border-radius:50%;background:#2b8aa3}
+.mat-lines b{color:var(--ink);font-weight:700}
+.mat-tablewrap{margin-top:11px;overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--line);border-radius:11px}
+.mat-table{border-collapse:collapse;width:100%;min-width:560px;font-size:12px;line-height:1.5}
+.mat-table th{background:var(--paper-2);color:var(--ink-2);font-weight:800;text-align:left;padding:8px 9px;border-bottom:1px solid var(--line);white-space:nowrap}
+.mat-table td{padding:8px 9px;border-bottom:1px solid var(--line);vertical-align:top;color:var(--ink-2);overflow-wrap:anywhere}
+.mat-table tr:last-child td{border-bottom:0}
+.mat-table td:first-child{font-weight:800;color:var(--ink);white-space:nowrap}
+.mat-more{display:flex;align-items:center;width:100%;margin-top:11px;padding:10px 12px;border-radius:11px;border:1px solid #b9dce6;background:linear-gradient(135deg,var(--paper),#eef9fc);font-size:12.5px;font-weight:800;color:#0d4a5c;text-align:left;overflow-wrap:anywhere}
+.mat-more:active{transform:scale(.995)}
+@media (prefers-color-scheme: dark){.mat-more{background:linear-gradient(135deg,var(--paper),#0f2a35);border-color:#234653;color:#bfe8f2}}
+.mat-note{margin:12px 4px 0;font-size:11px;color:var(--muted);line-height:1.55}
+.sd-matbtn{display:flex;align-items:center;gap:9px;width:100%;margin-top:12px;padding:12px 13px;border-radius:13px;border:1px solid #b9dce6;background:linear-gradient(135deg,var(--paper),#eef9fc);font-size:13.5px;font-weight:800;color:#0d4a5c;text-align:left}
+.sd-matbtn:active{transform:scale(.995)}
+.sd-matbtn small{font-weight:600;font-size:11.5px;color:#476c7a}
+.sd-matbtn .go{margin-left:auto;font-size:17px;color:#2b7a90}
+@media (prefers-color-scheme: dark){.sd-matbtn{background:linear-gradient(135deg,var(--paper),#0f2a35);border-color:#234653;color:#bfe8f2}.sd-matbtn small{color:#8fb3c1}}
+
+.oxhead{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:14px;margin-top:10px;box-shadow:var(--shadow)}
+.oxscore{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.oxscore .k{font-size:11px;font-weight:800;letter-spacing:.08em;color:#1c7c95}
+.oxscore .v{font-size:22px;font-weight:800;letter-spacing:-.02em}
+.oxscore .v b{color:#1c7c95}
+.oxsub{font-size:11.5px;color:var(--muted);line-height:1.5;margin-top:3px}
+.oxbar{height:6px;border-radius:99px;background:var(--line);overflow:hidden;margin:9px 0 10px}
+.oxbar i{display:block;height:100%;background:linear-gradient(90deg,#1c7c95,#4fb3c9);border-radius:99px;transition:width .25s ease}
+.oxacts{display:flex;gap:7px}
+.oxacts .btn{height:42px;font-size:12.5px}
+.oxq{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:12px 13px;margin-top:8px;box-shadow:var(--shadow)}
+.oxq.right{border-color:color-mix(in srgb,var(--ok) 45%,var(--line));background:linear-gradient(180deg,var(--paper),var(--ok-soft))}
+.oxq.wrong{border-color:color-mix(in srgb,var(--bad) 45%,var(--line));background:linear-gradient(180deg,var(--paper),var(--bad-soft))}
+.ox-top{display:flex;align-items:center;gap:7px;margin-bottom:5px}
+.ox-num{font-size:11px;font-weight:800;color:#fff;background:#1c7c95;border-radius:6px;padding:2px 7px}
+.ox-res{margin-left:auto;font-size:11px;font-weight:800;border-radius:999px;padding:2px 8px}
+.ox-res.ok{color:var(--ok);background:var(--ok-soft)}
+.ox-res.ng{color:var(--bad);background:var(--bad-soft)}
+.ox-q{font-size:14px;line-height:1.6;font-weight:600;overflow-wrap:anywhere}
+.ox-btns{display:flex;gap:8px;margin-top:10px}
+.oxb{flex:1 1 0;height:46px;border-radius:12px;border:1.5px solid var(--line-2);background:var(--paper);font-size:18px;font-weight:800;color:var(--ink-2);display:grid;place-items:center}
+.oxb:active{transform:scale(.985)}
+.oxb[disabled]{opacity:1;cursor:default}
+.oxb.o.on{background:var(--steel);border-color:var(--steel);color:#fff}
+.oxb.x.on{background:#7a4b1a;border-color:#7a4b1a;color:#fff}
+.oxb.rightpick{background:var(--ok);border-color:var(--ok);color:#fff}
+.oxb.wrongpick{background:var(--bad);border-color:var(--bad);color:#fff}
+.oxb.trueans{outline:2px solid var(--ok);outline-offset:1px}
+.ox-fb{margin-top:9px;border-top:1px dashed var(--line);padding-top:8px;font-size:12.5px;line-height:1.62;color:var(--ink-2);overflow-wrap:anywhere}
+.ox-fb .r{font-weight:800}
+.ox-fb .r.ok{color:var(--ok)}
+.ox-fb .r.ng{color:var(--bad)}
+.ox-fb b{color:var(--ink)}
+
+.zoomveil{position:fixed;inset:0;z-index:120;background:#07111c;display:flex;flex-direction:column;padding:calc(10px + env(safe-area-inset-top)) 0 calc(8px + env(safe-area-inset-bottom))}
+.zoom-bar{display:flex;align-items:center;gap:9px;padding:2px 14px 10px;color:#e6f0f8}
+.zoom-bar b{flex:1 1 auto;min-width:0;font-size:13.5px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.zoom-close{flex:0 0 auto;width:36px;height:36px;border-radius:10px;border:1px solid rgba(255,255,255,.28);background:rgba(255,255,255,.08);color:#fff;display:grid;place-items:center;font-size:16px;font-weight:700}
+.zoom-stage{flex:1 1 auto;overflow:auto;-webkit-overflow-scrolling:touch;padding:0 12px 10px}
+.zoom-stage img{display:block;width:1900px;max-width:none;height:auto;background:#fff;border-radius:12px}
+.zoom-hint{text-align:center;color:#9db4cc;font-size:11px;padding:0 14px 6px}
+
+/* ── 문제 풀이 중 정답·해설 바로 보기 ─────────────────── */
+.solarea{margin-top:12px}
+.solbtn{display:flex;align-items:center;gap:8px;width:100%;padding:12px 13px;border-radius:12px;border:1px dashed var(--line-2);background:var(--paper-2);font-size:14px;font-weight:800;color:var(--steel);transition:border-color .12s ease,background .12s ease}
+.solbtn:active{transform:scale(.995)}
+.solbtn.on{border-style:solid;border-color:var(--steel);background:var(--steel-soft)}
+.solbtn .ic{flex:0 0 auto;font-size:14px}
+.solbtn .lbl{flex:1 1 auto;text-align:left}
+.solbtn .arw{flex:0 0 auto;font-size:11px;color:var(--muted);transition:transform .15s ease}
+.solbtn.on .arw{transform:rotate(180deg)}
+.solbody{margin-top:9px;background:var(--paper);border:1.5px solid var(--ok);border-radius:13px;padding:12px 13px;box-shadow:var(--shadow)}
+.solbody[hidden]{display:none}
+.sol-ans{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding-bottom:9px;border-bottom:1px dashed var(--line)}
+.sol-ans .k{font-size:10.5px;font-weight:800;letter-spacing:.1em;color:#fff;background:var(--ok);border-radius:6px;padding:2px 7px;white-space:nowrap}
+.sol-ans .v{font-size:14.5px;font-weight:800;color:var(--ok);overflow-wrap:anywhere;flex:1 1 auto;min-width:0}
+.sol-ans .my{font-size:11.5px;font-weight:700;white-space:nowrap}
+.sol-ans .my.ok{color:var(--ok)}
+.sol-ans .my.ng{color:var(--bad)}
+.sol-exp{margin-top:9px;font-size:13.3px;line-height:1.7;color:var(--ink-2);overflow-wrap:anywhere}
+.solbody .aibtn{margin-top:11px}
+.autotog{display:flex;align-items:center;justify-content:center;gap:7px;width:100%;margin-top:8px;font-size:11.5px;font-weight:700;color:var(--muted);padding:5px 0}
+.autotog .sw{width:28px;height:16px;border-radius:99px;background:var(--line-2);position:relative;transition:background .15s ease;flex:0 0 auto}
+.autotog .sw::after{content:"";position:absolute;top:2px;left:2px;width:12px;height:12px;border-radius:50%;background:#fff;transition:transform .15s ease;box-shadow:0 1px 2px rgba(0,0,0,.25)}
+.autotog.on{color:var(--steel)}
+.autotog.on .sw{background:var(--steel)}
+.autotog.on .sw::after{transform:translateX(12px)}
+.opt .ansmark{display:none;margin-left:auto;flex:0 0 auto;font-size:10.5px;font-weight:800;border-radius:6px;padding:2px 6px;background:var(--ok);color:#fff;align-self:flex-start;margin-top:2px}
+.opt.ans{border-color:var(--ok);background:var(--ok-soft)}
+.opt.ans .bub{background:var(--ok);border-color:var(--ok);color:#fff;font-weight:700}
+.opt.ans .ansmark{display:inline-block}
 </style>
 </head>
 <body>
@@ -520,6 +660,7 @@ img{max-width:100%;height:auto}
 <div id="layers"></div>   <!-- OMR sheet / pause / modal -->
 <script src="data.js"></script>
 <script src="study.js"></script>
+<script src="materials.js"></script>
 <script>
 "use strict";
 /* ══════════════════════════════════════════════════════
@@ -556,12 +697,23 @@ let timerId = null;
 let sheetOpen = false;
 let modal = null;       // {title, body, klass, actions:[{label,act,primary,round}]}
 let review = null;      // {round, title, score, items:[{q,my,ok}]}  회차 오답만 보기
+let examExpShown = false;  // 현재 문항의 정답·해설 펼침 — 문제를 넘기면 다시 접힘
+let examAuto = false;      // 선택 즉시 정답·해설 보기
 
 /* ── 학습실 상태 (화면 전환용, 저장하지 않음) ── */
 let studyFilter = "all";   // all | 공학 | 재료 | 설계 | 검사 | 경영
 let studyId = null;        // 열린 주제 id
 const studyPicked = {};    // qid -> 고른 보기 index(0~3)
 const studyShown = {};     // qid -> 해설만 펼침
+
+/* ── 그림으로 이해하기(용접재료) 상태 ── */
+const MT = window.CBT_MATERIALS || { topics: [], quiz: [] };
+const MAT_OF_TOPIC = {};
+(MT.topics || []).forEach((t, i) => (t.topicIds || []).forEach(id => { MAT_OF_TOPIC[id] = i; }));
+let matTab = "cards";      // cards | quiz
+let matReturn = "home";    // home | study | studyDetail
+let matZoom = -1;          // 크게 보는 그림 index
+let oxAns = {};            // OX 문제 번호 -> 고른 답 "O" | "X"
 
 /* ── in-progress exam survives a reload (per device only) ── */
 const SK = "cbt_session";
@@ -649,6 +801,7 @@ function homeHTML() {
     </div>`).join("")}</div>` : ""}
 
   ${studyCardHTML()}
+  ${matCardHTML()}
 
   <div class="section-title"><h2>모의고사 시작</h2><span style="font-size:11.5px;color:var(--muted)">실제 CBT 화면과 같게</span></div>  <div class="modes">
     <button class="mode" data-act="open-rounds">
@@ -729,6 +882,7 @@ function studyHTML() {
     <span class="count mono">완료 ${n} / ${m}</span>
   </div>
   <p class="hint">최근 ${(SD.recentRounds || []).length || 11}회차(57~78회) 기출을 <b>원리 → 함정 → 기출</b> 순서로 묶었습니다. 시험을 풀기 전에 과목별로 훑어보세요.</p>
+  ${matBannerHTML()}
   <div class="sfilter">${tabs}</div>
   <div class="slist">${rows || `<p class="hint" style="margin:12px 2px">이 과목군에는 아직 주제가 없습니다.</p>`}</div>`;
 }
@@ -788,6 +942,8 @@ function studyDetailHTML() {
       <p class="sd-lead">${esc(t.lead)} · ${esc(t.gl || "")} · 최근 ${t.freq}회 출제</p>
     </div>
   </div>
+
+  ${MAT_OF_TOPIC[t.id] != null ? `<button class="sd-matbtn" type="button" data-act="mat-open" data-i="${MAT_OF_TOPIC[t.id]}" data-from="studyDetail"><span aria-hidden="true">🖼️</span><span style="flex:1 1 auto;min-width:0">이 주제를 그림으로 보기 <small>— ${esc((MT.topics[MAT_OF_TOPIC[t.id]] || {}).title || "")}</small></span><span class="go">›</span></button>` : ""}
 
   <section class="sd-why">
     <div class="sd-k"><span class="no">1</span>핵심 원리 <span class="sub">— 왜 그럴까?</span></div>
@@ -858,6 +1014,139 @@ function askStudyAI(t, el) {
       setTimeout(() => { l.textContent = before; }, 2400);
     }
   });
+}
+
+
+/* ─────────────────────────  그림으로 이해하기 · 용접재료  ───────────────────────── */
+function matCardHTML() {
+  if (!MT.topics || !MT.topics.length) return "";
+  return `<button class="mat-entry" data-act="mat-open" data-from="home">
+    <span class="ic">🖼️</span>
+    <span class="body">
+      <span class="t">그림으로 이해하기 <span class="tag">용접재료</span></span>
+      <span class="s">그림 ${MT.topics.length}장으로 잡는 원리 · 함정 OX 퀴즈 ${(MT.quiz || []).length}문제</span>
+      <span class="cnt mono">변태점 · 열처리 4형제 · 예민화 · 알루미늄·주철 · 비철</span>
+    </span>
+    <span class="go">›</span>
+  </button>`;
+}
+
+function matBannerHTML() {
+  if (!MT.topics || !MT.topics.length) return "";
+  return `<button class="mat-banner" data-act="mat-open" data-from="study">
+    <span class="ic">🖼️</span>
+    <span style="flex:1 1 auto;min-width:0">
+      <span class="t">그림으로 이해하기 · 용접재료</span>
+      <span class="s">그림 ${MT.topics.length}장 + 함정 OX 퀴즈 ${(MT.quiz || []).length}문제 — 용접재료 주제를 그림으로 먼저 잡기</span>
+    </span>
+    <span class="go">›</span>
+  </button>`;
+}
+
+function matCardBody(t, i) {
+  const table = t.table ? `<div class="mat-tablewrap"><table class="mat-table">
+      <thead><tr>${t.table.head.map(h => `<th>${esc(h)}</th>`).join("")}</tr></thead>
+      <tbody>${t.table.rows.map(r => `<tr>${r.map(c => `<td>${esc(c)}</td>`).join("")}</tr>`).join("")}</tbody>
+    </table></div>` : "";
+  const lines = (t.lines || []).map(x => `<li>${x}</li>`).join("");
+  const tk = (t.topicIds || []).map(studyTopic).find(Boolean);
+  const more = tk ? `<button class="mat-more" type="button" data-act="mat-topic" data-topic="${esc(tk.id)}">📖 학습실 ‘${esc(tk.t)}’ 주제로 이어 보기 ›</button>` : "";
+  return `<article class="mat-card" id="mat-${i}" data-mat="${i}">
+    <div class="mat-top"><span class="mat-no mono">${String(t.no).padStart(2, "0")}</span><span class="mat-tag">용접재료 · 그림으로 이해하기</span></div>
+    <h3 class="mat-title">${esc(t.title)}</h3>
+    <button class="mat-fig" type="button" data-act="mat-zoom" data-i="${i}" aria-label="${esc(t.title)} 그림 크게 보기">
+      <img src="${esc(t.img)}" alt="${esc(t.alt || t.title)}">
+      <span class="zoomhint">🔍 눌러서 크게 보기</span>
+    </button>
+    <ul class="mat-lines">${lines}</ul>
+    ${table}
+    ${more}
+  </article>`;
+}
+
+function oxScore() {
+  const list = MT.quiz || [];
+  let ok = 0, done = 0;
+  list.forEach(x => { const v = oxAns[x.n]; if (v != null) { done++; if (v === x.a) ok++; } });
+  return { ok, done, wrong: done - ok, total: list.length };
+}
+
+function oxHeadHTML() {
+  const s = oxScore();
+  const pct = s.total ? Math.round(s.done / s.total * 100) : 0;
+  const sub = s.done === 0 ? "O·X 버튼을 누르면 바로 정답과 한 줄 해설이 나옵니다."
+    : s.done < s.total ? `풀이 ${s.done} / ${s.total}문제 · 틀림 ${s.wrong}문제`
+    : s.wrong === 0 ? `${s.total}문제 모두 맞혔습니다! 🎉`
+    : `${s.total}문제 중 ${s.ok}문제 맞힘 · 틀린 ${s.wrong}문제만 다시 풀어 보세요.`;
+  return `<div class="oxhead" id="oxHead">
+    <div class="oxscore"><span class="k">함정 OX 퀴즈</span><span class="v mono">맞힘 <b>${s.ok}</b> / ${s.total}</span></div>
+    <div class="oxsub">${sub}</div>
+    <div class="oxbar"><i style="width:${pct}%"></i></div>
+    <div class="oxacts">
+      <button class="btn ghost" type="button" data-act="ox-retry" ${s.wrong ? "" : "disabled"}>오답만 다시 풀기${s.wrong ? ` (${s.wrong})` : ""}</button>
+      <button class="btn ghost" type="button" data-act="ox-reset" ${s.done ? "" : "disabled"}>전체 초기화</button>
+    </div>
+  </div>`;
+}
+
+function oxCardHTML(n) {
+  const x = (MT.quiz || []).find(q => q.n === n);
+  if (!x) return "";
+  const v = oxAns[n], done = v != null, right = done && v === x.a;
+  const btn = (val, label) => {
+    let c = "oxb " + (val === "O" ? "o" : "x");
+    if (done) {
+      if (v === val) c += right ? " rightpick" : " wrongpick";
+      if (x.a === val) c += " trueans";
+    }
+    return `<button class="${c}" type="button" data-act="ox-pick" data-n="${n}" data-v="${val}" aria-pressed="${v === val}"${done ? " disabled" : ""}>${label}</button>`;
+  };
+  return `<div class="oxq${done ? (right ? " right" : " wrong") : ""}" data-ox="${n}">
+    <div class="ox-top"><span class="ox-num mono">Q${n}</span>${done ? `<span class="ox-res ${right ? "ok" : "ng"}">${right ? "정답" : "오답"}</span>` : ""}</div>
+    <p class="ox-q">${esc(x.q)}</p>
+    <div class="ox-btns">${btn("O", "O")}${btn("X", "X")}</div>
+    ${done ? `<div class="ox-fb"><span class="r ${right ? "ok" : "ng"}">${right ? "✅ 맞았어요!" : "❌ 아쉬워요!"}</span> · <b>정답 ${x.a}</b> — ${esc(x.w)}</div>` : ""}
+  </div>`;
+}
+
+function oxRefresh(n) {
+  const el = document.querySelector('[data-ox="' + n + '"]');
+  if (el) {
+    const wrap = document.createElement("div");
+    wrap.innerHTML = oxCardHTML(n);
+    el.replaceWith(wrap.firstElementChild);
+  }
+  const head = document.getElementById("oxHead");
+  if (head) {
+    const wrap = document.createElement("div");
+    wrap.innerHTML = oxHeadHTML();
+    head.replaceWith(wrap.firstElementChild);
+  }
+}
+
+function materialsHTML() {
+  if (!MT.topics || !MT.topics.length) return `<div class="topbar"><button class="back" data-act="mat-back" aria-label="뒤로">‹</button><h2>🖼️ 그림으로 이해하기</h2></div><p class="hint">그림 자료를 읽지 못했습니다.</p>`;
+  const quizN = (MT.quiz || []).length;
+  const tabs = `<div class="tabs mat-tabs">
+    <button class="tab${matTab === "cards" ? " on" : ""}" type="button" data-act="mat-tab" data-tab="cards">🖼️ 그림 정리 <span class="tcount mono">${MT.topics.length}</span></button>
+    <button class="tab${matTab === "quiz" ? " on" : ""}" type="button" data-act="mat-tab" data-tab="quiz">⭕ 함정 OX <span class="tcount mono">${quizN}</span></button>
+  </div>`;
+  let inner = "";
+  if (matTab === "quiz") {
+    inner = oxHeadHTML() + `<div class="oxlist">${(MT.quiz || []).map(q => oxCardHTML(q.n)).join("")}</div>`;
+  } else {
+    const chips = MT.topics.map((t, i) => `<button type="button" data-act="mat-jump" data-i="${i}"><b class="mono">${String(t.no).padStart(2, "0")}</b>${esc(t.key || t.title)}</button>`).join("");
+    inner = `<div class="mat-chips">${chips}</div>${MT.topics.map(matCardBody).join("")}<p class="mat-note">${esc(MT.credit || "")}</p>`;
+  }
+  return `
+  <div class="topbar">
+    <button class="back" data-act="mat-back" aria-label="뒤로">‹</button>
+    <h2>🖼️ 그림으로 이해하기</h2>
+    <span class="count mono">용접재료 ${MT.topics.length}주제</span>
+  </div>
+  <p class="hint">${esc(MT.intro || "")}</p>
+  ${tabs}
+  ${inner}`;
 }
 
 /* ─────────────────────────  ROUNDS  ───────────────────────── */
@@ -979,6 +1268,7 @@ function openExam(cfg) {
     i: 0, left: cfg.minutes * 60, minutes: cfg.minutes,
     paused: false, done: false, startedAt: Date.now()
   };
+  examExpShown = false; examAuto = false;
   view = "exam"; rtab = "wrong"; sheetOpen = false;
   render();
   saveSession();
@@ -1004,10 +1294,12 @@ function updateClock() {
 function qCardHTML(q, i, ansSel, mode) {
   const opts = q.choices.map((c, k) => {
     const sel = ansSel === k + 1;
-    return `<button class="opt${sel ? " sel" : ""}" data-act="pick" data-idx="${k}" aria-pressed="${sel}">
+    const ans = examExpShown && k + 1 === q.ans;
+    return `<button class="opt${sel ? " sel" : ""}${ans ? " ans" : ""}" data-act="pick" data-idx="${k}" aria-pressed="${sel}">
       <span class="bub">${CIRC[k]}</span>
       ${c.t ? `<span class="opt-t">${esc(c.t)}</span>` : `<span class="imgwrap"><img src="${esc(c.img)}" alt="보기 ${CIRC[k]} 그림"></span>`}
       ${c.t && c.img ? `<span class="imgwrap"><img src="${esc(c.img)}" alt=""></span>` : ""}
+      ${k + 1 === q.ans ? `<span class="ansmark" aria-hidden="true">정답</span>` : ""}
     </button>`;
   }).join("");
   return `
@@ -1017,7 +1309,43 @@ function qCardHTML(q, i, ansSel, mode) {
   </div>
   <p class="qtext"><span class="qn mono">${String(q.no).padStart(2, "0")}</span>${esc(q.q)}</p>
   ${q.fig ? `<div class="qfig"><img src="${esc(q.fig)}" alt="문제 그림"></div>` : ""}
-  <div class="opts" id="opts">${opts}</div>`;
+  <div class="opts" id="opts">${opts}</div>
+  ${solHTML(q)}`;
+}
+
+/* ── 문제 풀이 중 정답·해설 바로 보기 — 답안·채점에는 손대지 않는다 ── */
+function solHTML(q) {
+  const my = exam ? exam.ans[exam.i] : null;
+  const shown = examExpShown;
+  const ansTxt = lblOf(q, q.ans - 1);
+  const mine = my == null ? "" : `<span class="my ${my === q.ans ? "ok" : "ng"}">내 선택 ${CIRC[my - 1]} · ${my === q.ans ? "정답" : "오답"}</span>`;
+  const body = q.exp ? esc(q.exp) : "이 문항은 아직 해설이 없습니다. 아래 버튼으로 AI에게 원리를 물어보세요.";
+  return `<div class="solarea" id="solArea">
+    <button class="solbtn${shown ? " on" : ""}" type="button" data-act="exam-exp" aria-expanded="${shown}" aria-controls="solBody">
+      <span class="ic" aria-hidden="true">📖</span><span class="lbl">${shown ? "정답·해설 숨기기" : "정답·해설 보기"}</span><span class="arw" aria-hidden="true">▼</span>
+    </button>
+    <div class="solbody" id="solBody"${shown ? "" : " hidden"}>
+      <div class="sol-ans"><span class="k">정답</span><span class="v">${esc(ansTxt)}</span>${mine}</div>
+      <div class="sol-exp">${body}</div>
+      <button class="aibtn" type="button" data-act="ask-ai" data-qid="${esc(q.id)}" data-my="${my == null ? "" : my}">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M15 5.5A2.5 2.5 0 0 0 12.5 3H5a2 2 0 0 0-2 2v7.5A2.5 2.5 0 0 0 5.5 15"/></svg>
+        <span class="albl">AI한테 추가 설명 질문하기 (복사)</span>
+      </button>
+    </div>
+    <button class="autotog${examAuto ? " on" : ""}" type="button" data-act="exam-auto" aria-pressed="${examAuto}"><span class="sw" aria-hidden="true"></span><span>선택하면 바로 정답·해설</span></button>
+  </div>`;
+}
+
+function refreshSol() {
+  const q = exam && exam.qs[exam.i];
+  if (!q) return;
+  const area = document.getElementById("solArea");
+  if (area) {
+    const wrap = document.createElement("div");
+    wrap.innerHTML = solHTML(q);
+    area.replaceWith(wrap.firstElementChild);
+  }
+  document.querySelectorAll("#opts .opt").forEach((b, idx) => b.classList.toggle("ans", examExpShown && idx + 1 === q.ans));
 }
 
 function examHTML() {
@@ -1071,10 +1399,13 @@ function pick(k) {
   saveSession();
   const opts = document.querySelectorAll("#opts .opt");
   opts.forEach((b, idx) => { b.classList.toggle("sel", idx === k); b.setAttribute("aria-pressed", String(idx === k)); });
+  if (examAuto) { examExpShown = true; refreshSol(); }
+  else if (examExpShown) refreshSol();
   if (sheetOpen) drawSheet();
 }
 function go(i) {
   if (i < 0 || i >= exam.qs.length) return;
+  examExpShown = false;
   exam.i = i; syncExam();
   saveSession();
   window.scrollTo({ top: 0, behavior: "smooth" });
@@ -1110,6 +1441,16 @@ function renderLayers() {
           <p style="font-size:12.5px;color:var(--muted);margin-top:6px">타이머가 멈춰 있는 동안 시험 시간은 줄지 않습니다.</p>
           <button class="btn primary" data-act="resume">계속 풀기</button>
         </div>
+      </div>`;
+    }
+  }
+  if (view === "materials" && matZoom >= 0) {
+    const t = (MT.topics || [])[matZoom];
+    if (t) {
+      html += `<div class="zoomveil" role="dialog" aria-label="그림 크게 보기">
+        <div class="zoom-bar"><b>${esc(t.title)}</b><button class="zoom-close" type="button" data-act="mat-zoom-close" aria-label="확대 닫기">✕</button></div>
+        <div class="zoom-stage"><img src="${esc(t.img)}" alt="${esc(t.alt || t.title)}"></div>
+        <div class="zoom-hint">손가락으로 밀어 좌우로 볼 수 있어요 · ✕ 또는 뒤로가기로 닫기</div>
       </div>`;
     }
   }
@@ -1356,6 +1697,7 @@ function render() {
   else if (view === "review") app.innerHTML = reviewHTML();
   else if (view === "study") app.innerHTML = studyHTML();
   else if (view === "studyDetail") app.innerHTML = studyDetailHTML();
+  else if (view === "materials") app.innerHTML = materialsHTML();
   renderLayers();
 }
 
@@ -1535,6 +1877,64 @@ function act(a, el) {
       if (t) askStudyAI(t, el);
       break;
     }
+    case "mat-open": {
+      matTab = "cards";
+      matReturn = el.dataset.from || "home";
+      matZoom = -1;
+      view = "materials";
+      window.scrollTo(0, 0);
+      render();
+      const mi = el.dataset.i == null ? -1 : Number(el.dataset.i);
+      if (mi >= 0) setTimeout(() => { const c = document.getElementById("mat-" + mi); if (c) c.scrollIntoView({ block: "start" }); }, 30);
+      break;
+    }
+    case "mat-back": matZoom = -1; view = matReturn || "home"; render(); break;
+    case "mat-tab": matTab = el.dataset.tab === "quiz" ? "quiz" : "cards"; render(); window.scrollTo(0, 0); break;
+    case "mat-jump": {
+      const c = document.getElementById("mat-" + Number(el.dataset.i));
+      if (c) c.scrollIntoView({ block: "start" });
+      break;
+    }
+    case "mat-zoom": matZoom = Number(el.dataset.i); renderLayers(); break;
+    case "mat-zoom-close": matZoom = -1; renderLayers(); break;
+    case "mat-topic": {
+      const t = studyTopic(el.dataset.topic);
+      if (!t) break;
+      studyId = t.id;
+      Object.keys(studyPicked).forEach(k => delete studyPicked[k]);
+      Object.keys(studyShown).forEach(k => delete studyShown[k]);
+      matZoom = -1;
+      view = "studyDetail";
+      window.scrollTo(0, 0);
+      render();
+      break;
+    }
+    case "ox-pick": {
+      const n = Number(el.dataset.n);
+      if (oxAns[n] != null) break;
+      oxAns[n] = el.dataset.v === "X" ? "X" : "O";
+      oxRefresh(n);
+      break;
+    }
+    case "ox-retry": {
+      let k = 0;
+      Object.keys(oxAns).forEach(id => {
+        const x = (MT.quiz || []).find(q => q.n === Number(id));
+        if (x && oxAns[id] !== x.a) { delete oxAns[id]; k++; }
+      });
+      if (!k) { toast("틀린 문제가 없습니다"); break; }
+      render();
+      toast(`틀린 ${k}문제를 다시 풀 수 있게 했습니다`);
+      break;
+    }
+    case "ox-reset": oxAns = {}; render(); break;
+    case "exam-exp": examExpShown = !examExpShown; refreshSol(); break;
+    case "exam-auto": {
+      examAuto = !examAuto;
+      if (examAuto && exam && exam.ans[exam.i] != null) examExpShown = true;
+      refreshSol();
+      break;
+    }
     case "start-round": askRound(Number(el.dataset.round)); break;
     case "round-wrong": closeModal(); startRoundWrong(Number(el.dataset.round)); break;
     case "round-full": {
@@ -1568,7 +1968,7 @@ function act(a, el) {
     case "ask-ai": {
       const q = BY_ID.get(el.dataset.qid);
       if (!q) break;
-      const my = el.dataset.my === "" ? null : Number(el.dataset.my);
+      const my = (view === "exam" && exam) ? exam.ans[exam.i] : (el.dataset.my === "" ? null : Number(el.dataset.my));
       askAI(q, my, el);
       break;
     }
@@ -1639,10 +2039,12 @@ function notifyNativeHome() {
 window.cbtBack = function () {
   if (modal) { closeModal(); return true; }
   if (sheetOpen) { sheetOpen = false; renderLayers(); return true; }
+  if (matZoom >= 0) { matZoom = -1; renderLayers(); return true; }
   if (exam && exam.paused) { exam.paused = false; saveSession(); renderLayers(); return true; }
   if (view === "exam") { askLeave(); return true; }
   if (view === "result") { clearSession(); view = "home"; clearInterval(timerId); render(); return true; }
   if (view === "review") { view = "rounds"; render(); return true; }
+  if (view === "materials") { view = matReturn || "home"; render(); return true; }
   if (view === "studyDetail") { view = "study"; render(); return true; }
   if (view === "study") { view = "home"; render(); return true; }
   if (view === "rounds") { view = "home"; render(); return true; }

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""학습실(v1.0.4) 검증 — 로컬 저장소 또는 배포본(GitHub Pages).
+"""학습실(v1.0.4 기능) 검증 — 로컬 저장소 또는 배포본(GitHub Pages).
 
 검사 항목
  A. 데이터 — 30주제 · 기출 ID 존재·최근 회차 · 빈도 1회 이상 · 과목군 5개
@@ -12,7 +12,7 @@
  G. AI 복사 — 클립보드에 주제·원리·공식이 들어간다
  H. 뒤로가기 — 상세→목록→홈, cbtBack/cbtIsHome
  I. 콘솔 오류 0 · 390/360px 가로 넘침 0
- J. download.html — v1.0.4 APK 링크 200·6MB 이상
+ J. download.html — v1.0.5 APK 링크 200·6MB 이상
 
 실행: python3 tools/verify-study.py [--live]
 """
@@ -220,11 +220,11 @@ def main():
         # ── J. download.html ────────────────────────────────────
         page.goto(BASE + 'download.html', wait_until='networkidle')
         href = page.locator('#apkBtn').get_attribute('href')
-        check('APK 링크 v1.0.4', 'welding-cbt-v1.0.4.apk' in href, href)
-        resp = page.request.get(BASE + 'downloads/welding-cbt-v1.0.4.apk')
+        check('APK 링크 v1.0.5', 'welding-cbt-v1.0.5.apk' in href, href)
+        resp = page.request.get(BASE + 'downloads/welding-cbt-v1.0.5.apk')
         check('APK 200 · 6MB 이상', resp.ok and len(resp.body()) > 6 * 1024 * 1024,
               f'{resp.status} · {len(resp.body()) / 1048576:.2f}MB')
-        check('다운로드 페이지 v1.0.4 표기', 'v1.0.4' in page.content())
+        check('다운로드 페이지 v1.0.5 표기', 'v1.0.5' in page.content())
 
         browser.close()
     if httpd:

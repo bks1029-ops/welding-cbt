@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""뒤로가기(cbtBack) 집중 검증 — v1.0.1 수정 확인용.
+"""뒤로가기(cbtBack) 집중 검증 — v1.0.1 수정 확인용(회차 수 31 기준).
 
 안드로이드 뒤로가기가 의존하는 계약만 빠르게 확인한다(스크린샷·대용량 렌더 없음):
 
@@ -73,7 +73,7 @@ def main():
         print('\nB. 회차별 풀기 → 뒤로')
         pg.click('[data-act="open-rounds"]')
         pg.wait_for_timeout(250)
-        check('회차 목록', pg.locator('[data-act="start-round"]').count() == 21,
+        check('회차 목록', pg.locator('[data-act="start-round"]').count() == 31,
               str(pg.locator('[data-act="start-round"]').count()))
         check('홈 아님을 알림', pg.evaluate('() => window.__atHome') is False)
         check('cbtBack() true', pg.evaluate('() => window.cbtBack()') is True)

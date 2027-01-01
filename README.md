@@ -11,9 +11,9 @@
 | 저장소 | `bks1029-ops/welding-cbt` (public, `main` → GitHub Pages) |
 | 앱 이름 | **용접기능장 CBT** |
 | 패키지(applicationId) | `com.bks892.weldingcbt` |
-| 버전 | versionCode `5` · versionName `1.0.4` |
+| 버전 | versionCode `6` · versionName `1.0.5` |
 | SDK | minSdk 24 · targetSdk 36 · compileSdk 36 |
-| APK | `downloads/welding-cbt-v1.0.4.apk` (6.53MB · SHA-256 `243709361a5daf535eca0671e2dc3cfc6ed556d988588e2a12f4ff8693c5a171`) |
+| APK | `downloads/welding-cbt-v1.0.5.apk` (6.81MB · SHA-256 `cd176672e9354ae6a33c488216ebb1b9af9a54c69d04e2f4b5c7686fb21f982b`) |
 | 진입 화면 | `https://appassets.androidplatform.net/assets/www/index.html` (WebViewAssetLoader) |
 
 ## 파일
@@ -23,9 +23,12 @@
 | `index.html` | 화면 전체(HTML+CSS+JS 한 파일). `data.js`·`study.js`를 `<script>`로 읽는다 |
 | `data.js` | `questions.json` + 그림 137장(base64) — `pack.py`가 만든다 |
 | `study.js` | 학습실 30주제 원고(원리·함정·기출 ID·빈도) — `tools/build_study.py`가 `questions.json`과 대조해 만든다 |
+| `materials.js` | 그림으로 이해하기 · 용접재료 — 도해 5주제 요약 + 함정 OX 퀴즈 24문제(정답·해설) |
+| `assets/materials/*.png` | 개념 도해 5장(뮤즈·제미나이 2027-01-01 원문, 256색 최적화 PNG · 2778px) |
 | `tools/study_topics.py` | 학습실 30주제 원고(편집용) |
 | `tools/build_study.py` | 원고 검증(문항 ID·빈도) → `study.js` 생성 |
 | `tools/verify-study.py` | 학습실 검증 — 홈 진입·필터·상세·기출 정답·이해 완료·뒤로가기·콘솔·가로 넘침 (`--live` 가능) |
+| `tools/verify-v105.py` | v1.0.5 검증 — 그림 5주제·OX 24·문제 풀이 중 정답·해설·오타 수정·기존 흐름 회귀 (`--live` 가능) |
 | `questions.json` | 문항 원본(편집용). 회차를 추가하면 `pack.py`로 `data.js` 재생성 |
 | `pack.py` | `questions.json` → `data.js` (그림 인라인) |
 | `download.html` | 설치 안내 페이지(APK 내려받기·아이폰 웹 안내) |
@@ -42,6 +45,13 @@
 
 ## 웹/앱 공통 동작
 
+* **🖼️ 그림으로 이해하기 · 용접재료(v1.0.5)**: 홈의 그림 카드(또는 학습실 목록 배너·용접재료 6개 주제 상세의 [이 주제를 그림으로 보기])로 들어간다.
+  도해 5주제(철의 변태점 · 열처리 4형제 · 스테인리스 예민화 · 알루미늄과 주철 · 비철 이름표)를 그림 + 핵심 정리 카드로 읽고,
+  그림을 누르면 크게(1900px, 가로 스크롤) 볼 수 있다. 두 번째 탭 **함정 OX 24문제**는 O·X를 누르면 바로 정오답과 한 줄 해설이 나오고,
+  `맞힘 X / 24` 점수·`오답만 다시 풀기`·`전체 초기화`가 있다. 원문은 `projects/ai-collab-hub/welding/2027-01-01-materials-explainer.md`.
+* **문제 풀이 중 정답·해설 보기(v1.0.5)**: 시험 화면 보기 아래의 **[정답·해설 보기]** 를 누르면 제출 전에도 정답 보기 초록 강조·정답 배지·해설 전문·`AI 질문 복사`가 펼쳐진다.
+  다시 누르면 접히고(`정답·해설 숨기기`), 다음/이전 문제로 넘어가면 접힌 채로 시작한다. 작은 토글 **선택하면 바로 정답·해설**을 켜면 보기를 고르는 즉시 펼쳐진다.
+  답안(`exam.ans`)·채점·OMR·타이머는 건드리지 않는다.
 * **📖 학습실(v1.0.4)**: 홈의 **학습실 (최근 기출 원리 공부)** 카드로 들어가 30개 주제를 읽는다.
   과목 필터(전체·용접공학·용접재료·용접설계시공·검사·자동화·공업경영)와 주제 카드의 **최근 N회 출제** 배지가 있고,
   상세 화면은 **① 핵심 원리(왜 그럴까) → ② 시험 함정·공식 → ③ 최근 기출 2~3문항(보기를 눌러 정답·해설 확인)** 순서다.
