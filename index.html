@@ -727,6 +727,30 @@ img{max-width:100%;height:auto}
 .rvresult .rvr-sub b{color:#fff}
 .rvresult .scbar{margin-top:14px}
 .rvr-links{display:flex;flex-direction:column;gap:8px;margin-top:12px}
+
+/* ── v1.0.7: 약점 집중 복습 ── */
+.weakcard{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:14px;margin-top:12px;box-shadow:var(--shadow)}
+.weak-head{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.weak-k{font-size:13px;font-weight:800;letter-spacing:.02em;color:var(--book)}
+.weak-prog{margin-left:auto;font-size:11px;color:var(--muted);font-weight:600}
+.weak-lead{font-size:12px;color:var(--muted);line-height:1.5;margin:5px 0 0}
+.weak-lock{font-size:12.5px;color:var(--ink-2);line-height:1.55;margin:7px 0 0}
+.weak-perfect{font-size:13px;font-weight:700;color:var(--ok);line-height:1.5;margin:8px 0 0}
+.weakbar{height:6px;border-radius:99px;background:var(--paper-2);border:1px solid var(--line);overflow:hidden;margin-top:9px}
+.weakbar i{display:block;height:100%;background:linear-gradient(90deg,var(--book-2),var(--book));border-radius:99px}
+.weak-now{margin-top:11px;background:linear-gradient(140deg,#7a4d10,#a66a17)}
+.weakcard .rvgo{margin-top:11px}
+.weak-list{display:flex;flex-direction:column;gap:6px;margin-top:11px}
+.weakrow{display:flex;align-items:center;gap:9px;width:100%;text-align:left;border:1.5px solid var(--line);border-radius:12px;padding:9px 10px;background:var(--paper-2)}
+.weakrow:active{transform:scale(.995);border-color:var(--book-2)}
+.weakrow .wk{flex:0 0 auto;min-width:32px;font-size:11px;font-weight:800;color:#fff;background:var(--book);border-radius:8px;padding:4px 6px;text-align:center}
+.weakrow .wm{flex:1 1 auto;min-width:0;display:flex;flex-direction:column;gap:2px}
+.weakrow .wt{font-size:13.5px;font-weight:800;color:var(--ink);line-height:1.35;overflow-wrap:anywhere}
+.weakrow .ws{font-size:11.5px;color:var(--muted)}
+.weakrow .ws b{color:var(--ink-2);font-weight:800}
+.weakrow .wbar{height:4px;border-radius:99px;background:var(--line);overflow:hidden;margin-top:3px}
+.weakrow .wbar i{display:block;height:100%;background:var(--book-2);border-radius:99px}
+.weakrow .wg{flex:0 0 auto;font-size:11.5px;font-weight:700;color:var(--book);white-space:nowrap}
 </style>
 </head>
 <body>
@@ -845,7 +869,7 @@ function saveReview() {
   try {
     if (!rve || rve.done) { localStorage.removeItem(K.review); return; }
     localStorage.setItem(K.review, JSON.stringify({
-      round: rve.round, title: rve.title, ids: rve.ids, ans: rve.ans, i: rve.i,
+      round: rve.round, key: rve.key, title: rve.title, ids: rve.ids, ans: rve.ans, i: rve.i,
       startedAt: rve.startedAt, savedAt: Date.now()
     }));
   } catch (e) {}
@@ -863,7 +887,7 @@ function resumeReview() {
   if (!s) return false;
   const ans = (s.ans || []).slice(0, s.ids.length);
   while (ans.length < s.ids.length) ans.push(null);
-  rve = { round: s.round, title: s.title, ids: s.ids, ans, i: Math.min(Math.max(0, s.i || 0), s.ids.length - 1), done: false, startedAt: s.startedAt || Date.now() };
+  rve = { round: s.round, key: s.key, title: s.title, ids: s.ids, ans, i: Math.min(Math.max(0, s.i || 0), s.ids.length - 1), done: false, startedAt: s.startedAt || Date.now() };
   rvRes = null; modal = null; matZoom = -1;
   view = "rv";
   render();
@@ -931,6 +955,7 @@ function homeHTML() {
       <span class="d mono">${fmtDate(r.ts)}</span>
     </div>`).join("")}</div>` : ""}
 
+  ${weaknessCardHTML()}
   ${studyCardHTML()}
   ${matCardHTML()}
 
@@ -1330,6 +1355,7 @@ function roundsHTML() {
     <span class="count mono">${D.rounds.length}회차</span>
   </div>
   <p class="hint">푼 회차를 누르면 <b>전체 60문항</b>, <b>틀린 문항만 보기</b>, <b>틀린 것만 복습하기</b> 중에서 고를 수 있어요. 풀다 만 회차는 <b>이어서 풀기</b>를 먼저 물어봅니다.</p>
+  ${weaknessCardHTML()}
   <div class="roundlist">${rows}</div>`;
 }
 
@@ -1867,12 +1893,14 @@ function sortQids(ids) {
   return ids.map(id => BY_ID.get(id)).filter(Boolean)
     .sort((a, b) => (a.round - b.round) || (a.no - b.no)).map(q => q.id);
 }
-function beginReview(round, ids, title) {
+function reviewKey(round, key) { return key || (round != null ? "round:" + round : "review"); }
+function beginReview(round, ids, title, key) {
   const qids = sortQids(ids);
   if (!qids.length) { toast("복습할 오답이 없습니다"); return; }
+  const rkey = reviewKey(round, key);
   const saved = readSavedReview();
-  if (saved && saved.round === round) {
-    rvPending = { round, ids: qids, title };
+  if (saved && saved.key === rkey) {
+    rvPending = { round, ids: qids, title, key: rkey };
     modal = {
       title: "복습하던 기록이 있어요",
       body: `<strong>${esc(title || (round ? round + "회" : "복습"))}</strong> 복습을 하다가 멈췄어요.<br><b>${saved.i + 1} / ${saved.ids.length}번</b> · 답변 ${(saved.ans || []).filter(a => a != null).length}개<br><br>이어서 복습할까요, 처음부터 다시 볼까요?`,
@@ -1885,13 +1913,13 @@ function beginReview(round, ids, title) {
     };
     renderLayers(); return;
   }
-  startReviewRun(round, qids, title);
+  startReviewRun(round, qids, title, rkey);
 }
-function startReviewRun(round, ids, title) {
+function startReviewRun(round, ids, title, key) {
   const qids = sortQids(ids);
   if (!qids.length) { toast("복습할 오답이 없습니다"); return; }
   rvPending = null; modal = null; matZoom = -1; studyReturn = null;
-  rve = { round, title: title || (round ? round + "회" : "복습"), ids: qids,
+  rve = { round, key: reviewKey(round, key), title: title || (round ? round + "회" : "복습"), ids: qids,
           ans: new Array(qids.length).fill(null), i: 0, done: false, startedAt: Date.now() };
   rvRes = null;
   view = "rv"; sheetOpen = false;
@@ -2069,7 +2097,7 @@ function rvFinish() {
   if (!rve) return;
   const items = rve.ids.map((id, i) => { const q = BY_ID.get(id); const my = rve.ans[i]; return { q, my, ok: my === q.ans }; });
   const ok = items.filter(x => x.ok).length;
-  rvRes = { round: rve.round, title: rve.title, total: items.length, ok, wrongIds: items.filter(x => !x.ok).map(x => x.q.id), items };
+  rvRes = { round: rve.round, key: rve.key, title: rve.title, total: items.length, ok, wrongIds: items.filter(x => !x.ok).map(x => x.q.id), items };
   rve.done = true;
   clearReview();
   modal = null; matZoom = -1;
@@ -2099,6 +2127,127 @@ function resumeBannersHTML() {
     </div>`;
   }
   return h;
+}
+
+/* ─────────────────────────  v1.0.7 약점 집중 복습 (3회차+ 기록 누적 분석)  ───────────────────────── */
+function recordWrongIds(rec) {
+  if (!rec || rec.mode !== "round" || rec.round == null) return [];
+  if (Array.isArray(rec.wrongIds)) return rec.wrongIds.filter(id => BY_ID.has(id));
+  const qs = ALL.filter(q => q.round === rec.round);
+  // 구버전 호환: 틀린 문항 ID 가 없어도 lastAnswers 가 있으면 정답과 다른 문항을 틀린 것으로 본다
+  if (rec.lastAnswers && typeof rec.lastAnswers === "object") {
+    return qs.filter(q => rec.lastAnswers[q.id] !== q.ans).map(q => q.id);
+  }
+  return [];
+}
+function weakShort(st) { return String((st && st.t) || "").split(" — ")[0]; }
+function weakLabel(st) {
+  const mi = MAT_OF_TOPIC[st.id];
+  const mt = mi != null ? (MT.topics || [])[mi] : null;
+  return (mt && mt.key) ? mt.key : weakShort(st);
+}
+function weaknessStats() {
+  const recs = history().filter(x => x && x.mode === "round");
+  const roundSet = new Set(recs.map(r => r.round));
+  const attempts = recs.length;
+  const progress = Math.min(3, Math.max(roundSet.size, attempts));
+  const qualified = roundSet.size >= 3 || attempts >= 3;
+  const qstat = new Map();     // qid -> {seen, wrong, lastTs}
+  const tstat = new Map();     // topicId -> {id, wrong, seen, lastTs, qids:Set}
+  recs.forEach(rec => {
+    const wids = new Set(recordWrongIds(rec));
+    const rqs = ALL.filter(q => q.round === rec.round);
+    rqs.forEach(q => {
+      const e = qstat.get(q.id) || { seen: 0, wrong: 0, lastTs: 0 };
+      e.seen++;
+      if (wids.has(q.id)) { e.wrong++; e.lastTs = Math.max(e.lastTs, rec.ts || 0); }
+      qstat.set(q.id, e);
+      const st = studyForQuestion(q);
+      if (st) {
+        const te = tstat.get(st.id) || { id: st.id, wrong: 0, seen: 0, lastTs: 0, qids: new Set() };
+        te.seen++;
+        if (wids.has(q.id)) { te.wrong++; te.lastTs = Math.max(te.lastTs, rec.ts || 0); te.qids.add(q.id); }
+        tstat.set(st.id, te);
+      }
+    });
+  });
+  const topics = [...tstat.values()].filter(t => t.wrong > 0).map(t => {
+    const st = STUDY_BY_ID[t.id];
+    return { id: t.id, st, wrong: t.wrong, seen: t.seen, lastTs: t.lastTs, qids: [...t.qids],
+             rate: t.seen ? Math.round(t.wrong / t.seen * 100) : 0 };
+  });
+  topics.sort((a, b) => (b.wrong - a.wrong) || (b.rate - a.rate) || (b.lastTs - a.lastTs));
+  const topicRate = {};
+  topics.forEach(t => { topicRate[t.id] = t.rate; });
+  const cand = [];
+  qstat.forEach((v, qid) => {
+    if (v.wrong <= 0) return;
+    const q = BY_ID.get(qid);
+    if (!q) return;
+    const st = studyForQuestion(q);
+    cand.push({ q, wrong: v.wrong, lastTs: v.lastTs, topic: st ? st.id : "", rate: st ? (topicRate[st.id] || 0) : 0 });
+  });
+  const byQ = (x, y) => (x.q.round - y.q.round) || (x.q.no - y.q.no);
+  const repeated = cand.filter(c => c.wrong >= 2)
+    .sort((x, y) => (y.wrong - x.wrong) || (y.rate - x.rate) || (y.lastTs - x.lastTs) || byQ(x, y));
+  const picked = new Set(repeated.map(c => c.q.id));
+  const out = repeated.slice();
+  topics.forEach(t => {
+    cand.filter(c => c.wrong === 1 && c.topic === t.id && !picked.has(c.q.id))
+      .sort((x, y) => (y.lastTs - x.lastTs) || byQ(x, y))
+      .forEach(c => { if (!picked.has(c.q.id)) { picked.add(c.q.id); out.push(c); } });
+  });
+  cand.filter(c => c.wrong === 1 && !picked.has(c.q.id))
+    .sort((x, y) => (y.lastTs - x.lastTs) || byQ(x, y))
+    .forEach(c => { if (!picked.has(c.q.id)) { picked.add(c.q.id); out.push(c); } });
+  const pick = out.slice(0, 30).map(c => c.q.id);
+  const wrongAllIds = cand.slice().sort((x, y) => (y.wrong - x.wrong) || (y.lastTs - x.lastTs) || byQ(x, y)).map(c => c.q.id);
+  return { recs, rounds: roundSet.size, attempts, progress, qualified, topics, pick, wrongAllIds };
+}
+function weaknessCardHTML() {
+  const s = weaknessStats();
+  const head = (right) => `<div class="weak-head"><span class="weak-k">🎯 약점 집중 복습</span><span class="weak-prog mono">${right}</span></div>`;
+  if (!s.attempts) {
+    return `<section class="weakcard" id="weakCard" data-weak="locked">
+      ${head("0 / 3회")}
+      <p class="weak-lock">현재 0/3회 완료 · 3회차 이상 풀면 자주 틀리는 약점 분석이 열려요.</p>
+      <div class="weakbar"><i style="width:0%"></i></div>
+    </section>`;
+  }
+  if (!s.qualified) {
+    return `<section class="weakcard" id="weakCard" data-weak="locked">
+      ${head(`${s.progress} / 3회`)}
+      <p class="weak-lock">현재 ${s.progress}/3회 완료 · 3회차 이상 풀면 자주 틀리는 약점 분석이 열려요.</p>
+      <div class="weakbar"><i style="width:${Math.round(s.progress / 3 * 100)}%"></i></div>
+      ${s.wrongAllIds.length ? `<button class="rvgo small weak-now" type="button" data-act="weak-all"><span class="ic" aria-hidden="true">📖</span><span class="tx"><b>지금까지 틀린 문제 복습하기 (${s.wrongAllIds.length}문항)</b><span>지금까지 틀린 문항만 모아 복습 모드로 바로 들어갑니다</span></span><span class="go" aria-hidden="true">›</span></button>` : ""}
+    </section>`;
+  }
+  if (!s.pick.length) {
+    return `<section class="weakcard" id="weakCard" data-weak="perfect">
+      ${head(`${s.rounds}개 회차 분석`)}
+      <p class="weak-perfect">지금까지 푼 회차에 틀린 문항이 없어요 — 약점이 없습니다! 🎉</p>
+    </section>`;
+  }
+  const rows = s.topics.slice(0, 5).map((t, i) => `<button class="weakrow" type="button" data-act="weak-topic" data-topic="${esc(t.id)}">
+      <span class="wk mono">${i + 1}위</span>
+      <span class="wm">
+        <span class="wt">${esc(t.st.gl)} · ${esc(weakLabel(t.st))}</span>
+        <span class="ws">오답 <b>${t.wrong}건</b> · 오답률 <b>${t.rate}%</b> · ${esc(t.st.e || "📖")}</span>
+        <span class="wbar"><i style="width:${Math.max(4, t.rate)}%"></i></span>
+      </span>
+      <span class="wg">복습 ›</span>
+    </button>`).join("");
+  const right = `${s.rounds}개 회차 분석${s.attempts > s.rounds ? ` · ${s.attempts}회 응시` : ""}`;
+  return `<section class="weakcard" id="weakCard" data-weak="ready">
+    ${head(right)}
+    <p class="weak-lead">최근에 푼 회차 기록에서 자주 틀리는 토픽과 문항을 모았어요. 토픽을 누르면 그 토픽에서 틀린 문항만 복습합니다.</p>
+    <button class="rvgo weak-main" type="button" data-act="weak-main">
+      <span class="ic" aria-hidden="true">🎯</span>
+      <span class="tx"><b>자주 틀리는 문제 집중 복습 (${s.pick.length}문항)</b><span>2회 이상 틀린 문항 + 오답률 높은 토픽 문항을 모은 추천 · 답을 고르면 학습실·그림이 바로 열려요</span></span>
+      <span class="go" aria-hidden="true">›</span>
+    </button>
+    <div class="weak-list">${rows}</div>
+  </section>`;
 }
 
 /* ─────────────────────────  ROUTER  ───────────────────────── */
@@ -2267,7 +2416,26 @@ function act(a, el) {
     }
     case "review-fresh": {
       const pp = rvPending; modal = null; rvPending = null;
-      if (pp) startReviewRun(pp.round, pp.ids, pp.title);
+      if (pp) startReviewRun(pp.round, pp.ids, pp.title, pp.key);
+      break;
+    }
+    case "weak-main": {
+      const s = weaknessStats();
+      beginReview(null, s.pick, "자주 틀리는 문제 집중 복습", "weak:main");
+      break;
+    }
+    case "weak-topic": {
+      const s = weaknessStats();
+      const t = s.topics.find(x => x.id === el.dataset.topic);
+      if (!t) { toast("집계된 약점 토픽이 없습니다"); break; }
+      beginReview(null, t.qids, `${weakLabel(t.st)} 집중 복습`, "weak:" + t.id);
+      break;
+    }
+    case "weak-all": {
+      const s = weaknessStats();
+      let ids = s.wrongAllIds;
+      if (!ids.length) ids = wrongIds();
+      beginReview(null, ids, "지금까지 틀린 문제 복습", "weak:all");
       break;
     }
     case "rv-pick": rvPick(Number(el.dataset.idx)); break;
@@ -2275,7 +2443,7 @@ function act(a, el) {
     case "rv-next": if (rve) rvGo(rve.i + 1); break;
     case "rv-finish": rvFinish(); break;
     case "rv-exit": saveReview(); view = "home"; render(); break;
-    case "rv-again": if (rvRes && rvRes.wrongIds.length) startReviewRun(rvRes.round, rvRes.wrongIds, rvRes.title); break;
+    case "rv-again": if (rvRes && rvRes.wrongIds.length) startReviewRun(rvRes.round, rvRes.wrongIds, rvRes.title, rvRes.key); break;
     case "rv-zoom": matZoom = Number(el.dataset.i); renderLayers(); break;
     case "rv-study": studyReturn = "rv"; studyId = el.dataset.topic; view = "studyDetail"; window.scrollTo(0, 0); render(); break;
     case "rv-study-back": studyReturn = null; view = "rv"; window.scrollTo(0, 0); render(); break;

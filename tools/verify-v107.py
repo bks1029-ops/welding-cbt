@@ -19,6 +19,7 @@
  J. ins-ndt 도해 — '용접 두께 6.4mm (69회 해설)' 표시(스크린샷)
  K. 회귀 — 즉시 정오답 피드백 기본 ON · 학습실 30 · 그림 29장·OX 96 · 390/360 가로 넘침 0 · 콘솔 오류 0
  L. download.html — v1.0.7 APK 링크 200 · 8MB 이상
+ M. 약점 집중 복습 — 3회차+ 누적 토픽 랭킹(오답·오답률)·구버전 lastAnswers 호환·집중 복습 버튼·토픽별 복습 진입·3회차 미만 진행 표시
 
 실행: python3 tools/verify-v107.py [--live]
 """
@@ -135,6 +136,9 @@ def main():
         page.evaluate('() => window.scrollTo(0, 0)')
         page.wait_for_timeout(150)
         check('기존 홈 모드 버튼 3개 유지', page.locator('[data-act="open-rounds"], [data-act="random"], [data-act="wrong"]').count() == 3)
+        w0 = page.locator('#weakCard')
+        check('홈 약점 카드 — 기록 없으면 0/3회 잠금 안내', w0.count() == 1 and w0.get_attribute('data-weak') == 'locked'
+              and '0 / 3회' in w0.inner_text() and '3회차 이상' in w0.inner_text(), w0.inner_text().replace('\n', ' ')[:80])
 
         # ── C. 75회 48번 ────────────────────────────────────────
         print('\nC. 75회 48번 — 표준 기호·볼록 필릿용접')
@@ -547,6 +551,130 @@ def main():
         page.set_viewport_size({'width': 390, 'height': 844})
         page.wait_for_timeout(120)
         check('콘솔 오류 0', not errs, str(errs[:2]))
+
+        # ── M. 약점 집중 복습 (3회차+ 누적 분석) ────────────────
+        print('\nM. 약점 집중 복습 — 3회차+ 누적 분석')
+        page.goto(BASE, wait_until='networkidle')
+        page.wait_for_timeout(300)
+        # 1회차 기록만: 진행 표시 + 지금까지 틀린 문제 복습하기
+        page.evaluate("""() => {
+            localStorage.removeItem('cbt_session'); localStorage.removeItem('cbt_review');
+            const r75 = CBT_DATA.questions.filter(q => q.round === 75);
+            const la = {}; r75.forEach(q => { la[q.id] = q.ans; });
+            ['75-34', '75-40', '75-48'].forEach(id => { la[id] = 1; });
+            localStorage.setItem('cbt_history', JSON.stringify([{ ts: Date.now() - 1000, mode: 'round', round: 75, title: '75회', total: 60, correct: 57, score: 95, wrongIds: ['75-34', '75-40', '75-48'], lastAnswers: la }]));
+        }""")
+        page.reload(wait_until='networkidle')
+        page.wait_for_timeout(400)
+        wc = page.locator('#weakCard')
+        wct = wc.inner_text().replace('\n', ' ')
+        check('3회차 미만 — 현재 1/3회 완료 · 진행 표시(잠금)', wc.count() == 1 and wc.get_attribute('data-weak') == 'locked'
+              and '현재 1/3회 완료' in wct and '3회차 이상 풀면 자주 틀리는 약점 분석이 열려요' in wct, wct[:120])
+        check('3회차 미만에도 "지금까지 틀린 문제 복습하기 (3문항)" 바로 사용', page.locator('[data-act="weak-all"]').count() == 1
+              and '지금까지 틀린 문제 복습하기 (3문항)' in page.locator('[data-act="weak-all"]').inner_text())
+        page.locator('[data-act="weak-all"]').click()
+        page.wait_for_timeout(300)
+        check('지금까지 틀린 문제 복습하기 → 복습 모드(3문항)', page.evaluate('() => view') == 'rv'
+              and page.evaluate('() => rve.ids') == ['75-34', '75-40', '75-48'] and page.evaluate('() => rve.key') == 'weak:all')
+        page.locator('[data-act="rv-exit"]').click()
+        page.wait_for_timeout(250)
+        page.locator('[data-act="discard-review"]').click()
+        page.wait_for_timeout(150)
+        page.locator('[data-act="discard-review-yes"]').click()
+        page.wait_for_timeout(200)
+        # 4회 응시 시드 — 3개 회차(75회 2회 반복), 72회는 구버전 wrongIds 없이 lastAnswers만
+        page.evaluate("""() => {
+            const t0 = Date.now();
+            const r75 = CBT_DATA.questions.filter(q => q.round === 75);
+            const la75 = {}; r75.forEach(q => { la75[q.id] = q.ans; }); ['75-33', '75-34', '75-40', '75-48'].forEach(id => { la75[id] = 1; });
+            const r74 = CBT_DATA.questions.filter(q => q.round === 74);
+            const la74 = {}; r74.forEach(q => { la74[q.id] = q.ans; });
+            const r72 = CBT_DATA.questions.filter(q => q.round === 72);
+            const la72 = {}; r72.forEach(q => { la72[q.id] = q.ans; }); la72['72-40'] = 99;
+            localStorage.setItem('cbt_history', JSON.stringify([
+              { ts: t0 - 4000, mode: 'round', round: 75, title: '75회', total: 60, correct: 56, score: 93.3, wrongIds: ['75-33', '75-34', '75-40', '75-48'], lastAnswers: la75 },
+              { ts: t0 - 3000, mode: 'round', round: 74, title: '74회', total: 60, correct: 58, score: 96.7, wrongIds: ['74-40', '74-47'], lastAnswers: la74 },
+              { ts: t0 - 2000, mode: 'round', round: 72, title: '72회', total: 60, correct: 59, score: 98.3, lastAnswers: la72 },
+              { ts: t0 - 1000, mode: 'round', round: 75, title: '75회', total: 60, correct: 56, score: 93.3, wrongIds: ['75-33', '75-34', '75-40', '75-48'], lastAnswers: la75 }
+            ]));
+            localStorage.removeItem('cbt_wrong_ids'); localStorage.removeItem('cbt_session'); localStorage.removeItem('cbt_review');
+        }""")
+        page.reload(wait_until='networkidle')
+        page.wait_for_timeout(450)
+        ws = page.evaluate("""() => { const s = weaknessStats(); return { rounds: s.rounds, attempts: s.attempts, qualified: s.qualified, pick: s.pick,
+            top: s.topics.slice(0, 5).map(t => [t.id, t.st.gl, weakLabel(t.st), t.wrong, t.rate]) }; }""")
+        check('3개 회차·4회 응시 집계(구버전 lastAnswers 기록 포함)', ws['rounds'] == 3 and ws['attempts'] == 4 and ws['qualified'] is True,
+              str({k: ws[k] for k in ('rounds', 'attempts', 'qualified')}))
+        check('상위 토픽 1위 — 용접재료 · 열처리 (오답 7건 · 54%)', ws['top'][0][0] == 'heat' and ws['top'][0][1] == '용접재료'
+              and str(ws['top'][0][2]).startswith('열처리') and ws['top'][0][3] == 7 and ws['top'][0][4] == 54, str(ws['top'][0]))
+        check('추천 — 2회 이상 틀린 4문항 우선 + 토픽 문항 합쳐 7문항(≤30)', len(ws['pick']) == 7
+              and set(ws['pick'][:4]) == {'75-33', '75-34', '75-40', '75-48'} and len(ws['pick']) <= 30, str(ws['pick']))
+        wc = page.locator('#weakCard')
+        wct = wc.inner_text().replace('\n', ' ')
+        check('홈 약점 카드 열림 — 3개 회차 분석 · 4회 응시', wc.count() == 1 and wc.get_attribute('data-weak') == 'ready'
+              and '3개 회차 분석' in wct and '4회 응시' in wct, wct[:80])
+        rows = page.locator('.weakrow')
+        r0 = rows.first.inner_text().replace('\n', ' ') if rows.count() else ''
+        check('상위 토픽 3~5개 랭킹 — 1위 열처리 · 오답 7건 · 오답률 54%', 3 <= rows.count() <= 5 and '1위' in r0
+              and '열처리' in r0 and '오답 7건' in r0 and '오답률 54%' in r0, r0[:100])
+        check('원클릭 주 버튼 "자주 틀리는 문제 집중 복습 (7문항)"', page.locator('[data-act="weak-main"]').count() == 1
+              and '자주 틀리는 문제 집중 복습 (7문항)' in page.locator('[data-act="weak-main"]').inner_text())
+        page.evaluate('() => document.getElementById("weakCard").scrollIntoView({block: "start"})')
+        page.wait_for_timeout(250)
+        shot(page, '16-weakness-home.png')
+        # 회차 기록 화면에도 약점 카드
+        page.locator('[data-act="open-rounds"]').click()
+        page.wait_for_timeout(300)
+        check('회차별 풀기(기록) 화면에도 약점 카드', page.evaluate('() => view') == 'rounds' and page.locator('#weakCard').count() == 1
+              and page.locator('.weakrow').count() >= 3 and page.locator('.roundlist .rrow').count() == 31)
+        page.evaluate('() => document.getElementById("weakCard").scrollIntoView({block: "start"})')
+        page.wait_for_timeout(200)
+        shot(page, '17-weakness-rounds.png')
+        # 집중 복습 진입 → 학습실·그림 즉시 표시
+        page.locator('[data-act="weak-main"]').click()
+        page.wait_for_timeout(350)
+        check('자주 틀리는 문제 집중 복습 진입 — 7문항 · 복습 모드', page.evaluate('() => view') == 'rv'
+              and page.evaluate('() => rve.ids.length') == 7 and page.evaluate('() => rve.key') == 'weak:main'
+              and '집중 복습' in page.evaluate('() => rve.title'))
+        qw = page.evaluate('() => BY_ID.get(rve.ids[rve.i])')
+        widx = (qw['ans'] % 4) if (qw['ans'] % 4) + 1 != qw['ans'] else 0
+        page.locator('[data-act="rv-pick"]').nth(widx).click()
+        page.wait_for_timeout(300)
+        check('집중 복습도 정오답 + 학습실·그림 즉시 표시 · 원본 해설 접힘', page.locator('.rvstudy').count() == 1
+              and page.locator('.rvstudy .rvfig img').count() == 1 and page.locator('#rvExp').evaluate('(d) => d.open') is False
+              and '오답이에요' in page.locator('.rvfb .solres').inner_text(), page.locator('.rvfb .solres').inner_text())
+        page.evaluate('() => document.getElementById("rvFb").scrollIntoView({block: "start"})')
+        page.wait_for_timeout(250)
+        shot(page, '18-weakness-review.png')
+        page.locator('[data-act="rv-exit"]').click()
+        page.wait_for_timeout(250)
+        page.locator('[data-act="discard-review"]').click()
+        page.wait_for_timeout(150)
+        page.locator('[data-act="discard-review-yes"]').click()
+        page.wait_for_timeout(250)
+        # 토픽 행 → 그 토픽에서 틀린 문항만 복습
+        page.locator('.weakrow').first.click()
+        page.wait_for_timeout(350)
+        wt = page.evaluate('() => ({ view, key: rve.key, title: rve.title, ids: rve.ids })')
+        heat_ids = page.evaluate("""() => CBT_DATA.questions.filter(q => { const t = studyForQuestion(q); return t && t.id === 'heat' && ['75-34', '75-40', '74-40', '74-47', '72-40'].includes(q.id); }).map(q => q.id)""")
+        check('토픽 행 클릭 → 그 토픽에서 틀린 문항만 복습(열처리 5문항)', wt['view'] == 'rv' and wt['key'] == 'weak:heat'
+              and '열처리' in wt['title'] and sorted(wt['ids']) == sorted(heat_ids), str(wt)[:140])
+        qt = page.evaluate('() => BY_ID.get(rve.ids[rve.i])')
+        page.locator('[data-act="rv-pick"]').nth(qt['ans'] - 1).click()
+        page.wait_for_timeout(300)
+        check('토픽 복습 — 정답이어도 학습실 heat·02-heat-treatment.png 표시', page.evaluate('() => document.querySelector(".rvstudy").dataset.rvtopic') == 'heat'
+              and page.locator('.rvstudy .rvfig img').get_attribute('src') == 'assets/materials/02-heat-treatment.png'
+              and '정답이에요' in page.locator('.rvfb .solres').inner_text())
+        shot(page, '19-weakness-topic-review.png')
+        page.locator('[data-act="rv-exit"]').click()
+        page.wait_for_timeout(250)
+        page.locator('[data-act="discard-review"]').click()
+        page.wait_for_timeout(150)
+        page.locator('[data-act="discard-review-yes"]').click()
+        page.wait_for_timeout(250)
+        check('약점 복습이 원 회차 기록을 건드리지 않음(4건 유지)', page.evaluate('() => history().length') == 4
+              and page.evaluate('() => history().every(h => h.mode === "round")')
+              and page.evaluate('() => localStorage.getItem("cbt_review")') is None)
 
         # ── L. download.html ────────────────────────────────────
         print('\nL. download.html')
