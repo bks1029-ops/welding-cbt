@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" width="960" height="700">
+<rect x="0.0" y="0.0" width="960.0" height="700.0" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="480.0" y="44.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">세이퍼 필요대수 — 가동율을 곱해 실제 가동시간을 구한다</text>
+<text x="480.0" y="76.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#6b7280" text-anchor="middle" font-weight="normal">월 100대 · 1대당 14.4H · 1일 8H · 월 25일 · 작업자 80% · 설비 90%</text>
+<line x1="40.0" y1="96.0" x2="920.0" y2="96.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<rect x="40.0" y="112.0" width="880.0" height="104.0" rx="14" fill="#eff6ff" stroke="#93c5fd" stroke-width="2"/>
+<text x="480.0" y="148.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="17" fill="#2563eb" text-anchor="middle" font-weight="bold">① 필요 총공수</text>
+<text x="480.0" y="192.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="25" fill="#1f2937" text-anchor="middle" font-weight="bold">100대 × 14.4H = 1,440H</text>
+<rect x="40.0" y="228.0" width="880.0" height="116.0" rx="14" fill="#eff6ff" stroke="#93c5fd" stroke-width="2"/>
+<text x="480.0" y="264.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="17" fill="#2563eb" text-anchor="middle" font-weight="bold">② 세이퍼 1대의 월 실제 가동시간</text>
+<text x="480.0" y="308.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="25" fill="#1f2937" text-anchor="middle" font-weight="bold">8H × 25일 × 작업자 0.8 × 설비 0.9 = 144H</text>
+<rect x="40.0" y="356.0" width="880.0" height="136.0" rx="14" fill="#fef2f2" stroke="#fca5a5" stroke-width="3"/>
+<text x="480.0" y="392.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="17" fill="#dc2626" text-anchor="middle" font-weight="bold">③ 필요 대수 = 총공수 ÷ 1대 가동시간 — 정답 ③</text>
+<text x="480.0" y="456.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="38" fill="#7f1d1d" text-anchor="middle" font-weight="bold">1,440H ÷ 144H = 10대</text>
+<rect x="40.0" y="506.0" width="880.0" height="44.0" rx="10" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="480.0" y="534.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#334155" text-anchor="middle" font-weight="bold">함정: 가동율(0.8×0.9)을 빼면 1,440 ÷ (8×25) = 7.2 → 8대가 되어 틀린다</text>
+<rect x="32.0" y="568.0" width="896.0" height="54.0" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="480.0" y="600.2" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#7f1d1d" text-anchor="middle" font-weight="bold">정답 ③ 10대 — 총공수 1,440H ÷ (8×25×0.8×0.9 = 144H) = 10대</text>
+<rect x="32.0" y="626.0" width="896.0" height="60.0" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="662.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#334155" text-anchor="middle" font-weight="bold">필요대수 = 총공수 ÷ (1일 시간 × 일수 × 작업자 가동율 × 설비 가동율) = 1,440 ÷ 144 = 10대</text>
+</svg>

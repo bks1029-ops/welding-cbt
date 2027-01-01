@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" width="960" height="700">
+<rect x="0.0" y="0.0" width="960.0" height="700.0" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="480.0" y="44.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">이상원인 vs 우연원인 — 산발적이고 큰 영향을 주는 우발 원인</text>
+<text x="480.0" y="76.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#6b7280" text-anchor="middle" font-weight="normal">공정에 늘 있는 작은 변동은 우연원인, 어쩌다 터지며 품질을 크게 흔드는 요주의 원인은 이상원인</text>
+<line x1="40.0" y1="96.0" x2="920.0" y2="96.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<rect x="30.0" y="112.0" width="443.0" height="420.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="251.5" y="144.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="19" fill="#2563eb" text-anchor="middle" font-weight="bold">이상원인 ✓</text>
+<line x1="44.0" y1="162.0" x2="459.0" y2="162.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="193.7" y="178.0" width="115.6" height="24.0" rx="12" fill="#2563eb" stroke="none" stroke-width="0"/>
+<text x="251.5" y="195.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">정답 ② 이상원인</text>
+<text x="251.5" y="226.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#2563eb" text-anchor="middle" font-weight="bold">공정에 만성적으로 있지 않다</text>
+<text x="251.5" y="274.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#2563eb" text-anchor="middle" font-weight="bold">산발적·우발적으로 발생</text>
+<text x="251.5" y="322.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">품질의 변동에 크게 영향을 준다</text>
+<text x="251.5" y="370.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">요주의 원인 → 원인 찾아 제거</text>
+<text x="251.5" y="418.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#15803d" text-anchor="middle" font-weight="bold">→ 정답 ② 이상원인</text>
+<rect x="487.0" y="112.0" width="443.0" height="420.0" rx="14" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="708.5" y="144.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="19" fill="#dc2626" text-anchor="middle" font-weight="bold">우연원인 (다른 이름) ✗</text>
+<line x1="501.0" y1="162.0" x2="916.0" y2="162.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="600.6" y="178.0" width="215.7" height="24.0" rx="12" fill="#dc2626" stroke="none" stroke-width="0"/>
+<text x="708.5" y="195.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">① 우연 · ③ 불가피 · ④ 억제불가</text>
+<text x="708.5" y="226.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#dc2626" text-anchor="middle" font-weight="bold">① 우연원인 — 늘 존재하는 작은 변동</text>
+<text x="708.5" y="274.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#dc2626" text-anchor="middle" font-weight="bold">③ 불가피 원인 — 우연원인의 별칭</text>
+<text x="708.5" y="322.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#dc2626" text-anchor="middle" font-weight="bold">④ 억제할 수 없는 원인 — 같은 뜻</text>
+<text x="708.5" y="370.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">관리도 한계 안의 흔들림이 우연원인</text>
+<text x="708.5" y="418.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#15803d" text-anchor="middle" font-weight="bold">→ 정답은 ② 이상원인</text>
+<rect x="32.0" y="568.0" width="896.0" height="54.0" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="480.0" y="600.2" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#7f1d1d" text-anchor="middle" font-weight="bold">정답 ② 이상원인 — 공정에 만성적으로 있지 않고 산발적으로 발생하며 품질 변동에 크게 영향을 주는 우발적 원인이다</text>
+<rect x="32.0" y="626.0" width="896.0" height="60.0" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="662.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#334155" text-anchor="middle" font-weight="bold">이상원인 = 산발적·우발적·큰 영향(요주의) / 우연원인 = 만성·작은 변동(불가피·억제할 수 없음)</text>
+</svg>

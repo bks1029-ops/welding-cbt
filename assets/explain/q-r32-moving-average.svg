@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" width="960" height="700">
+<rect x="0.0" y="0.0" width="960.0" height="700.0" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="480.0" y="44.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">5개월 이동평균 — 직전 5개월만 더한다</text>
+<text x="480.0" y="76.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#6b7280" text-anchor="middle" font-weight="normal">6월 예측 = 1~5월 실적의 평균 (6월 값은 아직 실적이 없다)</text>
+<line x1="40.0" y1="96.0" x2="920.0" y2="96.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<rect x="34.0" y="112.0" width="560.0" height="160.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="60.0" y="148.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">월별 판매실적</text>
+<rect x="50.0" y="162.0" width="120.0" height="42.0" rx="0" fill="#eff6ff" stroke="#94a3b8" stroke-width="1.5"/>
+<rect x="170.0" y="162.0" width="84.0" height="42.0" rx="0" fill="#eff6ff" stroke="#94a3b8" stroke-width="1.5"/>
+<rect x="254.0" y="162.0" width="84.0" height="42.0" rx="0" fill="#eff6ff" stroke="#94a3b8" stroke-width="1.5"/>
+<rect x="338.0" y="162.0" width="84.0" height="42.0" rx="0" fill="#eff6ff" stroke="#94a3b8" stroke-width="1.5"/>
+<rect x="422.0" y="162.0" width="84.0" height="42.0" rx="0" fill="#eff6ff" stroke="#94a3b8" stroke-width="1.5"/>
+<rect x="506.0" y="162.0" width="84.0" height="42.0" rx="0" fill="#eff6ff" stroke="#94a3b8" stroke-width="1.5"/>
+<rect x="50.0" y="204.0" width="120.0" height="42.0" rx="0" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<rect x="170.0" y="204.0" width="84.0" height="42.0" rx="0" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<rect x="254.0" y="204.0" width="84.0" height="42.0" rx="0" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<rect x="338.0" y="204.0" width="84.0" height="42.0" rx="0" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<rect x="422.0" y="204.0" width="84.0" height="42.0" rx="0" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<rect x="506.0" y="204.0" width="84.0" height="42.0" rx="0" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="110.0" y="190.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">월</text>
+<text x="110.0" y="232.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="normal">판매량</text>
+<text x="212.0" y="190.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">1</text>
+<text x="212.0" y="232.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">100</text>
+<text x="296.0" y="190.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">2</text>
+<text x="296.0" y="232.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">110</text>
+<text x="380.0" y="190.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">3</text>
+<text x="380.0" y="232.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">120</text>
+<text x="464.0" y="190.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">4</text>
+<text x="464.0" y="232.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">130</text>
+<text x="548.0" y="190.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">5</text>
+<text x="548.0" y="232.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">140</text>
+<rect x="610.0" y="112.0" width="316.0" height="160.0" rx="14" fill="#eff6ff" stroke="#93c5fd" stroke-width="2"/>
+<text x="768.0" y="146.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">6월 수요 예측</text>
+<text x="768.0" y="190.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="normal">(100+110+120+130+140) ÷ 5</text>
+<text x="768.0" y="238.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="24" fill="#2563eb" text-anchor="middle" font-weight="bold">= 120  (정답 ④)</text>
+<rect x="34.0" y="288.0" width="892.0" height="170.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="60.0" y="322.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#1f2937" text-anchor="start" font-weight="bold">계산 과정</text>
+<text x="60.0" y="356.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#1f2937" text-anchor="start" font-weight="normal">① 1~5월 합 = 100+110+120+130+140 = 600</text>
+<text x="60.0" y="386.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#2563eb" text-anchor="start" font-weight="bold">② 600 ÷ 5개월 = 120  → 6월 수요 예측</text>
+<text x="60.0" y="416.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#5b6472" text-anchor="start" font-weight="normal">③ 6월 값은 아직 실적이 없으므로 넣지 않는다</text>
+<rect x="34.0" y="474.0" width="892.0" height="86.0" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="480.0" y="506.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#dc2626" text-anchor="middle" font-weight="bold">함정 — 6월까지 넣거나, 5월 값 140을 그대로 쓰면 틀린다</text>
+<text x="480.0" y="536.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#7f1d1d" text-anchor="middle" font-weight="normal">150 · 140 · 130은 모두 계산 함정 값 / 정답은 120</text>
+<rect x="32.0" y="626.0" width="896.0" height="60.0" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="662.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#334155" text-anchor="middle" font-weight="bold">5개월 이동평균 = 직전 5개월 합 ÷ 5 — 600 ÷ 5 = 120 (66-60·55-55)</text>
+</svg>

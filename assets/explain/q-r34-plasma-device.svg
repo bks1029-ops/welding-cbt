@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" width="960" height="700">
+<rect x="0.0" y="0.0" width="960.0" height="700.0" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="480.0" y="44.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">플라스마 아크용접 장치의 구성 — 와이어 릴은 밖</text>
+<text x="480.0" y="76.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#6b7280" text-anchor="middle" font-weight="normal">토치 · 제어장치 · 가스 송급장치 · 전원 / 와이어 릴은 MIG·FCAW 장치의 부품</text>
+<line x1="40.0" y1="96.0" x2="920.0" y2="96.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<rect x="30.0" y="112.0" width="214.5" height="250.0" rx="14" fill="#f0fdf4" stroke="#86efac" stroke-width="2"/>
+<text x="137.2" y="144.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="17" fill="#15803d" text-anchor="middle" font-weight="bold">용접 토치</text>
+<text x="137.2" y="172.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="normal">✓ 구성 장치</text>
+<line x1="44.0" y1="188.0" x2="230.5" y2="188.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="137.2" y="210.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="normal">전극·노즐로</text>
+<text x="137.2" y="234.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="normal">플라스마를 분출</text>
+<rect x="258.5" y="112.0" width="214.5" height="250.0" rx="14" fill="#f0fdf4" stroke="#86efac" stroke-width="2"/>
+<text x="365.8" y="144.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="17" fill="#15803d" text-anchor="middle" font-weight="bold">제어장치</text>
+<text x="365.8" y="172.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="normal">✓ 구성 장치</text>
+<line x1="272.5" y1="188.0" x2="459.0" y2="188.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="365.8" y="210.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="normal">전원·가스 유량</text>
+<text x="365.8" y="234.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="normal">조절</text>
+<rect x="487.0" y="112.0" width="214.5" height="250.0" rx="14" fill="#f0fdf4" stroke="#86efac" stroke-width="2"/>
+<text x="594.2" y="144.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="17" fill="#15803d" text-anchor="middle" font-weight="bold">가스 송급장치</text>
+<text x="594.2" y="172.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="normal">✓ 구성 장치</text>
+<line x1="501.0" y1="188.0" x2="687.5" y2="188.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="594.2" y="210.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="normal">플라스마용 가스</text>
+<text x="594.2" y="234.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="normal">공급</text>
+<rect x="715.5" y="112.0" width="214.5" height="250.0" rx="14" fill="#f0fdf4" stroke="#86efac" stroke-width="2"/>
+<text x="822.8" y="144.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="17" fill="#15803d" text-anchor="middle" font-weight="bold">전원</text>
+<text x="822.8" y="172.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="normal">✓ 구성 장치</text>
+<line x1="729.5" y1="188.0" x2="916.0" y2="188.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="822.8" y="210.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="normal">플라스마 유지</text>
+<text x="822.8" y="234.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="normal">전류 공급</text>
+<rect x="30.0" y="378.0" width="900.0" height="170.0" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="480.0" y="412.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="18" fill="#dc2626" text-anchor="middle" font-weight="bold">✗ 와이어 릴 — 정답 ③</text>
+<text x="480.0" y="444.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="normal">와이어를 릴에 감아 계속 보내는 MIG·FCAW 용접 장치의 부품</text>
+<text x="480.0" y="474.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="normal">플라스마 용접은 텅스텐 전극이 녹지 않는 비소모성 → 와이어 릴이 필요 없다</text>
+<text x="480.0" y="506.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">플라스마 장치 = 용접 토치 + 제어장치 + 가스 송급장치 + 전원</text>
+<rect x="32.0" y="568.0" width="896.0" height="54.0" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="480.0" y="600.2" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#7f1d1d" text-anchor="middle" font-weight="bold">정답 ③ 와이어 릴 — 플라스마 용접 장치가 아니라 MIG·FCAW 계열의 장치다</text>
+<rect x="32.0" y="626.0" width="896.0" height="60.0" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="662.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#334155" text-anchor="middle" font-weight="bold">플라스마 장치 = 용접 토치 · 제어장치 · 가스 송급장치 · 전원 / 와이어 릴은 MIG·FCAW</text>
+</svg>

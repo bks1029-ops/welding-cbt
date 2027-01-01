@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" width="960" height="700">
+<rect x="0.0" y="0.0" width="960.0" height="700.0" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="480.0" y="44.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">파이프 루트 패스 — 왜 E6010을 쓰나</text>
+<text x="480.0" y="76.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#6b7280" text-anchor="middle" font-weight="normal">루트는 좁은 홈 밑바닥을 안쪽에서 뚫고 올라오는 자리 — 깊은 침투 + 기공 억제</text>
+<line x1="40.0" y1="96.0" x2="920.0" y2="96.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<rect x="34.0" y="112.0" width="437.0" height="480.0" rx="14" fill="#f0fdf4" stroke="#86efac" stroke-width="2"/>
+<text x="252.5" y="146.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="21" fill="#15803d" text-anchor="middle" font-weight="bold">E6010 (셀룰로오스계)</text>
+<text x="252.5" y="170.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#6b7280" text-anchor="middle" font-weight="normal">루트 패스용 — 정답 ④</text>
+<line x1="50.0" y1="182.0" x2="455.0" y2="182.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="56.0,216.0 206.0,216.0 250.0,308.0 56.0,308.0" fill="#cbd5e1" stroke="#64748b" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="448.0,216.0 298.0,216.0 254.0,308.0 448.0,308.0" fill="#cbd5e1" stroke="#64748b" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="206.0,216.0 250.0,308.0 254.0,308.0 298.0,216.0" fill="#fdba74" stroke="#ea580c" stroke-width="2" stroke-linejoin="round"/>
+<ellipse cx="252.0" cy="313.0" rx="24.0" ry="9.0" fill="#fb923c" stroke="#ea580c" stroke-width="2"/>
+<circle cx="222.0" cy="208.0" r="7.0" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<circle cx="252.0" cy="196.0" r="7.0" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<circle cx="284.0" cy="206.0" r="7.0" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="330.0" y="212.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#2563eb" text-anchor="start" font-weight="bold">발생 가스</text>
+<text x="330.0" y="232.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#5b6472" text-anchor="start" font-weight="normal">공기를 밀어냄</text>
+<text x="380.0" y="262.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#15803d" text-anchor="start" font-weight="bold">깊은 침투</text>
+<line x1="330.0" y1="280.0" x2="300.0" y2="300.0" stroke="#15803d" stroke-width="2.5" stroke-linecap="round"/>
+<polygon points="300.0,300.0 304.3,292.1 309.0,299.1" fill="#15803d" stroke="none"/>
+<text x="252.0" y="342.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#15803d" text-anchor="middle" font-weight="bold">루트면을 확실히 뚫고 기공 억제</text>
+<text x="58.0" y="392.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="start" font-weight="normal">○ 아크가 강력하고 침투력이 좋다</text>
+<text x="58.0" y="418.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="start" font-weight="normal">○ 발생 가스가 공기를 밀어내 루트 기공을 억제</text>
+<text x="58.0" y="444.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="start" font-weight="normal">○ 용입 상태를 개선한다</text>
+<text x="252.0" y="500.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#5b6472" text-anchor="middle" font-weight="normal">셀룰로오스계 — 루트 전용으로 E7018 대신 쓴다</text>
+<rect x="489.0" y="112.0" width="437.0" height="480.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="707.5" y="146.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="21" fill="#475569" text-anchor="middle" font-weight="bold">E7018 (저수소계)</text>
+<text x="707.5" y="170.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#6b7280" text-anchor="middle" font-weight="normal">루트에는 잘 쓰지 않는다</text>
+<line x1="505.0" y1="182.0" x2="910.0" y2="182.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="511.0,216.0 661.0,216.0 705.0,308.0 511.0,308.0" fill="#cbd5e1" stroke="#64748b" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="903.0,216.0 753.0,216.0 709.0,308.0 903.0,308.0" fill="#cbd5e1" stroke="#64748b" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="640.0,216.0 676.0,250.0 726.0,216.0" fill="#fdba74" stroke="#ea580c" stroke-width="2" stroke-linejoin="round"/>
+<ellipse cx="700.0" cy="292.0" rx="13.0" ry="9.0" fill="#475569" stroke="#1e293b" stroke-width="1.5"/>
+<ellipse cx="722.0" cy="272.0" rx="9.0" ry="7.0" fill="#475569" stroke="#1e293b" stroke-width="1.5"/>
+<text x="790.0" y="250.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#475569" text-anchor="start" font-weight="bold">용입 얕음</text>
+<text x="790.0" y="296.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#dc2626" text-anchor="start" font-weight="bold">슬래그 끼임</text>
+<line x1="788.0" y1="286.0" x2="740.0" y2="286.0" stroke="#dc2626" stroke-width="2.5" stroke-linecap="round"/>
+<polygon points="740.0,286.0 747.9,281.8 747.9,290.2" fill="#dc2626" stroke="none"/>
+<text x="707.0" y="342.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#7f1d1d" text-anchor="middle" font-weight="bold">루트 밑바닥까지 닿지 못하고 슬래그가 남는다</text>
+<text x="513.0" y="392.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="start" font-weight="normal">○ 강도는 충분하나 루트에서 용입이 얕다</text>
+<text x="513.0" y="418.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="start" font-weight="normal">○ 슬래그가 루트에 끼기 쉬워 결함 위험</text>
+<text x="513.0" y="444.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="start" font-weight="normal">○ 루트 전용으로는 잘 쓰지 않는다</text>
+<text x="707.0" y="500.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#5b6472" text-anchor="middle" font-weight="normal">E6010을 쓰는 이유 = 루트 기공 예방 + 용입 상태 개선</text>
+<rect x="32.0" y="626.0" width="896.0" height="60.0" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="662.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#334155" text-anchor="middle" font-weight="bold">루트 패스 = E6010(셀룰로오스계) — 깊은 침투 + 발생 가스로 기공 억제 (32-08)</text>
+</svg>

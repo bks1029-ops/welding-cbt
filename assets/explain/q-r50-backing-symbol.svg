@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" width="960" height="700">
+<rect x="0.0" y="0.0" width="960.0" height="700.0" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="480.0" y="44.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">보조기호 — ⊓ 안에 M이 영구 이연 판재(백킹재) 사용</text>
+<text x="480.0" y="76.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#6b7280" text-anchor="middle" font-weight="normal">⊓ 안에 M = 영구 이연 판재 · MR = 제거 가능 이연재 — 나머지는 다른 기호</text>
+<line x1="40.0" y1="96.0" x2="920.0" y2="96.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<rect x="30.0" y="112.0" width="443.0" height="196.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<rect x="46.0" y="128.0" width="150.0" height="164.0" rx="12" fill="#eff6ff" stroke="#e2e8f0" stroke-width="1.5"/>
+<line x1="56.0" y1="146.0" x2="186.0" y2="146.0" stroke="#1f2937" stroke-width="5" stroke-linecap="round"/>
+<line x1="56.0" y1="146.0" x2="56.0" y2="262.0" stroke="#1f2937" stroke-width="5" stroke-linecap="round"/>
+<line x1="186.0" y1="146.0" x2="186.0" y2="262.0" stroke="#1f2937" stroke-width="5" stroke-linecap="round"/>
+<text x="121.0" y="248.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="38" fill="#1f2937" text-anchor="middle" font-weight="bold">M</text>
+<text x="212.0" y="152.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="17" fill="#2563eb" text-anchor="start" font-weight="bold">① ⊓ 안에 M — 정답 ①</text>
+<text x="212.0" y="180.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#2563eb" text-anchor="start" font-weight="normal">영구 이연 판재(백킹재) 사용</text>
+<text x="212.0" y="204.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#1f2937" text-anchor="start" font-weight="normal">용접 후 떼지 않고 그대로 남긴다</text>
+<text x="212.0" y="228.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#6b7280" text-anchor="start" font-weight="normal">이연재를 남겨 두고 용접한다는 뜻</text>
+<rect x="487.0" y="112.0" width="443.0" height="196.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<rect x="503.0" y="128.0" width="150.0" height="164.0" rx="12" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.5"/>
+<line x1="513.0" y1="146.0" x2="643.0" y2="146.0" stroke="#1f2937" stroke-width="5" stroke-linecap="round"/>
+<line x1="513.0" y1="146.0" x2="513.0" y2="262.0" stroke="#1f2937" stroke-width="5" stroke-linecap="round"/>
+<line x1="643.0" y1="146.0" x2="643.0" y2="262.0" stroke="#1f2937" stroke-width="5" stroke-linecap="round"/>
+<text x="578.0" y="248.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">MR</text>
+<text x="669.0" y="152.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="17" fill="#475569" text-anchor="start" font-weight="bold">③ ⊓ 안에 MR — 제거 가능 이연재</text>
+<text x="669.0" y="180.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#1f2937" text-anchor="start" font-weight="normal">제거 가능(removable) 이연재</text>
+<text x="669.0" y="204.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#1f2937" text-anchor="start" font-weight="normal">쓰고 난 뒤 떼어 내는 이연 판재</text>
+<text x="669.0" y="228.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#6b7280" text-anchor="start" font-weight="normal">영구 이연재 표시가 아니다</text>
+<rect x="30.0" y="322.0" width="443.0" height="196.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<rect x="46.0" y="338.0" width="150.0" height="164.0" rx="12" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.5"/>
+<path d="M 60.0 472.0 Q 121.0 310.0 182.0 472.0" fill="none" stroke="#1f2937" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="212.0" y="362.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="17" fill="#475569" text-anchor="start" font-weight="bold">② 다른 기호 — 이연재 아님</text>
+<text x="212.0" y="390.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#1f2937" text-anchor="start" font-weight="normal">이연재 사용을 표시하는 기호가 아니다</text>
+<text x="212.0" y="414.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#6b7280" text-anchor="start" font-weight="normal">영구 이연 판재와 관계없다</text>
+<rect x="487.0" y="322.0" width="443.0" height="196.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<rect x="503.0" y="338.0" width="150.0" height="164.0" rx="12" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.5"/>
+<path d="M 515.0 444.0 Q 545.5 478.0 578.0 438.0 Q 610.5 478.0 641.0 444.0" fill="none" stroke="#1f2937" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="578.0" y1="438.0" x2="578.0" y2="330.0" stroke="#1f2937" stroke-width="5" stroke-linecap="round"/>
+<text x="669.0" y="362.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="17" fill="#475569" text-anchor="start" font-weight="bold">④ 다른 형상 기호 — 이연재 아님</text>
+<text x="669.0" y="390.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#1f2937" text-anchor="start" font-weight="normal">이연재 사용을 표시하는 기호가 아니다</text>
+<text x="669.0" y="414.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#6b7280" text-anchor="start" font-weight="normal">영구 이연 판재와 관계없다</text>
+<rect x="32.0" y="568.0" width="896.0" height="54.0" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="480.0" y="600.2" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#7f1d1d" text-anchor="middle" font-weight="bold">정답 ① ⊓ 안에 M — 영구적인 이연 판재(백킹재)를 사용해 용접 후 남겨 두는 기호다</text>
+<rect x="32.0" y="626.0" width="896.0" height="60.0" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="662.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#334155" text-anchor="middle" font-weight="bold">보조기호 ⊓+M = 영구 이연 판재(백킹재) 사용 / ⊓+MR = 제거 가능 이연재</text>
+</svg>

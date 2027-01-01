@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+<rect width="1200" height="760" fill="#f7f9fc"/>
+<text x="60" y="72" font-size="40" font-weight="bold" fill="#1f2937" style="font-family:'Noto Sans CJK KR',sans-serif">변형은 '수축이 어디로 가느냐' 문제</text>
+<text x="60" y="112" font-size="24" fill="#5b6472" style="font-family:'Noto Sans CJK KR',sans-serif">각 변형·휨 변형 — 막는 법과 펴는 법</text>
+<rect x="60" y="150" width="520" height="210" rx="16" fill="#fff" stroke="#cbd5e1" stroke-width="2"/>
+<text x="320" y="196" font-size="28" fill="#dc2626" text-anchor="middle" font-weight="bold" style="font-family:'Noto Sans CJK KR',sans-serif">각 변형</text>
+<polygon points="140,300 320,300 320,250 140,250" fill="#cbd5e1"/>
+<polygon points="330,300 500,240 485,195 330,250" fill="#fca5a5"/>
+<text x="320" y="338" font-size="23" fill="#5b6472" text-anchor="middle"  style="font-family:'Noto Sans CJK KR',sans-serif">두께 방향 온도 차 → 나비처럼 접힘</text>
+<rect x="620" y="150" width="520" height="210" rx="16" fill="#fff" stroke="#cbd5e1" stroke-width="2"/>
+<text x="880" y="196" font-size="28" fill="#dc2626" text-anchor="middle" font-weight="bold" style="font-family:'Noto Sans CJK KR',sans-serif">휨 변형</text>
+<path d="M 680 310 Q 880 215 1080 310" stroke="#dc2626" stroke-width="26" fill="none"/>
+<text x="880" y="338" font-size="23" fill="#5b6472" text-anchor="middle"  style="font-family:'Noto Sans CJK KR',sans-serif">판 전체가 길이 방향으로 활처럼 휨</text>
+<rect x="60" y="396" width="520" height="200" rx="16" fill="#f0fdf4" stroke="#86efac" stroke-width="2"/>
+<text x="320" y="442" font-size="28" fill="#16a34a" text-anchor="middle" font-weight="bold" style="font-family:'Noto Sans CJK KR',sans-serif">막기 (방지)</text>
+<text x="320" y="488" font-size="24" fill="#1f2937" text-anchor="middle"  style="font-family:'Noto Sans CJK KR',sans-serif">개선각 ↓ · 얇은 판 첫 패스 깊게</text>
+<text x="320" y="528" font-size="24" fill="#1f2937" text-anchor="middle"  style="font-family:'Noto Sans CJK KR',sans-serif">구속 지그 · 역변형 · 대칭·교대 용접</text>
+<text x="320" y="568" font-size="24" fill="#1f2937" text-anchor="middle"  style="font-family:'Noto Sans CJK KR',sans-serif">빠른 용접속도 방법</text>
+<rect x="620" y="396" width="520" height="200" rx="16" fill="#fff7ed" stroke="#fdba74" stroke-width="2"/>
+<text x="880" y="442" font-size="28" fill="#ea580c" text-anchor="middle" font-weight="bold" style="font-family:'Noto Sans CJK KR',sans-serif">펴기 (교정)</text>
+<text x="880" y="488" font-size="25" fill="#ea580c" text-anchor="middle" font-weight="bold" style="font-family:'Noto Sans CJK KR',sans-serif">선상 가열법 = 이면 담금질법</text>
+<text x="880" y="528" font-size="24" fill="#1f2937" text-anchor="middle"  style="font-family:'Noto Sans CJK KR',sans-serif">점가열 · 피닝 · 해머링</text>
+<text x="880" y="568" font-size="24" fill="#dc2626" text-anchor="middle" font-weight="bold" style="font-family:'Noto Sans CJK KR',sans-serif">도열법은 가열이 아니라 냉각!</text>
+<text x="60" y="716" font-size="22" fill="#5b6472" text-anchor="start"  style="font-family:'Noto Sans CJK KR',sans-serif">변형 5종: 세로 · 가로 · 각 · 휨 · 비틀림   |   얇은 판 첫 패스는 '크게' (작게 하면 녹아내림)</text>
+</svg>

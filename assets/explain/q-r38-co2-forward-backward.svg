@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" width="960" height="700">
+<rect x="0.0" y="0.0" width="960.0" height="700.0" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="480.0" y="44.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">CO2 전진법 vs 후진법 — 밀면 얕고 넓다, 끌면 깊고 좁다</text>
+<text x="480.0" y="76.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#6b7280" text-anchor="middle" font-weight="normal">38-47 전진법 설명 중 틀린 것 — 보기 ③이 후진법 설명이다</text>
+<line x1="40.0" y1="96.0" x2="920.0" y2="96.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<rect x="30.0" y="110.0" width="443.0" height="420.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="251.5" y="142.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="18" fill="#2563eb" text-anchor="middle" font-weight="bold">전진법 — 토치를 밀며 간다</text>
+<line x1="44.0" y1="160.0" x2="459.0" y2="160.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="142.3" y="176.0" width="218.3" height="24.0" rx="12" fill="#2563eb" stroke="none" stroke-width="0"/>
+<text x="251.5" y="193.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">정답 ③ ‘높고 좁은 비드’가 틀림</text>
+<text x="251.5" y="224.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#2563eb" text-anchor="middle" font-weight="bold">토치각 — 진행 반대쪽 15~20°</text>
+<text x="251.5" y="264.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">용접선이 잘 보여 운봉이 정확</text>
+<text x="251.5" y="304.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#15803d" text-anchor="middle" font-weight="bold">비드 낮고 폭이 넓게 퍼진다</text>
+<text x="251.5" y="344.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">용입 얕음 · 스패터 비교적 많음</text>
+<text x="251.5" y="384.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#dc2626" text-anchor="middle" font-weight="bold">→ ‘높고 좁다’는 전진법이 아니다</text>
+<rect x="487.0" y="110.0" width="443.0" height="420.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="708.5" y="142.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="18" fill="#475569" text-anchor="middle" font-weight="bold">후진법 — 토치를 끌며 간다</text>
+<line x1="501.0" y1="160.0" x2="916.0" y2="160.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="708.5" y="182.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#475569" text-anchor="middle" font-weight="bold">비드 높이가 높고 폭이 좁다</text>
+<text x="708.5" y="222.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">용입이 깊다</text>
+<text x="708.5" y="262.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">잔류응력이 적다</text>
+<text x="708.5" y="302.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#5b6472" text-anchor="middle" font-weight="normal">→ 보기 ③은 후진법의 설명</text>
+<rect x="32.0" y="568.0" width="896.0" height="54.0" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="480.0" y="600.2" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#7f1d1d" text-anchor="middle" font-weight="bold">정답 ③ 비드 높이 높고 폭 좁은 비드는 후진법 — 전진법은 낮고 넓으며 스패터가 많다</text>
+<rect x="32.0" y="626.0" width="896.0" height="60.0" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="662.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#334155" text-anchor="middle" font-weight="bold">전진법 = 밀면서 · 비드 낮고 넓음 · 스패터 많음 / 후진법 = 끌면서 · 비드 높고 좁음 · 용입 깊음 (45-18)</text>
+</svg>

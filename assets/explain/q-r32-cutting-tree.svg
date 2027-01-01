@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" width="960" height="700">
+<rect x="0.0" y="0.0" width="960.0" height="700.0" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="480.0" y="44.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">절단법 분류 — 아크 절단 vs 가스 절단</text>
+<text x="480.0" y="76.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#6b7280" text-anchor="middle" font-weight="normal">아크 절단은 전기 아크열로 자르는 세 가지 / 분말 절단은 가스 절단 계열</text>
+<line x1="40.0" y1="96.0" x2="920.0" y2="96.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<rect x="360.0" y="126.0" width="240.0" height="58.0" rx="12" fill="#2563eb" stroke="none" stroke-width="0"/>
+<text x="480.0" y="163.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="21" fill="#ffffff" text-anchor="middle" font-weight="bold">절단법</text>
+<line x1="480.0" y1="184.0" x2="480.0" y2="204.0" stroke="#475569" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="250.0" y1="204.0" x2="710.0" y2="204.0" stroke="#475569" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="250.0" y1="204.0" x2="250.0" y2="226.0" stroke="#475569" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="710.0" y1="204.0" x2="710.0" y2="226.0" stroke="#475569" stroke-width="2.5" stroke-linecap="round"/>
+<rect x="130.0" y="226.0" width="240.0" height="62.0" rx="12" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+<text x="250.0" y="256.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="19" fill="#2563eb" text-anchor="middle" font-weight="bold">아크 절단</text>
+<text x="250.0" y="278.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#5b6472" text-anchor="middle" font-weight="normal">전기 아크열로 자른다</text>
+<line x1="250.0" y1="288.0" x2="250.0" y2="314.0" stroke="#475569" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="105.0" y1="314.0" x2="407.0" y2="314.0" stroke="#475569" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="105.0" y1="314.0" x2="105.0" y2="340.0" stroke="#475569" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="246.0" y1="314.0" x2="246.0" y2="340.0" stroke="#475569" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="407.0" y1="314.0" x2="407.0" y2="340.0" stroke="#475569" stroke-width="2.5" stroke-linecap="round"/>
+<rect x="40.0" y="340.0" width="130.0" height="74.0" rx="10" fill="#f8fafc" stroke="#93c5fd" stroke-width="2"/>
+<text x="105.0" y="383.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">TIG 절단</text>
+<rect x="186.0" y="340.0" width="120.0" height="74.0" rx="10" fill="#f8fafc" stroke="#93c5fd" stroke-width="2"/>
+<text x="246.0" y="383.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">MIG 절단</text>
+<rect x="332.0" y="340.0" width="150.0" height="74.0" rx="10" fill="#f8fafc" stroke="#93c5fd" stroke-width="2"/>
+<text x="407.0" y="372.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="bold">플라즈마</text>
+<text x="407.0" y="396.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="bold">아크 절단</text>
+<text x="250.0" y="446.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#2563eb" text-anchor="middle" font-weight="bold">셋 다 아크 절단법에 속한다</text>
+<rect x="590.0" y="226.0" width="240.0" height="62.0" rx="12" fill="#f8fafc" stroke="#475569" stroke-width="2"/>
+<text x="710.0" y="256.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="19" fill="#475569" text-anchor="middle" font-weight="bold">가스 절단</text>
+<text x="710.0" y="278.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#5b6472" text-anchor="middle" font-weight="normal">산소-아세틸렌 불꽃</text>
+<line x1="710.0" y1="288.0" x2="710.0" y2="314.0" stroke="#475569" stroke-width="2.5" stroke-linecap="round"/>
+<rect x="600.0" y="340.0" width="220.0" height="96.0" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+<text x="710.0" y="372.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="19" fill="#dc2626" text-anchor="middle" font-weight="bold">분말 절단</text>
+<text x="710.0" y="398.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#7f1d1d" text-anchor="middle" font-weight="normal">철분·용제 가루를 불꽃에 넣어</text>
+<text x="710.0" y="420.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#7f1d1d" text-anchor="middle" font-weight="normal">반응열로 절단</text>
+<rect x="736.0" y="328.0" width="59.7" height="26.0" rx="13" fill="#dc2626" stroke="none" stroke-width="0"/>
+<text x="765.9" y="347.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">정답 ②</text>
+<rect x="600.0" y="452.0" width="220.0" height="56.0" rx="10" fill="#fffbeb" stroke="#fcd34d" stroke-width="2"/>
+<text x="710.0" y="476.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#b45309" text-anchor="middle" font-weight="bold">주철 · 스테인리스 · 비철</text>
+<text x="710.0" y="496.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#b45309" text-anchor="middle" font-weight="normal">아크 절단법이 아니다</text>
+<rect x="34.0" y="540.0" width="892.0" height="60.0" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="480.0" y="576.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#dc2626" text-anchor="middle" font-weight="bold">아크 절단 = TIG·MIG·플라즈마 아크 절단 / 분말 절단은 가스 절단 계열 (정답 ②)</text>
+<rect x="32.0" y="626.0" width="896.0" height="60.0" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="662.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#334155" text-anchor="middle" font-weight="bold">절단법 분류: 아크 절단(TIG·MIG·플라즈마) vs 가스 절단(분말 절단) (50-02·75-12)</text>
+</svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" width="960" height="700">
+<rect x="0.0" y="0.0" width="960.0" height="700.0" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="480.0" y="44.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">비파괴검사 — 자분탐상은 어두운 곳에서도 가능하다</text>
+<text x="480.0" y="76.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#6b7280" text-anchor="middle" font-weight="normal">방사선=내부, 염색침투=표면 노출, 초음파=필릿·라미네이션, 자분=형광자분 + 자외선</text>
+<line x1="40.0" y1="96.0" x2="920.0" y2="96.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<rect x="30.0" y="112.0" width="443.0" height="196.0" rx="14" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="251.5" y="144.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="18" fill="#dc2626" text-anchor="middle" font-weight="bold">자분탐상 — 틀린 설명 ✗</text>
+<line x1="44.0" y1="162.0" x2="459.0" y2="162.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="221.7" y="178.0" width="59.7" height="24.0" rx="12" fill="#dc2626" stroke="none" stroke-width="0"/>
+<text x="251.5" y="195.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">정답 ②</text>
+<text x="251.5" y="226.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#dc2626" text-anchor="middle" font-weight="bold">② 어두운 곳에서는 적용이 불가능하다 ✗</text>
+<text x="251.5" y="249.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="normal">형광자분과 자외선을 쓰면 어두운 곳에서</text>
+<text x="251.5" y="272.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="normal">오히려 결함이 잘 보인다 → 정답 ②</text>
+<text x="251.5" y="295.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="normal">자성체 표면 결함에 자분이 모이는 검사</text>
+<rect x="487.0" y="112.0" width="443.0" height="196.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="708.5" y="144.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="18" fill="#2563eb" text-anchor="middle" font-weight="bold">맞는 설명 ① ③ ④</text>
+<line x1="501.0" y1="162.0" x2="916.0" y2="162.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="611.7" y="178.0" width="193.6" height="24.0" rx="12" fill="#2563eb" stroke="none" stroke-width="0"/>
+<text x="708.5" y="195.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">방사선 · 염색침투 · 초음파</text>
+<text x="708.5" y="226.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#2563eb" text-anchor="middle" font-weight="bold">① 방사선 투과 — 내부 결함을 쉽게 찾음 ✓</text>
+<text x="708.5" y="249.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#2563eb" text-anchor="middle" font-weight="bold">③ 염색침투 — 표면에 노출된 결함 검출 ✓</text>
+<text x="708.5" y="272.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#2563eb" text-anchor="middle" font-weight="bold">④ 초음파 — 필릿 용접부·라미네이션에 좋음 ✓</text>
+<text x="708.5" y="295.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="normal">검사법마다 보는 위치가 다르다</text>
+<rect x="30.0" y="322.0" width="443.0" height="196.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="251.5" y="354.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="18" fill="#2563eb" text-anchor="middle" font-weight="bold">표면 vs 내부</text>
+<line x1="44.0" y1="372.0" x2="459.0" y2="372.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="206.1" y="388.0" width="90.9" height="24.0" rx="12" fill="#2563eb" stroke="none" stroke-width="0"/>
+<text x="251.5" y="405.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">고르는 기준</text>
+<text x="251.5" y="436.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="normal">내부 결함 — 방사선 투과(RT)·초음파(UT)</text>
+<text x="251.5" y="459.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="normal">표면 결함 — 염색침투(PT)·자분(MT)</text>
+<text x="251.5" y="482.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="normal">자분(MT)은 자성체만, 침투(PT)는 비자성체도</text>
+<text x="251.5" y="505.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="normal">초음파는 필릿·라미네이션 검사에 특히 좋다</text>
+<rect x="487.0" y="322.0" width="443.0" height="196.0" rx="14" fill="#f0fdf4" stroke="#86efac" stroke-width="2"/>
+<text x="708.5" y="354.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="18" fill="#15803d" text-anchor="middle" font-weight="bold">핵심 구분</text>
+<line x1="501.0" y1="372.0" x2="916.0" y2="372.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="650.0" y="388.0" width="116.9" height="24.0" rx="12" fill="#15803d" stroke="none" stroke-width="0"/>
+<text x="708.5" y="405.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">자외선 형광자분</text>
+<text x="708.5" y="436.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="normal">자분탐상 — 자력선이 결함에서 새어 자분을 잡음</text>
+<text x="708.5" y="459.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="normal">어두운 곳 + 자외선 + 형광자분 = 잘 보임</text>
+<text x="708.5" y="482.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#15803d" text-anchor="middle" font-weight="bold">'어두운 곳 불가능'은 틀린 설명</text>
+<text x="708.5" y="505.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#15803d" text-anchor="middle" font-weight="bold">→ 정답 ②</text>
+<rect x="32.0" y="568.0" width="896.0" height="54.0" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="480.0" y="600.2" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#7f1d1d" text-anchor="middle" font-weight="bold">정답 ② 자분 탐상 검사는 어두운 곳에서는 적용이 불가능하다 — 형광자분과 자외선으로 어두운 곳에서도 한다</text>
+<rect x="32.0" y="626.0" width="896.0" height="60.0" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="662.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#334155" text-anchor="middle" font-weight="bold">자분탐상 = 자성체 표면 결함 · 형광자분+자외선이면 어두운 곳도 가능 / '불가능' ✗</text>
+</svg>

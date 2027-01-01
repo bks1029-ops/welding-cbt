@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" width="960" height="700">
+<rect x="0.0" y="0.0" width="960.0" height="700.0" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="480.0" y="44.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">TIG 고주파 교류 — 아크를 안정시키고 전극을 살린다</text>
+<text x="480.0" y="76.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#6b7280" text-anchor="middle" font-weight="normal">비접촉으로 아크를 띄우고 전극 수명도 늘어난다 / '전극봉보다 많은 열 발생'은 장점이 아니다</text>
+<line x1="40.0" y1="96.0" x2="920.0" y2="96.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<rect x="30.0" y="112.0" width="443.0" height="420.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="251.5" y="144.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="19" fill="#2563eb" text-anchor="middle" font-weight="bold">고주파 교류의 장점 ✓</text>
+<line x1="44.0" y1="162.0" x2="459.0" y2="162.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="170.9" y="178.0" width="161.1" height="24.0" rx="12" fill="#2563eb" stroke="none" stroke-width="0"/>
+<text x="251.5" y="195.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">정답 ④ 전극봉 열 많음 ✗</text>
+<text x="251.5" y="226.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#2563eb" text-anchor="middle" font-weight="bold">① 텅스텐 전극봉의 수명이 연장된다</text>
+<text x="251.5" y="262.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#2563eb" text-anchor="middle" font-weight="bold">② 모재에 닿지 않아도 아크가 발생</text>
+<text x="251.5" y="298.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#2563eb" text-anchor="middle" font-weight="bold">③ 아크가 더욱 안정된다</text>
+<text x="251.5" y="334.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">알루미늄·마그네슘 같은</text>
+<text x="251.5" y="370.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">경금속 TIG에 고주파 교류를 쓴다</text>
+<text x="251.5" y="406.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#15803d" text-anchor="middle" font-weight="bold">→ ①②③은 모두 장점</text>
+<rect x="487.0" y="112.0" width="443.0" height="420.0" rx="14" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="708.5" y="144.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="19" fill="#dc2626" text-anchor="middle" font-weight="bold">틀린 것 ✗</text>
+<line x1="501.0" y1="162.0" x2="916.0" y2="162.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="635.8" y="178.0" width="145.5" height="24.0" rx="12" fill="#dc2626" stroke="none" stroke-width="0"/>
+<text x="708.5" y="195.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">④ 전극봉보다 많은 열</text>
+<text x="708.5" y="226.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#dc2626" text-anchor="middle" font-weight="bold">④ 텅스텐 전극봉보다 많은 열이 발생 ✗</text>
+<text x="708.5" y="262.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">고주파 교류의 장점이 아니다</text>
+<text x="708.5" y="298.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">열은 모재 쪽으로 보내야 용입을 얻고</text>
+<text x="708.5" y="334.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">전극이 더 뜨거워지면 빨리 녹아</text>
+<text x="708.5" y="370.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">아크가 불안해진다</text>
+<text x="708.5" y="406.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#15803d" text-anchor="middle" font-weight="bold">→ 정답은 ④</text>
+<rect x="32.0" y="568.0" width="896.0" height="54.0" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="480.0" y="600.2" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#7f1d1d" text-anchor="middle" font-weight="bold">정답 ④ 텅스텐 전극봉보다 많은 열이 발생한다 — 고주파 교류의 장점이 아니다</text>
+<rect x="32.0" y="626.0" width="896.0" height="60.0" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="662.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#334155" text-anchor="middle" font-weight="bold">TIG 고주파 교류 장점 = 전극 수명↑ · 비접촉 아크 · 아크 안정 / 전극에 열 더 ✗</text>
+</svg>

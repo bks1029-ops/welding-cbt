@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" width="960" height="700">
+<rect x="0.0" y="0.0" width="960.0" height="700.0" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="480.0" y="44.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">용접 품질을 좌우하는 것 — 전류 · 용접속도 · 아크길이</text>
+<text x="480.0" y="76.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#6b7280" text-anchor="middle" font-weight="normal">비드 모양과 용입을 직접 바꾸는 세 조건 / 용접기의 사용률은 연속 사용 한도(정격)다</text>
+<line x1="40.0" y1="96.0" x2="920.0" y2="96.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<rect x="30.0" y="112.0" width="443.0" height="420.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="251.5" y="144.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="19" fill="#2563eb" text-anchor="middle" font-weight="bold">품질에 직접 영향 ✓</text>
+<line x1="44.0" y1="162.0" x2="459.0" y2="162.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="224.9" y="178.0" width="53.2" height="24.0" rx="12" fill="#2563eb" stroke="none" stroke-width="0"/>
+<text x="251.5" y="195.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">① ③ ④</text>
+<text x="251.5" y="226.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#2563eb" text-anchor="middle" font-weight="bold">① 전류조정 — 용입 깊이·비드 폭을 바꾼다</text>
+<text x="251.5" y="266.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#2563eb" text-anchor="middle" font-weight="bold">③ 용접속도 — 빠르면 비드 가늘고 용입 얕음</text>
+<text x="251.5" y="306.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#2563eb" text-anchor="middle" font-weight="bold">④ 아크길이 — 길면 스패터·기공이 는다</text>
+<text x="251.5" y="346.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#15803d" text-anchor="middle" font-weight="bold">→ 셋 다 비드 품질을 직접 좌우한다</text>
+<rect x="487.0" y="112.0" width="443.0" height="420.0" rx="14" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="708.5" y="144.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="19" fill="#dc2626" text-anchor="middle" font-weight="bold">품질 요소가 아니다 ✗</text>
+<line x1="501.0" y1="162.0" x2="916.0" y2="162.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="629.2" y="178.0" width="158.5" height="24.0" rx="12" fill="#dc2626" stroke="none" stroke-width="0"/>
+<text x="708.5" y="195.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">정답 ② 용접기의 사용률</text>
+<text x="708.5" y="226.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#dc2626" text-anchor="middle" font-weight="bold">② 용접기의 사용률 ✗</text>
+<text x="708.5" y="266.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">10분 중 몇 분 연속 쓸 수 있나 정하는 정격</text>
+<text x="708.5" y="306.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">용접부 품질을 결정하는 요소가 아니다</text>
+<text x="708.5" y="346.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#15803d" text-anchor="middle" font-weight="bold">→ 정답은 ② 용접기의 사용률</text>
+<rect x="32.0" y="568.0" width="896.0" height="54.0" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="480.0" y="600.2" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#7f1d1d" text-anchor="middle" font-weight="bold">정답 ② 용접기의 사용률 — 품질은 전류조정·용접속도·아크길이에 좌우되고 사용률은 정격 조건이다</text>
+<rect x="32.0" y="626.0" width="896.0" height="60.0" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="662.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#334155" text-anchor="middle" font-weight="bold">품질 좌우 3요소 = 전류 · 용접속도 · 아크길이 / 용접기 사용률은 연속 사용(정격) 조건 (54-14)</text>
+</svg>

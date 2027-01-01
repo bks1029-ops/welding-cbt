@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" width="960" height="700">
+<rect x="0.0" y="0.0" width="960.0" height="700.0" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="480.0" y="44.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">라멜라 균열(lamellar tearing) — 판 두께 방향으로 계단처럼 갈라진다</text>
+<text x="480.0" y="76.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#6b7280" text-anchor="middle" font-weight="normal">압연판 내부의 개재물·압연 층을 따라 HAZ 가장자리에서 박리</text>
+<line x1="40.0" y1="96.0" x2="920.0" y2="96.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<rect x="30.0" y="112.0" width="420.0" height="424.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="240.0" y="142.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="18" fill="#2563eb" text-anchor="middle" font-weight="bold">판 두께 방향 단면</text>
+<rect x="80.0" y="188.0" width="320.0" height="250.0" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<line x1="80.0" y1="236.0" x2="400.0" y2="236.0" stroke="#93c5fd" stroke-width="2" stroke-linecap="round" stroke-dasharray="6,5"/>
+<line x1="80.0" y1="286.0" x2="400.0" y2="286.0" stroke="#93c5fd" stroke-width="2" stroke-linecap="round" stroke-dasharray="6,5"/>
+<line x1="80.0" y1="336.0" x2="400.0" y2="336.0" stroke="#93c5fd" stroke-width="2" stroke-linecap="round" stroke-dasharray="6,5"/>
+<line x1="80.0" y1="386.0" x2="400.0" y2="386.0" stroke="#93c5fd" stroke-width="2" stroke-linecap="round" stroke-dasharray="6,5"/>
+<text x="240.0" y="460.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#5b6472" text-anchor="middle" font-weight="normal">점선 = 압연 층·비금속 개재물</text>
+<path d="M 250 188 L 250 236 L 318 236 L 318 286 L 250 286 L 250 336 L 318 336 L 318 386 L 250 386 L 250 438" fill="none" stroke="#dc2626" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="240.0" y="172.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">↑ 두께 방향 인장응력 ↑</text>
+<text x="240.0" y="478.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#5b6472" text-anchor="middle" font-weight="normal">구속이 큰 다층 용접부에서 용접 중·직후 발생</text>
+<line x1="322.0" y1="236.0" x2="360.0" y2="214.0" stroke="#dc2626" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="4,3"/>
+<text x="364.0" y="208.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">계단형</text>
+<text x="364.0" y="226.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">균열</text>
+<rect x="466.0" y="112.0" width="464.0" height="128.0" rx="14" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="698.0" y="144.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="18" fill="#dc2626" text-anchor="middle" font-weight="bold">라멜라 균열 — 정답 ①</text>
+<line x1="480.0" y1="162.0" x2="916.0" y2="162.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="668.1" y="178.0" width="59.7" height="24.0" rx="12" fill="#dc2626" stroke="none" stroke-width="0"/>
+<text x="698.0" y="195.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">정답 ①</text>
+<text x="698.0" y="226.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">판 두께 방향 인장응력이 원인</text>
+<text x="698.0" y="251.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">압연 층·개재물을 따라 계단형 박리</text>
+<rect x="466.0" y="252.0" width="464.0" height="128.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="698.0" y="284.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="18" fill="#2563eb" text-anchor="middle" font-weight="bold">어디서 생기나</text>
+<line x1="480.0" y1="302.0" x2="916.0" y2="302.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="698.0" y="324.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">열영향부(HAZ) 가장자리에서 시작</text>
+<text x="698.0" y="349.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">구속이 큰 다층 용접부 · 용접 중·직후</text>
+<rect x="466.0" y="392.0" width="464.0" height="144.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="698.0" y="424.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="18" fill="#2563eb" text-anchor="middle" font-weight="bold">다른 균열과 구분</text>
+<line x1="480.0" y1="442.0" x2="916.0" y2="442.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="698.0" y="464.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">토 균열 = 비드 끝 토부의 표면 균열</text>
+<text x="698.0" y="489.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">비드밑 균열 = HAZ 내부, 수소·급랭</text>
+<text x="698.0" y="514.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">힐 크랙 = 비드·보강재 끝</text>
+<rect x="32.0" y="568.0" width="896.0" height="54.0" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="480.0" y="600.2" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#7f1d1d" text-anchor="middle" font-weight="bold">정답 ① 라멜라 균열 — HAZ 가장자리에 계단 모양, 구속이 큰 다층 용접부에서 용접 중·직후 발생</text>
+<rect x="32.0" y="626.0" width="896.0" height="60.0" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="662.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#334155" text-anchor="middle" font-weight="bold">라멜라 균열 = 판 두께 방향 인장 + 압연 층 → 계단형 박리 / HAZ 가장자리·구속 큰 다층부</text>
+</svg>

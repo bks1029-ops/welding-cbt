@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" width="960" height="700">
+<rect x="0.0" y="0.0" width="960.0" height="700.0" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="480.0" y="44.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">CO2 농도와 중독 — 30% 이상이면 치사량</text>
+<text x="480.0" y="76.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#6b7280" text-anchor="middle" font-weight="normal">무색·무취지만 공기보다 무거워 작업장 밑에 깔린다 — 환기·마스크 필수</text>
+<line x1="40.0" y1="96.0" x2="920.0" y2="96.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<rect x="90.0" y="236.0" width="68.2" height="58.0" rx="5" fill="#bbf7d0" stroke="#15803d" stroke-width="2"/>
+<rect x="158.2" y="236.0" width="126.8" height="58.0" rx="5" fill="#fde68a" stroke="#b45309" stroke-width="2"/>
+<rect x="285.0" y="236.0" width="390.0" height="58.0" rx="5" fill="#fdba74" stroke="#c2410c" stroke-width="2"/>
+<rect x="675.0" y="236.0" width="195.0" height="58.0" rx="5" fill="#fca5a5" stroke="#dc2626" stroke-width="2"/>
+<text x="480.0" y="222.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#5b6472" text-anchor="middle" font-weight="bold">CO2 농도(%)</text>
+<line x1="90.0" y1="294.0" x2="90.0" y2="304.0" stroke="#6b7280" stroke-width="1.5" stroke-linecap="round"/>
+<text x="90.0" y="324.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="bold">0%</text>
+<line x1="158.2" y1="294.0" x2="158.2" y2="304.0" stroke="#6b7280" stroke-width="1.5" stroke-linecap="round"/>
+<text x="158.2" y="324.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="bold">3.5%</text>
+<line x1="285.0" y1="294.0" x2="285.0" y2="304.0" stroke="#6b7280" stroke-width="1.5" stroke-linecap="round"/>
+<text x="285.0" y="324.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="bold">10%</text>
+<line x1="480.0" y1="294.0" x2="480.0" y2="304.0" stroke="#6b7280" stroke-width="1.5" stroke-linecap="round"/>
+<text x="480.0" y="324.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="bold">20%</text>
+<line x1="675.0" y1="294.0" x2="675.0" y2="304.0" stroke="#6b7280" stroke-width="1.5" stroke-linecap="round"/>
+<text x="675.0" y="324.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="bold">30%</text>
+<line x1="870.0" y1="294.0" x2="870.0" y2="304.0" stroke="#6b7280" stroke-width="1.5" stroke-linecap="round"/>
+<text x="870.0" y="324.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="bold">40%</text>
+<text x="125.1" y="270.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12" fill="#1f2937" text-anchor="start" font-weight="normal"></text>
+<text x="222.6" y="272.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#78350f" text-anchor="middle" font-weight="bold">두통</text>
+<text x="480.0" y="272.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#7c2d12" text-anchor="middle" font-weight="bold">호흡곤란 · 의식상실</text>
+<text x="772.5" y="272.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#7f1d1d" text-anchor="middle" font-weight="bold">치사량</text>
+<text x="679.0" y="226.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#dc2626" text-anchor="start" font-weight="bold">30% 이상 — 정답 ③</text>
+<rect x="30.0" y="348.0" width="290.7" height="196.0" rx="14" fill="#fffbeb" stroke="#fcd34d" stroke-width="2"/>
+<text x="175.3" y="380.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="19" fill="#b45309" text-anchor="middle" font-weight="bold">3~4%</text>
+<text x="175.3" y="408.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="normal">두통이 시작</text>
+<line x1="44.0" y1="424.0" x2="306.7" y2="424.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="175.3" y="446.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">두통·어지럼</text>
+<text x="175.3" y="472.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#5b6472" text-anchor="middle" font-weight="normal">아직 의식은 있음</text>
+<rect x="334.7" y="348.0" width="290.7" height="196.0" rx="14" fill="#fff7ed" stroke="#fdba74" stroke-width="2"/>
+<text x="480.0" y="380.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="19" fill="#c2410c" text-anchor="middle" font-weight="bold">10% 이상</text>
+<text x="480.0" y="408.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="normal">호흡곤란·의식상실</text>
+<line x1="348.7" y1="424.0" x2="611.3" y2="424.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="480.0" y="446.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">호흡곤란</text>
+<text x="480.0" y="472.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">의식상실</text>
+<rect x="639.3" y="348.0" width="290.7" height="196.0" rx="14" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="784.7" y="380.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="19" fill="#dc2626" text-anchor="middle" font-weight="bold">30% 이상</text>
+<text x="784.7" y="408.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="normal">치사량 — 정답 ③</text>
+<line x1="653.3" y1="424.0" x2="916.0" y2="424.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="754.8" y="440.0" width="59.7" height="24.0" rx="12" fill="#dc2626" stroke="none" stroke-width="0"/>
+<text x="784.7" y="457.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">정답 ③</text>
+<text x="784.7" y="488.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">치사량이 되는 농도</text>
+<text x="784.7" y="514.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">환기·마스크 필수</text>
+<rect x="32.0" y="568.0" width="896.0" height="54.0" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="480.0" y="600.2" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#7f1d1d" text-anchor="middle" font-weight="bold">정답 ③ 30% 이상 — 3~4% 두통, 10% 넘으면 호흡곤란·의식상실, 30% 이상 치사량</text>
+<rect x="32.0" y="626.0" width="896.0" height="60.0" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="662.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#334155" text-anchor="middle" font-weight="bold">CO2 3~4% 두통 / 10% 호흡곤란·의식상실 / 30% 이상 치사량 — 환기와 마스크가 필수</text>
+</svg>

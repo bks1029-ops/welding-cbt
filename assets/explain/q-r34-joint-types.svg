@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" width="960" height="700">
+<rect x="0.0" y="0.0" width="960.0" height="700.0" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="480.0" y="44.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">모재 배치에 의한 이음 5종 — ‘연속 이음’은 이음 종류가 아니다</text>
+<text x="480.0" y="76.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#6b7280" text-anchor="middle" font-weight="normal">맞대기 · 겹치기 · T · 모서리 · 모서리맞대기 / 연속 이음은 용접선 형태(연속·단속)</text>
+<line x1="40.0" y1="96.0" x2="920.0" y2="96.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<rect x="30.0" y="112.0" width="290.0" height="196.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="175.0" y="142.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="17.5" fill="#2563eb" text-anchor="middle" font-weight="bold">맞대기 이음</text>
+<line x1="44.0" y1="154.0" x2="306.0" y2="154.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="175.0" y="292.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="normal">두 판을 나란히 맞댄다</text>
+<rect x="60.0" y="204.0" width="100.0" height="30.0" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<rect x="190.0" y="204.0" width="100.0" height="30.0" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<rect x="160.0" y="198.0" width="30.0" height="42.0" rx="4" fill="#dc2626" stroke="none" stroke-width="0"/>
+<text x="175.0" y="264.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12" fill="#dc2626" text-anchor="middle" font-weight="bold">용접</text>
+<rect x="335.0" y="112.0" width="290.0" height="196.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="142.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="17.5" fill="#2563eb" text-anchor="middle" font-weight="bold">겹치기 이음</text>
+<line x1="349.0" y1="154.0" x2="611.0" y2="154.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="480.0" y="292.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="normal">두 판을 겹쳐 놓는다</text>
+<rect x="370.0" y="196.0" width="150.0" height="28.0" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<rect x="440.0" y="224.0" width="150.0" height="28.0" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<rect x="583.0" y="198.0" width="12.0" height="52.0" rx="0" fill="#dc2626" stroke="none" stroke-width="0"/>
+<text x="535.0" y="264.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12" fill="#dc2626" text-anchor="middle" font-weight="bold">겹친 끝을 용접</text>
+<rect x="640.0" y="112.0" width="290.0" height="196.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="785.0" y="142.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="17.5" fill="#2563eb" text-anchor="middle" font-weight="bold">T 이음</text>
+<line x1="654.0" y1="154.0" x2="916.0" y2="154.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="785.0" y="292.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="normal">한 판을 다른 판에 직각으로</text>
+<rect x="680.0" y="232.0" width="210.0" height="26.0" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<rect x="772.0" y="180.0" width="26.0" height="52.0" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<polygon points="772.0,232.0 754.0,232.0 772.0,214.0" fill="#dc2626" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="798.0,232.0 816.0,232.0 798.0,214.0" fill="#dc2626" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<rect x="30.0" y="322.0" width="290.0" height="196.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="175.0" y="352.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="17.5" fill="#2563eb" text-anchor="middle" font-weight="bold">모서리 이음</text>
+<line x1="44.0" y1="364.0" x2="306.0" y2="364.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="175.0" y="502.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="normal">두 판이 ㄱ자로 만난다</text>
+<rect x="120.0" y="384.0" width="26.0" height="104.0" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<rect x="120.0" y="462.0" width="140.0" height="26.0" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<circle cx="133.0" cy="462.0" r="11.0" fill="#dc2626" stroke="none" stroke-width="2"/>
+<rect x="335.0" y="322.0" width="290.0" height="196.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="352.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="17.5" fill="#2563eb" text-anchor="middle" font-weight="bold">모서리맞대기 이음</text>
+<line x1="349.0" y1="364.0" x2="611.0" y2="364.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="480.0" y="502.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="normal">두 판의 모서리를 서로 맞댄다</text>
+<rect x="390.0" y="398.0" width="120.0" height="26.0" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<rect x="484.0" y="398.0" width="26.0" height="100.0" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<circle cx="497.0" cy="411.0" r="11.0" fill="#dc2626" stroke="none" stroke-width="2"/>
+<rect x="640.0" y="322.0" width="290.0" height="196.0" rx="14" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="785.0" y="352.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="17.5" fill="#dc2626" text-anchor="middle" font-weight="bold">연속 이음 — 정답 ②</text>
+<line x1="654.0" y1="364.0" x2="916.0" y2="364.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="785.0" y="502.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="normal">모재의 배치가 아니라 용접선 형태</text>
+<line x1="680.0" y1="408.0" x2="890.0" y2="408.0" stroke="#dc2626" stroke-width="6" stroke-linecap="round"/>
+<text x="785.0" y="444.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="normal">끊김 없이 이어 감(연속) ↔ 띄엄띄엄(단속)</text>
+<rect x="724.2" y="456.0" width="121.5" height="24.0" rx="13" fill="#dc2626" stroke="none" stroke-width="0"/>
+<text x="785.0" y="473.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">정답 ② 연속 이음</text>
+<rect x="32.0" y="568.0" width="896.0" height="54.0" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="480.0" y="600.2" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#7f1d1d" text-anchor="middle" font-weight="bold">정답 ② 연속 이음 — 모재 배치 이음은 맞대기·겹치기·T·모서리·모서리맞대기</text>
+<rect x="32.0" y="626.0" width="896.0" height="60.0" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="662.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#334155" text-anchor="middle" font-weight="bold">모재 배치 이음 = 맞대기 · 겹치기 · T · 모서리 · 모서리맞대기 / 연속 이음은 용접선 형태</text>
+</svg>

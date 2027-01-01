@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" width="960" height="700">
+<rect x="0.0" y="0.0" width="960.0" height="700.0" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="480.0" y="44.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">용접 균열 — 위치와 시기로 이름이 갈린다</text>
+<text x="480.0" y="76.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#6b7280" text-anchor="middle" font-weight="normal">고온균열(응고 직후) vs 저온균열(식은 뒤) — '플랭크균열'은 없는 이름</text>
+<line x1="40.0" y1="96.0" x2="920.0" y2="96.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<rect x="34.0" y="112.0" width="430.0" height="490.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="249.0" y="146.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="21" fill="#b45309" text-anchor="middle" font-weight="bold">고온균열 — 응고 직후</text>
+<text x="249.0" y="170.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#6b7280" text-anchor="middle" font-weight="normal">비드 끝·응고 중에 생긴다</text>
+<line x1="50.0" y1="182.0" x2="448.0" y2="182.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="50.0" y="200.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="start" font-weight="normal">○ 응고균열 — 응고 중 결정 사이</text>
+<text x="50.0" y="230.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="start" font-weight="normal">○ 크레이터균열 — 비드 끝 편석</text>
+<text x="50.0" y="260.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="start" font-weight="normal">○ 라멜라 테어 — 두께 방향 박리</text>
+<line x1="50.0" y1="300.0" x2="448.0" y2="300.0" stroke="#e2e8f0" stroke-width="2" stroke-linecap="round"/>
+<text x="50.0" y="332.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="17" fill="#2563eb" text-anchor="start" font-weight="bold">저온균열 — 식은 뒤(수소·급랭)</text>
+<text x="50.0" y="368.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="start" font-weight="normal">○ 비드밑균열(지연균열) — 확산수소</text>
+<text x="50.0" y="398.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="start" font-weight="normal">○ 토우균열 — 비드 발과 모재 경계</text>
+<text x="50.0" y="428.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="start" font-weight="normal">○ 힐균열 — 필릿 루트</text>
+<text x="50.0" y="458.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="start" font-weight="normal">○ 루트균열 — 홈 뿌리</text>
+<text x="50.0" y="488.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="start" font-weight="normal">○ 재열균열 — PWHT 중</text>
+<rect x="478.0" y="112.0" width="448.0" height="490.0" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="496.0" y="142.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#dc2626" text-anchor="start" font-weight="bold">정답이 아닌 이름 ✗</text>
+<text x="496.0" y="170.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#7f1d1d" text-anchor="start" font-weight="normal">‘플랭크균열’은 교과서의 용접 균열 종류에 없다.</text>
+<text x="496.0" y="197.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#7f1d1d" text-anchor="start" font-weight="normal"></text>
+<text x="496.0" y="224.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#7f1d1d" text-anchor="start" font-weight="normal">균열 이름은 ‘어디서(위치)·언제(시기)·무엇 때문에’</text>
+<text x="496.0" y="251.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#7f1d1d" text-anchor="start" font-weight="normal">로 정해진다.</text>
+<text x="496.0" y="278.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#7f1d1d" text-anchor="start" font-weight="normal"></text>
+<text x="496.0" y="305.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#7f1d1d" text-anchor="start" font-weight="normal">고온균열: 응고 직후 · 크레이터 · 라멜라</text>
+<text x="496.0" y="332.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#7f1d1d" text-anchor="start" font-weight="normal">저온균열: 수소 · 급랭 (비드밑·토우·힐)</text>
+<rect x="32.0" y="626.0" width="896.0" height="60.0" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="662.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#334155" text-anchor="middle" font-weight="bold">용접 균열 = 고온균열·저온균열·재열균열 등 — '플랭크균열'은 없는 이름 (78-31·72-49)</text>
+</svg>

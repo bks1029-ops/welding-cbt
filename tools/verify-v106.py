@@ -13,7 +13,7 @@
     · 정답 즉시: 정답이에요 배지 · 토글 OFF 저장/유지 · 수동 [정답·해설 보기] · OMR/제출/채점
  G. 오답 노트 — 기본 ON(저장값 없음 상태) · 오답 즉시 피드백 화면
  H. 콘솔 오류 0 · 390/360px 가로 넘침 0
- I. download.html — v1.0.7 APK 링크 200
+ I. download.html — v1.0.8 APK 링크 200
 
 실행: python3 tools/verify-v106.py [--live]
 """
@@ -379,6 +379,9 @@ def main():
         check('오답 안내 배너 — 정답 번호', '오답이에요' in page.locator('.solres').inner_text()
               and '③' in page.locator('.solres').inner_text(), page.locator('.solres').inner_text())
         exp_real = page.evaluate('() => CBT_DATA.questions.find(q => q.id === "78-01").exp')
+        # v1.0.8: 기출 원본 해설은 심화 해설 카드 아래 접힌 details 안에 있다 → 펼쳐서 확인
+        page.evaluate('() => { const d = [...document.querySelectorAll("#solBody details")].find(x => x.querySelector(".sol-exp")); if (d) d.open = true; }')
+        page.wait_for_timeout(120)
         check('해설 전문 표시', page.locator('.sol-exp').inner_text() == exp_real,
               f"{len(page.locator('.sol-exp').inner_text())}자")
         check('내 선택 표시(오답) · AI 질문 버튼', '내 선택 ② · 오답' in page.locator('.sol-ans .my').inner_text()
@@ -520,11 +523,11 @@ def main():
         # ── I. download.html ────────────────────────────────────
         page.goto(BASE + 'download.html', wait_until='networkidle')
         href = page.locator('#apkBtn').get_attribute('href')
-        check('APK 링크 v1.0.7', 'welding-cbt-v1.0.7.apk' in href, href)
-        resp = page.request.get(BASE + 'downloads/welding-cbt-v1.0.7.apk')
+        check('APK 링크 v1.0.8', 'welding-cbt-v1.0.8.apk' in href, href)
+        resp = page.request.get(BASE + 'downloads/welding-cbt-v1.0.8.apk')
         check('APK 200 · 8MB 이상', resp.ok and len(resp.body()) > 8 * 1024 * 1024,
               f'{resp.status} · {len(resp.body()) / 1048576:.2f}MB')
-        check('다운로드 페이지 v1.0.7 표기', 'v1.0.7' in page.content() and 'v1.0.5' not in page.content())
+        check('다운로드 페이지 v1.0.8 표기', 'v1.0.8' in page.content() and 'v1.0.5' not in page.content())
 
         browser.close()
     if httpd:

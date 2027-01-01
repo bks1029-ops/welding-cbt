@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" width="960" height="700">
+<rect x="0.0" y="0.0" width="960.0" height="700.0" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="480.0" y="44.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">마그네슘·경금속 합금 이름표 — 조성으로 이름을 가른다</text>
+<text x="480.0" y="76.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#6b7280" text-anchor="middle" font-weight="normal">다우메탈 = Mg-Al / 엘렉트론 = Mg-Al-Zn / 미쉬메탈 = 희토류 / 반메탈·라우탈 = Al계</text>
+<line x1="40.0" y1="96.0" x2="920.0" y2="96.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<rect x="30.0" y="112.0" width="290.0" height="196.0" rx="14" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="175.0" y="144.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="20" fill="#dc2626" text-anchor="middle" font-weight="bold">다우메탈</text>
+<text x="175.0" y="172.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="normal">Mg-Al계 — 35-29 정답 ①</text>
+<line x1="44.0" y1="188.0" x2="306.0" y2="188.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="145.2" y="204.0" width="59.7" height="24.0" rx="12" fill="#dc2626" stroke="none" stroke-width="0"/>
+<text x="175.0" y="221.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">정답 ①</text>
+<text x="175.0" y="252.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">알루미늄만 넣은 Mg-Al계</text>
+<text x="175.0" y="276.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">주조용 마그네슘 합금</text>
+<rect x="335.0" y="112.0" width="290.0" height="196.0" rx="14" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="480.0" y="144.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="20" fill="#dc2626" text-anchor="middle" font-weight="bold">엘렉트론</text>
+<text x="480.0" y="172.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="normal">Mg-Al-Zn계 — 35-51 정답 ②</text>
+<line x1="349.0" y1="188.0" x2="611.0" y2="188.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="450.1" y="204.0" width="59.7" height="24.0" rx="12" fill="#dc2626" stroke="none" stroke-width="0"/>
+<text x="480.0" y="221.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">정답 ②</text>
+<text x="480.0" y="252.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">알루미늄 + 아연</text>
+<text x="480.0" y="276.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">강도·주조성 좋아 항공기 부품</text>
+<rect x="640.0" y="112.0" width="290.0" height="196.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="785.0" y="144.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="20" fill="#2563eb" text-anchor="middle" font-weight="bold">미쉬메탈</text>
+<text x="785.0" y="172.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="normal">희토류 합금</text>
+<line x1="654.0" y1="188.0" x2="916.0" y2="188.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="785.0" y="210.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">세륨·란타넘 등 희토류</text>
+<text x="785.0" y="234.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#5b6472" text-anchor="middle" font-weight="normal">발화성 — 불꽃·점화용</text>
+<rect x="30.0" y="326.0" width="290.0" height="196.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="175.0" y="358.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="20" fill="#475569" text-anchor="middle" font-weight="bold">반메탈</text>
+<text x="175.0" y="386.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="normal">알루미늄 계열</text>
+<line x1="44.0" y1="402.0" x2="306.0" y2="402.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="175.0" y="424.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">Mg계가 아니라 Al계 합금</text>
+<rect x="335.0" y="326.0" width="290.0" height="196.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="358.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="20" fill="#475569" text-anchor="middle" font-weight="bold">하이드로날륨</text>
+<text x="480.0" y="386.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="normal">Al-Mg계 알루미늄 합금</text>
+<line x1="349.0" y1="402.0" x2="611.0" y2="402.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="480.0" y="424.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">알루미늄 합금 이름</text>
+<rect x="640.0" y="326.0" width="290.0" height="196.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="785.0" y="358.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="20" fill="#475569" text-anchor="middle" font-weight="bold">라우탈</text>
+<text x="785.0" y="386.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="normal">Al-Si-Cu-Mg계</text>
+<line x1="654.0" y1="402.0" x2="916.0" y2="402.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="785.0" y="424.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">알루미늄 주조 합금</text>
+<rect x="32.0" y="534.0" width="896.0" height="50.0" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="480.0" y="564.2" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#7f1d1d" text-anchor="middle" font-weight="bold">Mg-Al계 = ① 다우메탈 / Mg-Al-Zn계 = ② 엘렉트론 — 두 문항을 함께 잡는다</text>
+<rect x="32.0" y="626.0" width="896.0" height="60.0" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="662.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#334155" text-anchor="middle" font-weight="bold">다우메탈 Mg-Al · 엘렉트론 Mg-Al-Zn · 미쉬메탈 희토류 · 반메탈/하이드로날륨/라우탈 Al계</text>
+</svg>

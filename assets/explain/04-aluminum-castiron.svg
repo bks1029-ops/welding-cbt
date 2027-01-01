@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="460" viewBox="0 0 1000 460" font-family="sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/><text x="500" y="38" font-size="26" font-weight="bold" text-anchor="middle" fill="#123">알루미늄 껍질과 주철 흑연 편</text><rect x="40" y="80" width="440" height="250" rx="16" fill="#fef9e7" stroke="#b7950b" stroke-width="3"/>
+<ellipse cx="260" cy="195" rx="150" ry="75" fill="#aed6f1" stroke="#2471a3" stroke-width="10"/>
+<text x="260" y="190" font-size="22" font-weight="bold" text-anchor="middle">Al 속살 660℃</text>
+<text x="260" y="222" font-size="18" text-anchor="middle">겉껍질 Al₂O₃ 2,000℃↑</text>
+<text x="260" y="365" font-size="18" text-anchor="middle">전처리는 용접 직전 · TIG 고주파 교류</text>
+<rect x="520" y="80" width="440" height="250" rx="16" fill="#fdedec" stroke="#c0392b" stroke-width="3"/>
+<path d="M570 140 q90 30 170 0 M590 210 q100 -25 190 10 M620 280 q80 20 160 -5" stroke="#2c3e50" stroke-width="9" fill="none" stroke-linecap="round"/>
+<text x="740" y="365" font-size="18" text-anchor="middle">주철 흑연 편 = 이미 가 있는 금</text>
+<text x="500" y="425" font-size="19" text-anchor="middle">알루미늄: 열 빨리 빠짐 + 수소 기공 / 주철: 당기면 약, 누르면 강, 급랭하면 균열</text></svg>

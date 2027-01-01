@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 660" width="960" height="660">
+<rect x="0.0" y="0.0" width="960.0" height="660.0" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="480.0" y="44.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">예열불꽃이 강할 때 — 절단면에 생기는 일</text>
+<text x="480.0" y="76.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#6b7280" text-anchor="middle" font-weight="normal">강한 예열불꽃은 절단면을 과열시킨다 — 일어나는 현상과 아닌 것을 가른다</text>
+<line x1="40.0" y1="96.0" x2="920.0" y2="96.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<rect x="34.0" y="112.0" width="430.0" height="450.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="249.0" y="146.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="21" fill="#b45309" text-anchor="middle" font-weight="bold">일어나는 현상</text>
+<text x="249.0" y="170.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#6b7280" text-anchor="middle" font-weight="normal">과열의 결과</text>
+<line x1="50.0" y1="182.0" x2="448.0" y2="182.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="50.0" y="204.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#1f2937" text-anchor="start" font-weight="normal">○ 절단면이 거칠어진다</text>
+<text x="50.0" y="244.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#1f2937" text-anchor="start" font-weight="normal">○ 모서리가 용융되어 둥글게 된다</text>
+<text x="50.0" y="284.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#1f2937" text-anchor="start" font-weight="normal">○ 슬래그 철 성분의 박리가 어려워진다</text>
+<text x="50.0" y="324.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#1f2937" text-anchor="start" font-weight="normal">○ 절단속도는 오히려 빨라진다</text>
+<rect x="34.0" y="390.0" width="430.0" height="172.0" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="52.0" y="420.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15.5" fill="#dc2626" text-anchor="start" font-weight="bold">일어나지 않는 현상 ✗</text>
+<text x="52.0" y="450.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#7f1d1d" text-anchor="start" font-weight="normal">드래그(끌림)는 증가하지 않는다 — 오히려 감소한다. 드래그는</text>
+<text x="52.0" y="474.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#7f1d1d" text-anchor="start" font-weight="normal">예열이 약하거나 산소 유속이 약할 때 커진다.</text>
+<rect x="478.0" y="112.0" width="448.0" height="450.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="702.0" y="146.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="21" fill="#2563eb" text-anchor="middle" font-weight="bold">드래그란</text>
+<text x="702.0" y="170.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#6b7280" text-anchor="middle" font-weight="normal">절단면의 수직선과 실제 절단선의 기울기</text>
+<line x1="494.0" y1="182.0" x2="910.0" y2="182.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="494.0" y="204.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#2563eb" text-anchor="start" font-weight="bold">○ 표준 드래그 = 판 두께의 약 20%</text>
+<text x="494.0" y="244.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="start" font-weight="normal">○ 양호한 절단면일수록 작다</text>
+<text x="494.0" y="284.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#7f1d1d" text-anchor="start" font-weight="bold">× 예열불꽃이 강하면 드래그 증가?</text>
+<text x="494.0" y="324.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="start" font-weight="normal">→ 절단속도가 빨라져 드래그는 감소</text>
+<rect x="32.0" y="586.0" width="896.0" height="60.0" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="622.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#334155" text-anchor="middle" font-weight="bold">예열불꽃 강함 = 거친 절단면·둥근 모서리·슬래그 박리↓·속도↑ / 드래그 증가는 없다 (78-48)</text>
+</svg>

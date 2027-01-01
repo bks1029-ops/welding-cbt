@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" width="960" height="700">
+<rect x="0.0" y="0.0" width="960.0" height="700.0" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="480.0" y="44.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">불변강 이름표 — 열팽창계수가 작은 합금</text>
+<text x="480.0" y="76.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#6b7280" text-anchor="middle" font-weight="normal">온도가 변해도 길이가 거의 변하지 않는다 — 이름과 조성·쓰임을 묶어서</text>
+<line x1="40.0" y1="96.0" x2="920.0" y2="96.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<rect x="34.0" y="112.0" width="280.0" height="420.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="174.0" y="146.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="19" fill="#2563eb" text-anchor="middle" font-weight="bold">인바 (Invar)</text>
+<text x="174.0" y="170.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#6b7280" text-anchor="middle" font-weight="normal">Ni 35~36% + Fe</text>
+<line x1="50.0" y1="182.0" x2="298.0" y2="182.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="174.0" y="226.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#2563eb" text-anchor="middle" font-weight="bold">열팽창계수 ≈ 0</text>
+<text x="174.0" y="255.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">표준자 · 시계추</text>
+<text x="174.0" y="284.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">바이메탈 · 길이 표준기구</text>
+<rect x="340.0" y="112.0" width="280.0" height="420.0" rx="14" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="480.0" y="146.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="19" fill="#dc2626" text-anchor="middle" font-weight="bold">엘린바 (Elinvar)</text>
+<text x="480.0" y="170.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#6b7280" text-anchor="middle" font-weight="normal">Ni–Cr–Fe 불변강</text>
+<line x1="356.0" y1="182.0" x2="604.0" y2="182.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="480.0" y="226.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#dc2626" text-anchor="middle" font-weight="bold">Ni 36% + Cr 12% + Fe</text>
+<text x="480.0" y="255.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">소량의 C · Mn · Si · W</text>
+<text x="480.0" y="284.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">열팽창계수 작음</text>
+<text x="480.0" y="313.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">고급 시계 부품 · 정밀 측정기구</text>
+<rect x="450.1" y="186.0" width="59.7" height="26.0" rx="13" fill="#dc2626" stroke="none" stroke-width="0"/>
+<text x="480.0" y="205.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">정답 ①</text>
+<rect x="646.0" y="112.0" width="280.0" height="420.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="786.0" y="146.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="19" fill="#2563eb" text-anchor="middle" font-weight="bold">플래티나이트</text>
+<text x="786.0" y="170.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#6b7280" text-anchor="middle" font-weight="normal">Ni 40~50% + Fe</text>
+<line x1="662.0" y1="182.0" x2="910.0" y2="182.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="786.0" y="226.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#2563eb" text-anchor="middle" font-weight="bold">열팽창계수가 유리·백금과 비슷</text>
+<text x="786.0" y="255.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">전구 도입선</text>
+<rect x="34.0" y="544.0" width="892.0" height="58.0" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="480.0" y="578.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#7f1d1d" text-anchor="middle" font-weight="bold">× 니콜라이(니켈-코발트계)   × 파멀로이(Ni 70~90% 자성 합금)   × 퍼린바(없는 이름)</text>
+<rect x="32.0" y="626.0" width="896.0" height="60.0" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="662.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#334155" text-anchor="middle" font-weight="bold">엘린바 = Ni 36% + Cr 12% (+Fe), 열팽창 작음 — 고급 시계·정밀기구 (78-37·48-31)</text>
+</svg>

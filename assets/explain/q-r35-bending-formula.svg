@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" width="960" height="700">
+<rect x="0.0" y="0.0" width="960.0" height="700.0" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="480.0" y="44.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">맞대기 용접이음의 굽힘 — 두께 t 구하기</text>
+<text x="480.0" y="76.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#6b7280" text-anchor="middle" font-weight="normal">폭 L(용접길이), 두께 t인 직사각형 단면의 단면계수 Z = L·t²/6</text>
+<line x1="40.0" y1="96.0" x2="920.0" y2="96.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<rect x="30.0" y="112.0" width="360.0" height="424.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="210.0" y="144.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="17" fill="#2563eb" text-anchor="middle" font-weight="bold">맞대기 용접이음 단면</text>
+<rect x="110.0" y="236.0" width="200.0" height="54.0" rx="4" fill="#bfdbfe" stroke="#2563eb" stroke-width="3"/>
+<line x1="90.0" y1="236.0" x2="90.0" y2="290.0" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<line x1="84.0" y1="236.0" x2="96.0" y2="236.0" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<line x1="84.0" y1="290.0" x2="96.0" y2="290.0" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<text x="72.0" y="270.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="20" fill="#1f2937" text-anchor="middle" font-weight="bold">t</text>
+<line x1="110.0" y1="316.0" x2="310.0" y2="316.0" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<line x1="110.0" y1="310.0" x2="110.0" y2="322.0" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<line x1="310.0" y1="310.0" x2="310.0" y2="322.0" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<text x="210.0" y="342.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">L (용접길이)</text>
+<line x1="330.0" y1="182.0" x2="330.0" y2="228.0" stroke="#dc2626" stroke-width="3" stroke-linecap="round"/>
+<polygon points="330.0,228.0 325.3,219.2 334.7,219.2" fill="#dc2626" stroke="none"/>
+<text x="210.0" y="200.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#dc2626" text-anchor="middle" font-weight="bold">굽힘모멘트 M</text>
+<text x="210.0" y="398.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="20" fill="#1f2937" text-anchor="middle" font-weight="bold">σb = M / Z</text>
+<text x="210.0" y="432.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="20" fill="#2563eb" text-anchor="middle" font-weight="bold">Z = L·t² / 6</text>
+<text x="210.0" y="470.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#5b6472" text-anchor="middle" font-weight="normal">단면계수는 ‘폭 × 두께² ÷ 6’</text>
+<rect x="406.0" y="112.0" width="524.0" height="88.0" rx="12" fill="#eff6ff" stroke="#93c5fd" stroke-width="2"/>
+<text x="668.0" y="148.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="18" fill="#2563eb" text-anchor="middle" font-weight="bold">① σb = M / Z  에  Z = L·t²/6 대입</text>
+<text x="668.0" y="180.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="20" fill="#1f2937" text-anchor="middle" font-weight="bold">σb = 6M / (L · t²)</text>
+<rect x="406.0" y="214.0" width="524.0" height="88.0" rx="12" fill="#eff6ff" stroke="#93c5fd" stroke-width="2"/>
+<text x="668.0" y="250.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="18" fill="#2563eb" text-anchor="middle" font-weight="bold">② t² 에 대해 정리</text>
+<text x="668.0" y="282.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="20" fill="#1f2937" text-anchor="middle" font-weight="bold">t² = 6M / (σb · L)</text>
+<rect x="406.0" y="316.0" width="524.0" height="112.0" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="3"/>
+<text x="668.0" y="352.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="18" fill="#dc2626" text-anchor="middle" font-weight="bold">③ 제곱근을 취하면 — 정답 ③</text>
+<text x="668.0" y="396.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="28" fill="#7f1d1d" text-anchor="middle" font-weight="bold">t = √( 6M / (σb · L) )</text>
+<rect x="406.0" y="442.0" width="524.0" height="94.0" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="668.0" y="472.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#5b6472" text-anchor="middle" font-weight="normal">함정: t와 L을 바꾼 ① √(σb·L/6M), ② √(σb·M/6L)</text>
+<text x="668.0" y="498.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#5b6472" text-anchor="middle" font-weight="normal">④ √(6L/(σb·M)) — M이 분모로 가면 모순</text>
+<text x="668.0" y="524.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#475569" text-anchor="middle" font-weight="bold">단면계수 Z = L·t²/6 (폭 L, 두께 t)</text>
+<rect x="32.0" y="568.0" width="896.0" height="54.0" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="480.0" y="600.2" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#7f1d1d" text-anchor="middle" font-weight="bold">정답 ③ t = √(6M/(σb·L)) — 모멘트 M이 커지면 두께↑, 응력·길이가 커지면 두께↓</text>
+<rect x="32.0" y="626.0" width="896.0" height="60.0" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="662.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#334155" text-anchor="middle" font-weight="bold">맞대기 굽힘: Z = L·t²/6 → σb = 6M/(L·t²) → t = √(6M/(σb·L))</text>
+</svg>

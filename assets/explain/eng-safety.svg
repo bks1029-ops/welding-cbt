@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="680" viewBox="0 0 960 680">
+<rect x="0" y="0" width="960" height="680" fill="#ffffff"/>
+<text x="480.0" y="44" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">안전 — 보기 하나만 뒤집어 낸다</text>
+<text x="480.0" y="78" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="17" fill="#6b7280" text-anchor="middle">'반드시 / 하지 않는다' 한 단어가 답을 가른다</text>
+<line x1="40" y1="96" x2="920" y2="96" stroke="#cbd5e1" stroke-width="2"/>
+<rect x="60" y="120" width="400" height="132" rx="14" fill="#f3f6fb" stroke="#dc2626" stroke-width="2"/>
+<text x="260" y="164" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="21" fill="#dc2626" text-anchor="middle" font-weight="bold">아세틸렌병</text>
+<text x="260" y="200" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="19" fill="#1f2937" text-anchor="middle" font-weight="bold">눕혀 쓰지 않는다</text>
+<text x="260" y="230" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="15" fill="#6b7280" text-anchor="middle">아세톤 유출 · 분해폭발</text>
+<rect x="500" y="120" width="400" height="132" rx="14" fill="#f3f6fb" stroke="#dc2626" stroke-width="2"/>
+<text x="700" y="164" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="21" fill="#dc2626" text-anchor="middle" font-weight="bold">산소 밸브</text>
+<text x="700" y="200" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="19" fill="#1f2937" text-anchor="middle" font-weight="bold">기름·그리스 금지</text>
+<text x="700" y="230" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="15" fill="#6b7280" text-anchor="middle">산소 + 기름 = 폭발</text>
+<rect x="60" y="270" width="400" height="132" rx="14" fill="#f3f6fb" stroke="#2563eb" stroke-width="2"/>
+<text x="260" y="314" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="21" fill="#2563eb" text-anchor="middle" font-weight="bold">전격방지기</text>
+<text x="260" y="350" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="19" fill="#1f2937" text-anchor="middle" font-weight="bold">장소 불문, 반드시 단다</text>
+<text x="260" y="380" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="15" fill="#6b7280" text-anchor="middle">밀폐공간에 더 필요 · 무부하 25V</text>
+<rect x="500" y="270" width="400" height="132" rx="14" fill="#f3f6fb" stroke="#0d9488" stroke-width="2"/>
+<text x="700" y="314" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="21" fill="#0d9488" text-anchor="middle" font-weight="bold">용접 홀더</text>
+<text x="700" y="350" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="19" fill="#1f2937" text-anchor="middle" font-weight="bold">A형이 안전형</text>
+<text x="700" y="380" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="15" fill="#6b7280" text-anchor="middle">B형은 비안전형</text>
+<rect x="60" y="420" width="400" height="132" rx="14" fill="#f3f6fb" stroke="#7c3aed" stroke-width="2"/>
+<text x="260" y="464" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="21" fill="#7c3aed" text-anchor="middle" font-weight="bold">차광렌즈</text>
+<text x="260" y="500" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="19" fill="#1f2937" text-anchor="middle" font-weight="bold">100~300A = 10~12번</text>
+<text x="260" y="530" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="15" fill="#6b7280" text-anchor="middle">전류 셀수록 짙게</text>
+<rect x="500" y="420" width="400" height="132" rx="14" fill="#f3f6fb" stroke="#16a34a" stroke-width="2"/>
+<text x="700" y="464" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="21" fill="#16a34a" text-anchor="middle" font-weight="bold">조도 · MSDS</text>
+<text x="700" y="500" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="19" fill="#1f2937" text-anchor="middle" font-weight="bold">정밀작업 300lx 이상</text>
+<text x="700" y="530" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="15" fill="#6b7280" text-anchor="middle">MSDS 16항목</text>
+<rect x="60" y="584" width="840" height="68" rx="14" fill="#fef3c7" stroke="#f59e0b" stroke-width="2"/>
+<text x="480" y="614" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">용접매연: 전류·전압 높을수록 많음 · 피복봉·플럭스코어드 &gt; 솔리드</text>
+<text x="480" y="640" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="16" fill="#6b7280" text-anchor="middle">구호: 아세워! 산기름 금지! 전쉬면 전압 뚝! 차광은 셀수록 짙게!</text>
+</svg>

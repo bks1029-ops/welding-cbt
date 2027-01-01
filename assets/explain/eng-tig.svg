@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="660" viewBox="0 0 960 660">
+<rect x="0" y="0" width="960" height="660" fill="#ffffff"/>
+<text x="480.0" y="44" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">TIG — 텅스텐은 녹지 않고 아크만 빌려준다</text>
+<text x="480.0" y="78" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="17" fill="#6b7280" text-anchor="middle">융점 약 3,400℃ 전극은 비소모 · 용가재는 따로 · 전류가 곧 용입</text>
+<line x1="40" y1="96" x2="920" y2="96" stroke="#cbd5e1" stroke-width="2"/>
+<rect x="60" y="120" width="400" height="300" rx="14" fill="#f3f6fb" stroke="#2563eb" stroke-width="2"/>
+<line x1="200" y1="150" x2="240" y2="300" stroke="#9ca3af" stroke-width="14" stroke-linecap="round"/>
+<polygon points="196,168 238,168 250,248 208,248" fill="#bfdbfe" stroke="#2563eb" stroke-width="2" stroke-linejoin="round"/>
+<text x="138" y="190" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">텅스텐 전극</text>
+<text x="138" y="218" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="16" fill="#6b7280" text-anchor="middle">(안 녹음)</text>
+<polygon points="240,300 222,345 260,345" fill="#ea580c" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<rect x="110" y="348" width="300" height="30" rx="4" fill="#d1d5db" stroke="#1f2937" stroke-width="2"/>
+<text x="360" y="300" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="17" fill="#0d9488" text-anchor="middle" font-weight="bold">Ar 가스</text>
+<line x1="300" y1="215" x2="345" y2="205" stroke="#9ca3af" stroke-width="8" stroke-linecap="round"/>
+<text x="372" y="196" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="16" fill="#6b7280" text-anchor="middle">용가재 따로</text>
+<rect x="500" y="120" width="400" height="92" rx="14" fill="#f3f6fb" stroke="#2563eb" stroke-width="2"/>
+<text x="700" y="158" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="21" fill="#2563eb" text-anchor="middle" font-weight="bold">DCSP</text>
+<text x="700" y="190" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="16" fill="#1f2937" text-anchor="middle">후판·스테인리스 · 용입 깊음 · 전극 오래감</text>
+<rect x="500" y="224" width="400" height="92" rx="14" fill="#f3f6fb" stroke="#dc2626" stroke-width="2"/>
+<text x="700" y="262" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="21" fill="#dc2626" text-anchor="middle" font-weight="bold">DCRP</text>
+<text x="700" y="294" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="16" fill="#1f2937" text-anchor="middle">청정작용 O · 전극 소모 큼</text>
+<rect x="500" y="328" width="400" height="92" rx="14" fill="#f3f6fb" stroke="#0d9488" stroke-width="2"/>
+<text x="700" y="366" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="21" fill="#0d9488" text-anchor="middle" font-weight="bold">ACHF 고주파 교류</text>
+<text x="700" y="398" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="16" fill="#1f2937" text-anchor="middle">알루미늄·마그네슘 정답</text>
+<text x="60" y="468" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="20" fill="#1f2937" text-anchor="start" font-weight="bold">전극 색 = 이름표</text>
+<circle cx="102" cy="522" r="26" fill="#16a34a" stroke="none" stroke-width="2"/>
+<text x="144" y="516" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="17" fill="#1f2937" text-anchor="start" font-weight="bold">순수</text>
+<text x="144" y="542" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="16" fill="#6b7280" text-anchor="start">녹색</text>
+<circle cx="274" cy="522" r="26" fill="#dc2626" stroke="none" stroke-width="2"/>
+<text x="316" y="516" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="17" fill="#1f2937" text-anchor="start" font-weight="bold">2% 토륨</text>
+<text x="316" y="542" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="16" fill="#6b7280" text-anchor="start">적색</text>
+<circle cx="446" cy="522" r="26" fill="#eab308" stroke="none" stroke-width="2"/>
+<text x="488" y="516" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="17" fill="#1f2937" text-anchor="start" font-weight="bold">1% 토륨</text>
+<text x="488" y="542" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="16" fill="#6b7280" text-anchor="start">황색</text>
+<circle cx="618" cy="522" r="26" fill="#92400e" stroke="none" stroke-width="2"/>
+<text x="660" y="516" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="17" fill="#1f2937" text-anchor="start" font-weight="bold">지르코늄</text>
+<text x="660" y="542" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="16" fill="#6b7280" text-anchor="start">갈색</text>
+<circle cx="790" cy="522" r="26" fill="#6b7280" stroke="none" stroke-width="2"/>
+<text x="832" y="516" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="17" fill="#1f2937" text-anchor="start" font-weight="bold">세륨</text>
+<text x="832" y="542" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="16" fill="#6b7280" text-anchor="start">회색</text>
+<rect x="60" y="574" width="840" height="62" rx="14" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<text x="480" y="600" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="18" fill="#dc2626" text-anchor="middle" font-weight="bold">바륨 텅스텐은 없다!  ·  He 가스는 Ar의 약 2배 유량 (적다 = 오답)</text>
+<text x="480" y="626" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="16" fill="#1f2937" text-anchor="middle">알루미늄 산화막 융점 2,000℃+ vs 모재 660℃ — 청정작용이 필요한 이유</text>
+</svg>

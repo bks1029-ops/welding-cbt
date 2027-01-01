@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" width="960" height="700">
+<rect x="0.0" y="0.0" width="960.0" height="700.0" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="480.0" y="44.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">저항 점용접(스포트 용접) — 겹친 판의 한 점만 순간으로 녹인다</text>
+<text x="480.0" y="76.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#6b7280" text-anchor="middle" font-weight="normal">전극 가압 + 큰 전류 + 짧은 시간 → 접촉저항에서 나는 I²RT 주울열</text>
+<line x1="40.0" y1="96.0" x2="920.0" y2="96.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<rect x="30.0" y="112.0" width="420.0" height="424.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="240.0" y="140.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="18" fill="#2563eb" text-anchor="middle" font-weight="bold">점용접 단면</text>
+<rect x="196.0" y="186.0" width="88.0" height="78.0" rx="6" fill="#94a3b8" stroke="#475569" stroke-width="2"/>
+<rect x="196.0" y="364.0" width="88.0" height="76.0" rx="6" fill="#94a3b8" stroke="#475569" stroke-width="2"/>
+<rect x="86.0" y="284.0" width="308.0" height="28.0" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<rect x="86.0" y="312.0" width="308.0" height="28.0" rx="4" fill="#bfdbfe" stroke="#2563eb" stroke-width="2"/>
+<ellipse cx="240.0" cy="312.0" rx="32.0" ry="11.0" fill="#ef4444" stroke="#991b1b" stroke-width="2"/>
+<line x1="160.0" y1="190.0" x2="160.0" y2="226.0" stroke="#475569" stroke-width="3" stroke-linecap="round"/>
+<polygon points="160.0,226.0 155.8,218.1 164.2,218.1" fill="#475569" stroke="none"/>
+<line x1="320.0" y1="190.0" x2="320.0" y2="226.0" stroke="#475569" stroke-width="3" stroke-linecap="round"/>
+<polygon points="320.0,226.0 315.8,218.1 324.2,218.1" fill="#475569" stroke="none"/>
+<line x1="160.0" y1="436.0" x2="160.0" y2="402.0" stroke="#475569" stroke-width="3" stroke-linecap="round"/>
+<polygon points="160.0,402.0 164.2,409.9 155.8,409.9" fill="#475569" stroke="none"/>
+<line x1="320.0" y1="436.0" x2="320.0" y2="402.0" stroke="#475569" stroke-width="3" stroke-linecap="round"/>
+<polygon points="320.0,402.0 324.2,409.9 315.8,409.9" fill="#475569" stroke="none"/>
+<text x="96.0" y="226.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#475569" text-anchor="middle" font-weight="bold">전극 가압↓</text>
+<text x="384.0" y="226.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#475569" text-anchor="middle" font-weight="bold">전극(녹지 않음)</text>
+<text x="96.0" y="408.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#475569" text-anchor="middle" font-weight="bold">전극 가압↑</text>
+<text x="384.0" y="408.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#475569" text-anchor="middle" font-weight="bold">전극(녹지 않음)</text>
+<line x1="272.0" y1="312.0" x2="330.0" y2="358.0" stroke="#dc2626" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="4,3"/>
+<text x="334.0" y="366.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">너깃(용융점)</text>
+<text x="334.0" y="386.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#dc2626" text-anchor="start" font-weight="bold">I²RT 저항열</text>
+<line x1="104.0" y1="326.0" x2="104.0" y2="352.0" stroke="#475569" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="4,3"/>
+<text x="104.0" y="370.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="bold">겹친 두 판</text>
+<text x="240.0" y="494.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#5b6472" text-anchor="middle" font-weight="normal">HAZ 1mm 안팎 — 열영향부가 매우 좁다</text>
+<rect x="466.0" y="112.0" width="464.0" height="128.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="698.0" y="144.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="18" fill="#2563eb" text-anchor="middle" font-weight="bold">원리</text>
+<line x1="480.0" y1="162.0" x2="916.0" y2="162.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="698.0" y="184.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">겹친 판 접촉면에 전극으로 가압</text>
+<text x="698.0" y="208.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">큰 전류를 순간 흘려 I²RT 저항열 발생</text>
+<rect x="466.0" y="252.0" width="464.0" height="128.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="698.0" y="284.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="18" fill="#2563eb" text-anchor="middle" font-weight="bold">특징</text>
+<line x1="480.0" y1="302.0" x2="916.0" y2="302.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="698.0" y="324.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">전극은 녹지 않고 판만 점 모양으로 녹음</text>
+<text x="698.0" y="348.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">가열이 짧아 HAZ가 1mm 안팎으로 좁다</text>
+<rect x="466.0" y="392.0" width="464.0" height="144.0" rx="14" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="698.0" y="424.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="17.5" fill="#dc2626" text-anchor="middle" font-weight="bold">재료·용도 — 정답 ④ 스포트 용접</text>
+<line x1="480.0" y1="442.0" x2="916.0" y2="442.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="668.1" y="458.0" width="59.7" height="24.0" rx="12" fill="#dc2626" stroke="none" stroke-width="0"/>
+<text x="698.0" y="475.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">정답 ④</text>
+<text x="698.0" y="506.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">얇은 판 · 자동차 · 철도차량</text>
+<text x="698.0" y="530.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">전기기기 · 제관 판금에 널리 사용</text>
+<rect x="32.0" y="568.0" width="896.0" height="54.0" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="480.0" y="600.2" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#7f1d1d" text-anchor="middle" font-weight="bold">정답 ④ 스포트(spot) 용접 — 겹친 얇은 판의 작은 면적에 전극을 가압해 저항열로 점 용접</text>
+<rect x="32.0" y="626.0" width="896.0" height="60.0" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="662.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#334155" text-anchor="middle" font-weight="bold">스포트 용접 = 겹친 판 + 전극 가압 + I²RT 저항열 / 얇은 판·자동차·철도차량·판금</text>
+</svg>

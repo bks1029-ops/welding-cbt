@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" width="960" height="700">
+<rect x="0.0" y="0.0" width="960.0" height="700.0" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="480.0" y="44.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">생산보전(PM) — 사후·예방·개량·보전예방, 안전보전은 따로</text>
+<text x="480.0" y="76.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#6b7280" text-anchor="middle" font-weight="normal">38-56 생산보전의 내용에 속하지 않는 것 (정답 ② 안전보전)</text>
+<line x1="40.0" y1="96.0" x2="920.0" y2="96.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<rect x="30.0" y="110.0" width="443.0" height="180.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="251.5" y="142.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="18" fill="#2563eb" text-anchor="middle" font-weight="bold">사후보전 (BM)</text>
+<line x1="44.0" y1="160.0" x2="459.0" y2="160.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="251.5" y="182.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">고장 난 뒤에 고치는 보전</text>
+<rect x="487.0" y="110.0" width="443.0" height="180.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="708.5" y="142.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="18" fill="#2563eb" text-anchor="middle" font-weight="bold">예방보전</text>
+<line x1="501.0" y1="160.0" x2="916.0" y2="160.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="708.5" y="182.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">고장 나기 전에 미리 정비</text>
+<rect x="30.0" y="302.0" width="443.0" height="180.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="251.5" y="334.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="18" fill="#2563eb" text-anchor="middle" font-weight="bold">개량보전 (CM)</text>
+<line x1="44.0" y1="352.0" x2="459.0" y2="352.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="251.5" y="374.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">설비를 개선·개조해 성능을 높임</text>
+<rect x="487.0" y="302.0" width="443.0" height="180.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="708.5" y="334.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="18" fill="#2563eb" text-anchor="middle" font-weight="bold">보전예방 (MP)</text>
+<line x1="501.0" y1="352.0" x2="916.0" y2="352.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="708.5" y="374.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">설계·제작 단계부터 보전성을 반영</text>
+<rect x="30.0" y="492.0" width="900.0" height="64.0" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="480.0" y="518.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#dc2626" text-anchor="middle" font-weight="bold">정답 ② 안전보전 — 생산보전(PM) 분류에 없고 별도의 안전관리 활동이다</text>
+<text x="480.0" y="544.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="normal">생산보전 = 사후보전 · 예방보전 · 개량보전 · 보전예방을 묶어 생산성을 높이는 활동</text>
+<rect x="32.0" y="568.0" width="896.0" height="54.0" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="480.0" y="600.2" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#7f1d1d" text-anchor="middle" font-weight="bold">정답 ② 안전보전 — 생산보전(PM)의 내용에 속하지 않는다</text>
+<rect x="32.0" y="626.0" width="896.0" height="60.0" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="662.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#334155" text-anchor="middle" font-weight="bold">생산보전(PM) = 사후보전(BM)·예방보전·개량보전(CM)·보전예방(MP) — 안전보전은 따로 (66-57·57-55)</text>
+</svg>

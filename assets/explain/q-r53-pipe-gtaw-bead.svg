@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" width="960" height="700">
+<rect x="0.0" y="0.0" width="960.0" height="700.0" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="480.0" y="44.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">파이프 GTAW 비드 — ㄱ·ㄴ이 옳다</text>
+<text x="480.0" y="76.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#6b7280" text-anchor="middle" font-weight="normal">안쪽 플럭스 + 뒷면 아르곤 공급(백퍼지)이 비드를 살린다 / 정답 ① ㄱ, ㄴ</text>
+<line x1="40.0" y1="96.0" x2="920.0" y2="96.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<rect x="30.0" y="112.0" width="290.7" height="420.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="175.3" y="144.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="18" fill="#2563eb" text-anchor="middle" font-weight="bold">ㄱ 맞음</text>
+<line x1="44.0" y1="162.0" x2="306.7" y2="162.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="124.0" y="178.0" width="102.6" height="24.0" rx="12" fill="#2563eb" stroke="none" stroke-width="0"/>
+<text x="175.3" y="195.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">✓ 안쪽 플럭스</text>
+<text x="175.3" y="226.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#2563eb" text-anchor="middle" font-weight="bold">파이프 안쪽에 알맞은 플럭스</text>
+<text x="175.3" y="270.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#2563eb" text-anchor="middle" font-weight="bold">칠한 후 용접한다</text>
+<text x="175.3" y="314.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">용입·비드가 고르게 된다</text>
+<rect x="334.7" y="112.0" width="290.7" height="420.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="144.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="18" fill="#2563eb" text-anchor="middle" font-weight="bold">ㄴ 맞음</text>
+<line x1="348.7" y1="162.0" x2="611.3" y2="162.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="428.7" y="178.0" width="102.6" height="24.0" rx="12" fill="#2563eb" stroke="none" stroke-width="0"/>
+<text x="480.0" y="195.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">✓ 뒷면 아르곤</text>
+<text x="480.0" y="226.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#2563eb" text-anchor="middle" font-weight="bold">전면과 같이 뒷면에도</text>
+<text x="480.0" y="270.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#2563eb" text-anchor="middle" font-weight="bold">아르곤가스 등을 공급</text>
+<text x="480.0" y="314.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">백퍼지로 산화·기공을 막는다</text>
+<rect x="639.3" y="112.0" width="290.7" height="420.0" rx="14" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="784.7" y="144.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="18" fill="#dc2626" text-anchor="middle" font-weight="bold">ㄷ 틀림</text>
+<line x1="653.3" y1="162.0" x2="916.0" y2="162.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="739.9" y="178.0" width="89.6" height="24.0" rx="12" fill="#dc2626" stroke="none" stroke-width="0"/>
+<text x="784.7" y="195.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">✗ 전극 길게</text>
+<text x="784.7" y="226.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#dc2626" text-anchor="middle" font-weight="bold">세라믹 컵을 크게 하고</text>
+<text x="784.7" y="270.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#dc2626" text-anchor="middle" font-weight="bold">전극봉을 길게 ✗</text>
+<text x="784.7" y="314.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">전극 돌출이 길면 보호가스가</text>
+<text x="784.7" y="358.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">흐트러져 아크가 불안정하다</text>
+<rect x="32.0" y="568.0" width="896.0" height="54.0" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="480.0" y="600.2" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#7f1d1d" text-anchor="middle" font-weight="bold">정답 ① ㄱ, ㄴ — 안쪽 플럭스와 뒷면 아르곤 공급은 옳고, 큰 가스컵·긴 전극봉(ㄷ)은 보호가스를 흐트러뜨린다</text>
+<rect x="32.0" y="626.0" width="896.0" height="60.0" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="662.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#334155" text-anchor="middle" font-weight="bold">파이프 GTAW = ㄱ 안쪽 플럭스 ✓ + ㄴ 뒷면 아르곤 ✓ / ㄷ 큰 컵·긴 전극봉 ✗ → 정답 ① ㄱ, ㄴ</text>
+</svg>

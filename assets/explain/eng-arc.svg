@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="640" viewBox="0 0 960 640">
+<rect x="0" y="0" width="960" height="640" fill="#ffffff"/>
+<text x="480.0" y="44" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">아크는 왜 스스로 길이를 되찾나</text>
+<text x="480.0" y="78" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="17" fill="#6b7280" text-anchor="middle">수하특성(피복아크·TIG) vs 정전압특성(MIG·CO2) — 둘 다 자기제어</text>
+<line x1="40" y1="96" x2="920" y2="96" stroke="#cbd5e1" stroke-width="2"/>
+<rect x="60" y="120" width="400" height="300" rx="14" fill="#f3f6fb" stroke="#2563eb" stroke-width="2"/>
+<text x="260" y="156" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="20" fill="#2563eb" text-anchor="middle" font-weight="bold">수하특성 — 피복아크 · TIG</text>
+<line x1="130" y1="360" x2="130" y2="180" stroke="#1f2937" stroke-width="2" stroke-linecap="round"/>
+<line x1="130" y1="180" x2="136.13639703676847" y2="191.4605685464177" stroke="#1f2937" stroke-width="2" stroke-linecap="round"/>
+<line x1="130" y1="180" x2="123.86360296323153" y2="191.46056854641773" stroke="#1f2937" stroke-width="2" stroke-linecap="round"/>
+<line x1="130" y1="360" x2="400" y2="360" stroke="#1f2937" stroke-width="2" stroke-linecap="round"/>
+<line x1="400" y1="360" x2="388.53943145358227" y2="366.13639703676847" stroke="#1f2937" stroke-width="2" stroke-linecap="round"/>
+<line x1="400" y1="360" x2="388.53943145358227" y2="353.86360296323153" stroke="#1f2937" stroke-width="2" stroke-linecap="round"/>
+<text x="122" y="196" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="15" fill="#6b7280" text-anchor="end">전압</text>
+<text x="396" y="384" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="15" fill="#6b7280" text-anchor="end">전류</text>
+<path d="M 145 195 Q 250 215 360 345" fill="none" stroke="#2563eb" stroke-width="5" stroke-linecap="round"/>
+<text x="84" y="452" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="17" fill="#1f2937" text-anchor="start">· 전류가 늘면 전압이 뚝 떨어짐</text>
+<text x="84" y="482" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="17" fill="#1f2937" text-anchor="start">· 아크 길어짐 → 전압↑ 전류↓</text>
+<text x="84" y="512" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="17" fill="#1f2937" text-anchor="start">· → 봉이 덜 녹음 → 아크 짧아짐</text>
+<rect x="500" y="120" width="400" height="300" rx="14" fill="#f3f6fb" stroke="#0d9488" stroke-width="2"/>
+<text x="700" y="156" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="20" fill="#0d9488" text-anchor="middle" font-weight="bold">정전압(평탄)특성 — MIG · CO2</text>
+<line x1="570" y1="360" x2="570" y2="180" stroke="#1f2937" stroke-width="2" stroke-linecap="round"/>
+<line x1="570" y1="180" x2="576.1363970367685" y2="191.4605685464177" stroke="#1f2937" stroke-width="2" stroke-linecap="round"/>
+<line x1="570" y1="180" x2="563.8636029632315" y2="191.46056854641773" stroke="#1f2937" stroke-width="2" stroke-linecap="round"/>
+<line x1="570" y1="360" x2="840" y2="360" stroke="#1f2937" stroke-width="2" stroke-linecap="round"/>
+<line x1="840" y1="360" x2="828.5394314535823" y2="366.13639703676847" stroke="#1f2937" stroke-width="2" stroke-linecap="round"/>
+<line x1="840" y1="360" x2="828.5394314535823" y2="353.86360296323153" stroke="#1f2937" stroke-width="2" stroke-linecap="round"/>
+<text x="562" y="196" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="15" fill="#6b7280" text-anchor="end">전압</text>
+<text x="836" y="384" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="15" fill="#6b7280" text-anchor="end">전류</text>
+<path d="M 585 250 L 820 262" fill="none" stroke="#0d9488" stroke-width="5" stroke-linecap="round"/>
+<text x="524" y="452" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="17" fill="#1f2937" text-anchor="start">· 전압은 거의 일정, 전류가 크게 변함</text>
+<text x="524" y="482" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="17" fill="#1f2937" text-anchor="start">· 와이어 빨리 나옴 → 전류↑</text>
+<text x="524" y="512" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="17" fill="#1f2937" text-anchor="start">· → 와이어 빨리 녹음 → 길이 유지</text>
+<rect x="60" y="548" width="840" height="68" rx="14" fill="#fef3c7" stroke="#f59e0b" stroke-width="2"/>
+<text x="480" y="578" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">아크 길면: 용입 얕음 · 비드 넓음 · 스패터·기공↑ · 실드 약함 (열집중 많다 = 오답)</text>
+<text x="480" y="604" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="17" fill="#dc2626" text-anchor="middle" font-weight="bold">아크쏠림은 직류에서만 → 방지: 교류 · 접지 2개 · 접지 멀리 · 짧은 아크 · 엔드탭</text>
+</svg>

@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" width="960" height="700">
+<rect x="0.0" y="0.0" width="960.0" height="700.0" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="480.0" y="44.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">편차제곱합 S — 9개 데이터로 직접 계산</text>
+<text x="480.0" y="76.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#6b7280" text-anchor="middle" font-weight="normal">S = Σ(xᵢ − x̄)² / 평균 18.71111… → S = 1.02889… ≒ 1.029 (정답 ②)</text>
+<line x1="40.0" y1="96.0" x2="920.0" y2="96.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<rect x="30.0" y="104.0" width="900.0" height="42.0" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.5"/>
+<text x="480.0" y="132.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#2563eb" text-anchor="middle" font-weight="bold">데이터: 18.8, 19.1, 18.8, 18.2, 18.4, 18.3, 19.0, 18.6, 19.2  (9개)</text>
+<rect x="36.0" y="160.0" width="888.0" height="36.0" rx="6" fill="#f8fafc" stroke="none" stroke-width="0"/>
+<text x="80.0" y="186.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#475569" text-anchor="middle" font-weight="bold">xᵢ</text>
+<text x="166.3" y="186.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="normal">18.8</text>
+<text x="255.0" y="186.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="normal">19.1</text>
+<text x="343.7" y="186.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="normal">18.8</text>
+<text x="432.3" y="186.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="normal">18.2</text>
+<text x="521.0" y="186.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="normal">18.4</text>
+<text x="609.7" y="186.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="normal">18.3</text>
+<text x="698.3" y="186.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="normal">19</text>
+<text x="787.0" y="186.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="normal">18.6</text>
+<text x="875.7" y="186.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="normal">19.2</text>
+<text x="80.0" y="228.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#475569" text-anchor="middle" font-weight="bold">xᵢ − x̄</text>
+<text x="166.3" y="228.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="normal">+0.089</text>
+<text x="255.0" y="228.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="normal">+0.389</text>
+<text x="343.7" y="228.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="normal">+0.089</text>
+<text x="432.3" y="228.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="normal">−0.511</text>
+<text x="521.0" y="228.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="normal">−0.311</text>
+<text x="609.7" y="228.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="normal">−0.411</text>
+<text x="698.3" y="228.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="normal">+0.289</text>
+<text x="787.0" y="228.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="normal">−0.111</text>
+<text x="875.7" y="228.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="normal">+0.489</text>
+<rect x="36.0" y="244.0" width="888.0" height="36.0" rx="6" fill="#f8fafc" stroke="none" stroke-width="0"/>
+<text x="80.0" y="270.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#475569" text-anchor="middle" font-weight="bold">(xᵢ − x̄)²</text>
+<text x="166.3" y="270.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">0.0079</text>
+<text x="255.0" y="270.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">0.1512</text>
+<text x="343.7" y="270.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">0.0079</text>
+<text x="432.3" y="270.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">0.2612</text>
+<text x="521.0" y="270.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">0.0968</text>
+<text x="609.7" y="270.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">0.1690</text>
+<text x="698.3" y="270.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">0.0835</text>
+<text x="787.0" y="270.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">0.0123</text>
+<text x="875.7" y="270.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">0.2390</text>
+<line x1="36.0" y1="292.0" x2="924.0" y2="292.0" stroke="#cbd5e1" stroke-width="1.5" stroke-linecap="round"/>
+<text x="480.0" y="322.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15.5" fill="#dc2626" text-anchor="middle" font-weight="bold">Σ(편차²) = 1.0289…  →  소수점 셋째 자리까지 1.029  (정답 ②)</text>
+<rect x="30.0" y="344.0" width="290.7" height="208.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="175.3" y="376.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#2563eb" text-anchor="middle" font-weight="bold">① 평균 구하기</text>
+<text x="175.3" y="404.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="normal">합 ÷ 개수</text>
+<line x1="44.0" y1="420.0" x2="306.7" y2="420.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="175.3" y="442.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="normal">합 = 168.4</text>
+<text x="175.3" y="466.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#2563eb" text-anchor="middle" font-weight="bold">168.4 ÷ 9</text>
+<text x="175.3" y="490.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="normal">= 18.71111…</text>
+<rect x="334.7" y="344.0" width="290.7" height="208.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="376.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#2563eb" text-anchor="middle" font-weight="bold">② 편차 → 제곱</text>
+<text x="480.0" y="404.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="normal">(xᵢ − x̄)²</text>
+<line x1="348.7" y1="420.0" x2="611.3" y2="420.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="480.0" y="442.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="normal">18.8 → +0.089 → 0.0079</text>
+<text x="480.0" y="466.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="normal">18.2 → −0.511 → 0.2612</text>
+<text x="480.0" y="490.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#5b6472" text-anchor="middle" font-weight="normal">부호를 없앤다</text>
+<rect x="639.3" y="344.0" width="290.7" height="208.0" rx="14" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="784.7" y="376.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#dc2626" text-anchor="middle" font-weight="bold">③ 모두 더한다</text>
+<text x="784.7" y="404.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="normal">정답 ② 1.029</text>
+<line x1="653.3" y1="420.0" x2="916.0" y2="420.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="754.8" y="436.0" width="59.7" height="24.0" rx="12" fill="#dc2626" stroke="none" stroke-width="0"/>
+<text x="784.7" y="453.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">정답 ②</text>
+<text x="784.7" y="484.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="normal">9개 편차²의 합</text>
+<text x="784.7" y="508.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#dc2626" text-anchor="middle" font-weight="bold">= 1.02889…</text>
+<text x="784.7" y="532.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#dc2626" text-anchor="middle" font-weight="bold">≒ 1.029</text>
+<rect x="32.0" y="568.0" width="896.0" height="54.0" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="480.0" y="600.2" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#7f1d1d" text-anchor="middle" font-weight="bold">정답 ② 1.029 — 평균 18.71111…로 각 편차를 제곱해 모두 더한 편차제곱합 S</text>
+<rect x="32.0" y="626.0" width="896.0" height="60.0" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="662.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#334155" text-anchor="middle" font-weight="bold">편차제곱합 S = Σ(xᵢ − x̄)² — 9개 값 평균 18.711, S = 1.02889… ≒ 1.029</text>
+</svg>

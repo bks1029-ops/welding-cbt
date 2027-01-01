@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" width="960" height="700">
+<rect x="0.0" y="0.0" width="960.0" height="700.0" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="480.0" y="44.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">공정 도시 보조 기호 — 생략(두 줄 가로선)이 정답</text>
+<text x="480.0" y="76.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#6b7280" text-anchor="middle" font-weight="normal">흐름선을 끊고 양쪽 끝을 짧은 가로선 두 개로 막으면 ‘공정 계열 일부 생략’</text>
+<line x1="40.0" y1="96.0" x2="920.0" y2="96.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<rect x="30.0" y="112.0" width="216.0" height="250.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="46.0" y="142.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#6b7280" text-anchor="start" font-weight="bold">보기 ①</text>
+<path d="M 60.0 236.0 L 63.9 238.7 L 67.8 241.4 L 71.7 243.8 L 75.6 245.9 L 79.5 247.6 L 83.4 248.9 L 87.3 249.7 L 91.2 250.0 L 95.1 249.7 L 99.0 248.9 L 102.9 247.6 L 106.8 245.9 L 110.7 243.8 L 114.6 241.4 L 118.5 238.7 L 122.4 236.0 L 126.3 233.3 L 130.2 230.6 L 134.1 228.2 L 138.0 226.1 L 141.9 224.4 L 145.8 223.1 L 149.7 222.3 L 153.6 222.0 L 157.5 222.3 L 161.4 223.1 L 165.3 224.4 L 169.2 226.1 L 173.1 228.2 L 177.0 230.6 L 180.9 233.3 L 184.8 236.0 L 188.7 238.7 L 192.6 241.4 L 196.5 243.8 L 200.4 245.9 L 204.3 247.6 L 208.2 248.9 L 212.1 249.7 L 216.0 250.0" fill="none" stroke="#1f2937" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="138.0" y1="186.0" x2="138.0" y2="286.0" stroke="#1f2937" stroke-width="5" stroke-linecap="round"/>
+<text x="138.0" y="334.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">관리 구분</text>
+<rect x="258.0" y="112.0" width="216.0" height="250.0" rx="14" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="274.0" y="142.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#6b7280" text-anchor="start" font-weight="bold">보기 ②</text>
+<line x1="366.0" y1="178.0" x2="366.0" y2="218.0" stroke="#1f2937" stroke-width="6" stroke-linecap="round"/>
+<line x1="296.0" y1="218.0" x2="436.0" y2="218.0" stroke="#1f2937" stroke-width="6" stroke-linecap="round"/>
+<line x1="296.0" y1="254.0" x2="436.0" y2="254.0" stroke="#1f2937" stroke-width="6" stroke-linecap="round"/>
+<line x1="366.0" y1="254.0" x2="366.0" y2="294.0" stroke="#1f2937" stroke-width="6" stroke-linecap="round"/>
+<text x="366.0" y="334.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#dc2626" text-anchor="middle" font-weight="bold">생략 — 정답 ②</text>
+<rect x="486.0" y="112.0" width="216.0" height="250.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="502.0" y="142.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#6b7280" text-anchor="start" font-weight="bold">보기 ③</text>
+<line x1="536.0" y1="236.0" x2="652.0" y2="236.0" stroke="#1f2937" stroke-width="6" stroke-linecap="round"/>
+<line x1="594.0" y1="184.0" x2="594.0" y2="288.0" stroke="#1f2937" stroke-width="6" stroke-linecap="round"/>
+<text x="594.0" y="334.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">담당 구분</text>
+<rect x="714.0" y="112.0" width="216.0" height="250.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="730.0" y="142.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#6b7280" text-anchor="start" font-weight="bold">보기 ④</text>
+<line x1="822.0" y1="174.0" x2="822.0" y2="262.0" stroke="#1f2937" stroke-width="6" stroke-linecap="round"/>
+<line x1="822.0" y1="276.0" x2="844.5" y2="263.0" stroke="#1f2937" stroke-width="5" stroke-linecap="round"/>
+<line x1="822.0" y1="276.0" x2="822.0" y2="250.0" stroke="#1f2937" stroke-width="5" stroke-linecap="round"/>
+<line x1="822.0" y1="276.0" x2="799.5" y2="263.0" stroke="#1f2937" stroke-width="5" stroke-linecap="round"/>
+<line x1="822.0" y1="276.0" x2="799.5" y2="289.0" stroke="#1f2937" stroke-width="5" stroke-linecap="round"/>
+<line x1="822.0" y1="276.0" x2="822.0" y2="302.0" stroke="#1f2937" stroke-width="5" stroke-linecap="round"/>
+<line x1="822.0" y1="276.0" x2="844.5" y2="289.0" stroke="#1f2937" stroke-width="5" stroke-linecap="round"/>
+<text x="822.0" y="334.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">폐기</text>
+<rect x="30.0" y="376.0" width="900.0" height="150.0" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="408.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#334155" text-anchor="middle" font-weight="bold">기본 도시기호와 비교 — 보조 기호는 기본 기호가 아니다</text>
+<text x="92.0" y="456.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">○ 가공</text>
+<text x="252.0" y="456.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">⇨ 운반</text>
+<text x="402.0" y="456.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">▽ 저장</text>
+<text x="542.0" y="456.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">D 정체</text>
+<text x="682.0" y="456.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">□ 수량검사</text>
+<text x="838.0" y="456.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">◇ 품질검사</text>
+<text x="480.0" y="500.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">생략 기호 = 흐름선을 끊고 가로선 두 개 — 끊겼어도 공정이 이어진다는 뜻</text>
+<rect x="32.0" y="568.0" width="896.0" height="54.0" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="480.0" y="600.2" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#7f1d1d" text-anchor="middle" font-weight="bold">정답 ② — 공정 계열의 일부를 생략할 때는 두 줄의 가로선으로 막은 기호를 쓴다</text>
+<rect x="32.0" y="626.0" width="896.0" height="60.0" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="662.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#334155" text-anchor="middle" font-weight="bold">생략 = 흐름선을 끊고 양쪽 끝을 짧은 가로선 두 개로 막음 / 물결선=구분 · ＋=담당 · 별표=폐기</text>
+</svg>

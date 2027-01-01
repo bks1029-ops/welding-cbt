@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" width="960" height="700">
+<rect x="0.0" y="0.0" width="960.0" height="700.0" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="480.0" y="44.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">니켈 합금 이름표 — 다우메탈만 니켈이 아니다</text>
+<text x="480.0" y="76.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#6b7280" text-anchor="middle" font-weight="normal">콘스탄탄 Cu-Ni · 인코넬 Ni-Cr · 모넬메탈 Ni-Cu / 다우메탈 = Mg-Al (정답 ④)</text>
+<line x1="40.0" y1="96.0" x2="920.0" y2="96.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<rect x="30.0" y="112.0" width="214.5" height="330.0" rx="14" fill="#f0fdf4" stroke="#86efac" stroke-width="2"/>
+<text x="137.2" y="144.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="18" fill="#15803d" text-anchor="middle" font-weight="bold">콘스탄탄</text>
+<text x="137.2" y="172.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="normal">Constantan</text>
+<line x1="44.0" y1="188.0" x2="230.5" y2="188.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="137.2" y="210.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#15803d" text-anchor="middle" font-weight="bold">Cu-Ni 합금</text>
+<text x="137.2" y="234.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="normal">구리 + 니켈</text>
+<text x="137.2" y="258.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#5b6472" text-anchor="middle" font-weight="normal">니켈계 합금으로 분류</text>
+<rect x="258.5" y="112.0" width="214.5" height="330.0" rx="14" fill="#f0fdf4" stroke="#86efac" stroke-width="2"/>
+<text x="365.8" y="144.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="18" fill="#15803d" text-anchor="middle" font-weight="bold">인코넬</text>
+<text x="365.8" y="172.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="normal">Inconel</text>
+<line x1="272.5" y1="188.0" x2="459.0" y2="188.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="365.8" y="210.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#15803d" text-anchor="middle" font-weight="bold">Ni-Cr 합금</text>
+<text x="365.8" y="234.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="normal">니켈 + 크롬</text>
+<text x="365.8" y="258.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#5b6472" text-anchor="middle" font-weight="normal">내열·내식 대표 합금</text>
+<rect x="487.0" y="112.0" width="214.5" height="330.0" rx="14" fill="#f0fdf4" stroke="#86efac" stroke-width="2"/>
+<text x="594.2" y="144.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="18" fill="#15803d" text-anchor="middle" font-weight="bold">모넬메탈</text>
+<text x="594.2" y="172.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="normal">Monel metal</text>
+<line x1="501.0" y1="188.0" x2="687.5" y2="188.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="594.2" y="210.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#15803d" text-anchor="middle" font-weight="bold">Ni-Cu 합금</text>
+<text x="594.2" y="234.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="normal">니켈 + 구리</text>
+<text x="594.2" y="258.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#5b6472" text-anchor="middle" font-weight="normal">내식성 좋은 니켈 합금</text>
+<rect x="715.5" y="112.0" width="214.5" height="330.0" rx="14" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="822.8" y="144.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="18" fill="#dc2626" text-anchor="middle" font-weight="bold">다우메탈</text>
+<text x="822.8" y="172.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="normal">Dow metal — 정답 ④</text>
+<line x1="729.5" y1="188.0" x2="916.0" y2="188.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="792.9" y="204.0" width="59.7" height="24.0" rx="12" fill="#dc2626" stroke="none" stroke-width="0"/>
+<text x="822.8" y="221.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">정답 ④</text>
+<text x="822.8" y="252.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#dc2626" text-anchor="middle" font-weight="bold">Mg-Al 합금 ★</text>
+<text x="822.8" y="276.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="normal">마그네슘 + 알루미늄</text>
+<text x="822.8" y="300.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="normal">니켈이 들어 있지 않다</text>
+<rect x="30.0" y="456.0" width="900.0" height="88.0" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="480.0" y="492.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15.5" fill="#334155" text-anchor="middle" font-weight="bold">이름만 보지 말고 조성으로 구분 — 다우메탈은 Mg-Al계(마그네슘 합금)</text>
+<text x="480.0" y="522.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#5b6472" text-anchor="middle" font-weight="normal">콘스탄탄 Cu-Ni · 인코넬 Ni-Cr · 모넬메탈 Ni-Cu 는 모두 니켈계</text>
+<rect x="32.0" y="568.0" width="896.0" height="54.0" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="480.0" y="600.2" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#7f1d1d" text-anchor="middle" font-weight="bold">정답 ④ 다우메탈 — 마그네슘-알루미늄 합금으로 니켈 합금이 아니다</text>
+<rect x="32.0" y="626.0" width="896.0" height="60.0" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="662.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#334155" text-anchor="middle" font-weight="bold">니켈 합금 = 콘스탄탄(Cu-Ni) · 인코넬(Ni-Cr) · 모넬메탈(Ni-Cu) / 다우메탈은 Mg-Al</text>
+</svg>

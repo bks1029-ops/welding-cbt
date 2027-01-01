@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 660" width="960" height="660">
+<rect x="0.0" y="0.0" width="960.0" height="660.0" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="480.0" y="44.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">융접 vs 압접 vs 납접 — 무엇으로 붙나</text>
+<text x="480.0" y="76.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#6b7280" text-anchor="middle" font-weight="normal">압접: 모재를 녹이지 않고 압력(과 열)으로 접합한다</text>
+<line x1="40.0" y1="96.0" x2="920.0" y2="96.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<rect x="34.0" y="112.0" width="430.0" height="450.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="249.0" y="146.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="21" fill="#2563eb" text-anchor="middle" font-weight="bold">융접 — 모재를 녹여 붙인다</text>
+<text x="249.0" y="170.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#6b7280" text-anchor="middle" font-weight="normal">아크·가스 열로 모재를 용융</text>
+<line x1="50.0" y1="182.0" x2="448.0" y2="182.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="50.0" y="200.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="start" font-weight="normal">○ 피복아크용접(SMAW)</text>
+<text x="50.0" y="232.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="start" font-weight="normal">○ TIG(GTAW) · MIG(GMAW)</text>
+<text x="50.0" y="264.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="start" font-weight="normal">○ 서브머지드아크(SAW)</text>
+<text x="50.0" y="296.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="start" font-weight="normal">○ 가스용접(산소-아세틸렌)</text>
+<rect x="478.0" y="112.0" width="448.0" height="450.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="702.0" y="146.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="21" fill="#15803d" text-anchor="middle" font-weight="bold">압접 — 압력으로 붙인다</text>
+<text x="702.0" y="170.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#6b7280" text-anchor="middle" font-weight="normal">저항열·진동·마찰 이용</text>
+<line x1="494.0" y1="182.0" x2="910.0" y2="182.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="494.0" y="200.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="start" font-weight="normal">○ 저항용접 — 점(스폿)·심(시임)</text>
+<text x="494.0" y="232.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="start" font-weight="normal">○ 프로젝션·플래시버트·업셋</text>
+<text x="494.0" y="264.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="start" font-weight="normal">○ 초음파용접 — 비가열 압접</text>
+<text x="494.0" y="296.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="start" font-weight="normal">○ 마찰용접·냉간압접·확산용접</text>
+<text x="494.0" y="328.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="start" font-weight="normal">○ 가압테르밋</text>
+<rect x="478.0" y="420.0" width="448.0" height="118.0" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="496.0" y="450.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#dc2626" text-anchor="start" font-weight="bold">납접(경납·연납)은 별도</text>
+<text x="496.0" y="478.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#7f1d1d" text-anchor="start" font-weight="normal">모재보다 낮은 융점의 용가재를 녹여 접합 — 모재를 녹이지 않는다</text>
+<rect x="32.0" y="586.0" width="896.0" height="60.0" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="622.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#334155" text-anchor="middle" font-weight="bold">점용접·초음파용접 = 압접 / MIG·SAW·TIG·피복아크·가스용접 = 융접 (75-03·66-26)</text>
+</svg>

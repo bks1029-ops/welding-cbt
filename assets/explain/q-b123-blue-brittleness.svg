@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 660" width="960" height="660">
+<rect x="0.0" y="0.0" width="960.0" height="660.0" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="480.0" y="44.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">청열취성 — 200~300℃에서 충격값이 떨어진다</text>
+<text x="480.0" y="76.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#6b7280" text-anchor="middle" font-weight="normal">탄소강이 200~300℃ 부근에서 단면수축률·연신율이 줄고 메지고 취해진다</text>
+<line x1="40.0" y1="96.0" x2="920.0" y2="96.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<rect x="34.0" y="112.0" width="430.0" height="450.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="249.0" y="146.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="21" fill="#2563eb" text-anchor="middle" font-weight="bold">온도별 메짐(취성)</text>
+<text x="249.0" y="170.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#6b7280" text-anchor="middle" font-weight="normal">온도 구간이 이름을 가른다</text>
+<line x1="50.0" y1="182.0" x2="448.0" y2="182.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="70.0" y1="322.0" x2="430.0" y2="322.0" stroke="#475569" stroke-width="3" stroke-linecap="round"/>
+<rect x="148.0" y="250.0" width="112.0" height="62.0" rx="10" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="204.0" y="275.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#dc2626" text-anchor="middle" font-weight="bold">200~300℃</text>
+<text x="204.0" y="298.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#7f1d1d" text-anchor="middle" font-weight="normal">청열취성</text>
+<rect x="300.0" y="194.0" width="130.0" height="62.0" rx="10" fill="#fffbeb" stroke="#fcd34d" stroke-width="2"/>
+<text x="365.0" y="219.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#b45309" text-anchor="middle" font-weight="bold">900℃ 이상</text>
+<text x="365.0" y="242.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">적열취성(S)</text>
+<text x="116.0" y="352.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#5b6472" text-anchor="middle" font-weight="normal">상온</text>
+<text x="249.0" y="398.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#5b6472" text-anchor="middle" font-weight="normal">200~300℃ 구간에서 인장응력을 받으면 균열이 생기기 쉽다</text>
+<rect x="478.0" y="112.0" width="448.0" height="450.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="702.0" y="146.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="20" fill="#2563eb" text-anchor="middle" font-weight="bold">세 가지 취성</text>
+<text x="702.0" y="170.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#6b7280" text-anchor="middle" font-weight="normal">이름과 조건을 맞춰 둔다</text>
+<line x1="494.0" y1="182.0" x2="910.0" y2="182.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="494.0" y="216.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#dc2626" text-anchor="start" font-weight="bold">○ 청열취성 — 200~300℃</text>
+<text x="494.0" y="252.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="start" font-weight="normal">○ 적열취성 — 900℃ 이상 (황)</text>
+<text x="494.0" y="288.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="start" font-weight="normal">○ 시효취성 — 시간이 지나며</text>
+<text x="494.0" y="324.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#7f1d1d" text-anchor="start" font-weight="normal">× ‘온도메짐’은 정식 용어가 아니다</text>
+<text x="494.0" y="360.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#2563eb" text-anchor="start" font-weight="bold">→ 탄소강 충격값 저하는 청열취성</text>
+<rect x="32.0" y="586.0" width="896.0" height="60.0" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="622.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#334155" text-anchor="middle" font-weight="bold">청열취성 = 탄소강 200~300℃ 구간에서 충격값 저하 (78-35·66-34)</text>
+</svg>

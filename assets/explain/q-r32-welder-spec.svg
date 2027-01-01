@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" width="960" height="700">
+<rect x="0.0" y="0.0" width="960.0" height="700.0" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="480.0" y="44.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">아크 용접기의 조건과 용량 표시</text>
+<text x="480.0" y="76.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#6b7280" text-anchor="middle" font-weight="normal">무부하전압은 ‘높아야’ 아크가 붙는다  /  KS 용량 = 정격 2차 전류(A) + 정격사용률(%)</text>
+<line x1="40.0" y1="96.0" x2="920.0" y2="96.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<rect x="34.0" y="112.0" width="436.0" height="480.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="252.0" y="146.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="21" fill="#2563eb" text-anchor="middle" font-weight="bold">아크 용접기 필요 조건</text>
+<text x="252.0" y="170.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#6b7280" text-anchor="middle" font-weight="normal">아크를 띄우고 안정되게 유지</text>
+<line x1="50.0" y1="182.0" x2="454.0" y2="182.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="54.0" y="198.0" width="396.0" height="62.0" rx="10" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="68.0" y="224.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15.5" fill="#dc2626" text-anchor="start" font-weight="bold">× 무부하전압이 낮아야 한다</text>
+<text x="68.0" y="245.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#7f1d1d" text-anchor="start" font-weight="normal">→ 아크가 안 붙는다 · 높아야(교류 60~80V)</text>
+<rect x="368.0" y="214.0" width="56.2" height="24.0" rx="13" fill="#dc2626" stroke="none" stroke-width="0"/>
+<text x="396.1" y="231.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#ffffff" text-anchor="middle" font-weight="bold">정답 ①</text>
+<rect x="54.0" y="270.0" width="396.0" height="62.0" rx="10" fill="#f0fdf4" stroke="#86efac" stroke-width="2"/>
+<text x="68.0" y="296.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15.5" fill="#15803d" text-anchor="start" font-weight="bold">○ 외부 특성 곡선(수하특성)</text>
+<text x="68.0" y="317.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#5b6472" text-anchor="start" font-weight="normal">아크 길이가 변해도 전류가 일정</text>
+<rect x="54.0" y="342.0" width="396.0" height="62.0" rx="10" fill="#f0fdf4" stroke="#86efac" stroke-width="2"/>
+<text x="68.0" y="368.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15.5" fill="#15803d" text-anchor="start" font-weight="bold">○ 전류조정이 용이하고 일정</text>
+<text x="68.0" y="389.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#5b6472" text-anchor="start" font-weight="normal">조절이 쉽고 부하에도 전류 일정</text>
+<rect x="54.0" y="414.0" width="396.0" height="62.0" rx="10" fill="#f0fdf4" stroke="#86efac" stroke-width="2"/>
+<text x="68.0" y="440.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15.5" fill="#15803d" text-anchor="start" font-weight="bold">○ 역률과 효율이 좋을 것</text>
+<text x="68.0" y="461.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#5b6472" text-anchor="start" font-weight="normal">손실이 적고 전원입력이 작게</text>
+<rect x="486.0" y="112.0" width="440.0" height="480.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="706.0" y="146.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="21" fill="#2563eb" text-anchor="middle" font-weight="bold">KS 명판 — 용량 표시</text>
+<text x="706.0" y="170.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#6b7280" text-anchor="middle" font-weight="normal">피복 아크 용접기의 명판</text>
+<line x1="502.0" y1="182.0" x2="910.0" y2="182.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="510.0" y="192.0" width="392.0" height="108.0" rx="12" fill="#1e293b" stroke="#0f172a" stroke-width="2"/>
+<text x="532.0" y="224.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#94a3b8" text-anchor="start" font-weight="bold">AC ARC WELDER</text>
+<text x="532.0" y="250.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#cbd5e1" text-anchor="start" font-weight="normal">정격 2차 전류 · 정격사용률</text>
+<text x="806.0" y="250.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="28" fill="#fde68a" text-anchor="middle" font-weight="bold">300A · 40%</text>
+<text x="806.0" y="284.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#94a3b8" text-anchor="middle" font-weight="normal">AW-300 형식 명판</text>
+<rect x="510.0" y="314.0" width="392.0" height="66.0" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="2"/>
+<text x="706.0" y="342.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="17" fill="#2563eb" text-anchor="middle" font-weight="bold">정격 2차 전류 300A = 용량</text>
+<text x="706.0" y="366.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#5b6472" text-anchor="middle" font-weight="normal">KS는 정격 2차 전류(A)로 용량을 표시</text>
+<text x="510.0" y="404.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">정격사용률 40% = 10분 중 4분 용접</text>
+<rect x="516.0" y="416.0" width="34.0" height="30.0" rx="5" fill="#2563eb" stroke="#93c5fd" stroke-width="1.5"/>
+<rect x="554.0" y="416.0" width="34.0" height="30.0" rx="5" fill="#2563eb" stroke="#93c5fd" stroke-width="1.5"/>
+<rect x="592.0" y="416.0" width="34.0" height="30.0" rx="5" fill="#2563eb" stroke="#93c5fd" stroke-width="1.5"/>
+<rect x="630.0" y="416.0" width="34.0" height="30.0" rx="5" fill="#2563eb" stroke="#93c5fd" stroke-width="1.5"/>
+<rect x="668.0" y="416.0" width="34.0" height="30.0" rx="5" fill="#e2e8f0" stroke="#cbd5e1" stroke-width="1.5"/>
+<rect x="706.0" y="416.0" width="34.0" height="30.0" rx="5" fill="#e2e8f0" stroke="#cbd5e1" stroke-width="1.5"/>
+<rect x="744.0" y="416.0" width="34.0" height="30.0" rx="5" fill="#e2e8f0" stroke="#cbd5e1" stroke-width="1.5"/>
+<rect x="782.0" y="416.0" width="34.0" height="30.0" rx="5" fill="#e2e8f0" stroke="#cbd5e1" stroke-width="1.5"/>
+<rect x="820.0" y="416.0" width="34.0" height="30.0" rx="5" fill="#e2e8f0" stroke="#cbd5e1" stroke-width="1.5"/>
+<rect x="858.0" y="416.0" width="34.0" height="30.0" rx="5" fill="#e2e8f0" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="590.0" y="468.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#2563eb" text-anchor="middle" font-weight="bold">용접 4분</text>
+<text x="790.0" y="468.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#5b6472" text-anchor="middle" font-weight="normal">냉각 6분</text>
+<text x="706.0" y="506.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#5b6472" text-anchor="middle" font-weight="normal">전원입력·피상입력은 소비전력 쪽 표기, 정격사용률(%)은</text>
+<text x="706.0" y="526.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#5b6472" text-anchor="middle" font-weight="normal">용량과 함께 붙는 부가 수치</text>
+<text x="706.0" y="552.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#dc2626" text-anchor="middle" font-weight="normal">무부하전압이 낮으면 아크가 잘 붙지 않는다 — ‘낮아야’가 함정</text>
+<rect x="32.0" y="626.0" width="896.0" height="60.0" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="662.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#334155" text-anchor="middle" font-weight="bold">용량 표시 = 정격 2차 전류(A) + 정격사용률(%)  /  무부하전압은 높아야 (32-04·32-05)</text>
+</svg>

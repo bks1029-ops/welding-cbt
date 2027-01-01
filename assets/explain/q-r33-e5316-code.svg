@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" width="960" height="700">
+<rect x="0.0" y="0.0" width="960.0" height="700.0" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="480.0" y="44.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">E5316 읽는 법 — 강도 · 자세 · 피복 계통</text>
+<text x="480.0" y="76.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#6b7280" text-anchor="middle" font-weight="normal">앞에서부터 E · 53 · 1 · 6 순서로 끊어 읽는다</text>
+<line x1="40.0" y1="96.0" x2="920.0" y2="96.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<rect x="35.0" y="110.0" width="200.0" height="108.0" rx="14" fill="#eff6ff" stroke="#93c5fd" stroke-width="2"/>
+<text x="135.0" y="168.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="40" fill="#2563eb" text-anchor="middle" font-weight="bold">E</text>
+<text x="135.0" y="200.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="normal">피복아크 용접봉</text>
+<rect x="270.0" y="110.0" width="200.0" height="108.0" rx="14" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="370.0" y="168.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="40" fill="#dc2626" text-anchor="middle" font-weight="bold">53</text>
+<text x="370.0" y="200.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="normal">최저 인장강도 53kgf/mm²</text>
+<rect x="505.0" y="110.0" width="200.0" height="108.0" rx="14" fill="#eff6ff" stroke="#93c5fd" stroke-width="2"/>
+<text x="605.0" y="168.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="40" fill="#2563eb" text-anchor="middle" font-weight="bold">1</text>
+<text x="605.0" y="200.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="normal">용접 자세</text>
+<rect x="740.0" y="110.0" width="200.0" height="108.0" rx="14" fill="#eff6ff" stroke="#93c5fd" stroke-width="2"/>
+<text x="840.0" y="168.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="40" fill="#2563eb" text-anchor="middle" font-weight="bold">6</text>
+<text x="840.0" y="200.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="normal">저수소계 피복제</text>
+<rect x="35.0" y="234.0" width="890.0" height="126.0" rx="14" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="480.0" y="272.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="18" fill="#dc2626" text-anchor="middle" font-weight="bold">정답 ① ‘53’ = 용착금속의 최저 인장강도 53kgf/mm² (≒ 530MPa)</text>
+<text x="480.0" y="304.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">최대 인장강도도, 최소 충격치도, 2차 정격전류도 아니다</text>
+<text x="480.0" y="334.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#5b6472" text-anchor="middle" font-weight="normal">E(피복아크) · 53(강도) · 1(자세) · 6(저수소계)</text>
+<rect x="30.0" y="376.0" width="443.0" height="178.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="251.5" y="408.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="17" fill="#2563eb" text-anchor="middle" font-weight="bold">끝 숫자 6의 뜻</text>
+<line x1="44.0" y1="426.0" x2="459.0" y2="426.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="251.5" y="448.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">저수소계 피복제</text>
+<text x="251.5" y="478.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">수소가 적어 균열에 강하다</text>
+<rect x="487.0" y="376.0" width="443.0" height="178.0" rx="14" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="708.5" y="408.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="17" fill="#dc2626" text-anchor="middle" font-weight="bold">보기 함정</text>
+<line x1="501.0" y1="426.0" x2="916.0" y2="426.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="708.5" y="448.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">최소 충격치 ×</text>
+<text x="708.5" y="474.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">최대 인장강도 ×</text>
+<text x="708.5" y="500.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">2차 정격전류 ×</text>
+<rect x="32.0" y="568.0" width="896.0" height="54.0" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="480.0" y="600.2" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#7f1d1d" text-anchor="middle" font-weight="bold">정답 ① 용착금속의 최저 인장 강도 — E5316의 ‘53’ (53kgf/mm²)</text>
+<rect x="32.0" y="626.0" width="896.0" height="60.0" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="662.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#334155" text-anchor="middle" font-weight="bold">E = 피복아크 용접봉 · 53 = 최저 인장강도 · 1 = 용접 자세 · 6 = 저수소계</text>
+</svg>

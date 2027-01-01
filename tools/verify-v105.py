@@ -297,6 +297,9 @@ def main():
               and 'ans' in (page.locator('[data-act="pick"]').nth(2).get_attribute('class') or '')
               and page.locator('#opts .opt.ans .ansmark').count() == 1
               and page.locator('#opts .opt.ans .ansmark').is_visible())
+        # v1.0.8: 기출 원본 해설은 심화 해설 카드 아래 접힌 details 안에 있다 → 펼쳐서 확인
+        page.evaluate('() => { const d = [...document.querySelectorAll("#solBody details")].find(x => x.querySelector(".sol-exp")); if (d) d.open = true; }')
+        page.wait_for_timeout(120)
         exp_txt = page.locator('.sol-exp').inner_text()
         exp_real = page.evaluate('() => CBT_DATA.questions.find(q => q.id === "78-01").exp')
         check('해설 전문 표시', len(exp_txt) > 80 and exp_txt == exp_real, f'{len(exp_txt)}자')

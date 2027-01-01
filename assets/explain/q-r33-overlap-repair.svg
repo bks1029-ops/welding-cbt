@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" width="960" height="700">
+<rect x="0.0" y="0.0" width="960.0" height="700.0" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="480.0" y="44.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">오버랩 보수 — 깎아낸 뒤 재용접</text>
+<text x="480.0" y="76.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#6b7280" text-anchor="middle" font-weight="normal">겹쳐 붙은 금속 위에 덧대면 결함이 그대로 남는다</text>
+<line x1="40.0" y1="96.0" x2="920.0" y2="96.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<rect x="30.0" y="108.0" width="290.0" height="228.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="175.0" y="138.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#dc2626" text-anchor="middle" font-weight="bold">① 오버랩 결함</text>
+<rect x="335.0" y="108.0" width="290.0" height="228.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="138.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#2563eb" text-anchor="middle" font-weight="bold">② 깎아내기</text>
+<rect x="640.0" y="108.0" width="290.0" height="228.0" rx="14" fill="#f0fdf4" stroke="#86efac" stroke-width="2"/>
+<text x="785.0" y="138.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#15803d" text-anchor="middle" font-weight="bold">③ 재용접 — 정답</text>
+<rect x="60.0" y="280.0" width="230.0" height="30.0" rx="3" fill="#e5e7eb" stroke="#475569" stroke-width="1.5"/>
+<polygon points="130.0,280.0 148.0,230.0 235.0,230.0 262.0,280.0" fill="#c2410c" stroke="#c2410c" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="130.0,280.0 130.0,258.0 104.0,280.0" fill="#dc2626" stroke="#dc2626" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="175.0" y="202.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#dc2626" text-anchor="middle" font-weight="bold">겹쳐 붙은 부분</text>
+<rect x="365.0" y="280.0" width="230.0" height="30.0" rx="3" fill="#e5e7eb" stroke="#475569" stroke-width="1.5"/>
+<polygon points="431.0,280.0 453.0,256.0 525.0,256.0 547.0,280.0" fill="#ffffff" stroke="#2563eb" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="480.0" y="232.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#2563eb" text-anchor="middle" font-weight="bold">그라인더·가우징</text>
+<text x="480.0" y="210.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12" fill="#5b6472" text-anchor="middle" font-weight="normal">결함부를 완전히 제거</text>
+<rect x="670.0" y="280.0" width="230.0" height="30.0" rx="3" fill="#e5e7eb" stroke="#475569" stroke-width="1.5"/>
+<polygon points="740.0,280.0 760.0,240.0 830.0,240.0 850.0,280.0" fill="#15803d" stroke="#15803d" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="785.0" y="222.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#15803d" text-anchor="middle" font-weight="bold">깨끗한 모재에 새 비드</text>
+<rect x="30.0" y="350.0" width="290.7" height="200.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="175.3" y="382.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#475569" text-anchor="middle" font-weight="bold">① 가는 봉으로 재용접</text>
+<line x1="44.0" y1="400.0" x2="306.7" y2="400.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="175.3" y="422.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="normal">겉만 덮어 결함이 남는다</text>
+<rect x="334.7" y="350.0" width="290.7" height="200.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="382.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#475569" text-anchor="middle" font-weight="bold">② 비드 위에 재용접</text>
+<line x1="348.7" y1="400.0" x2="611.3" y2="400.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="480.0" y="422.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="normal">오버랩·슬래그가 안에 갇힌다</text>
+<rect x="639.3" y="350.0" width="290.7" height="200.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="784.7" y="382.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#475569" text-anchor="middle" font-weight="bold">④ 드릴로 구멍 뚫고 재용접</text>
+<line x1="653.3" y1="400.0" x2="916.0" y2="400.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="784.7" y="422.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="normal">새 결함을 만든다</text>
+<rect x="32.0" y="568.0" width="896.0" height="54.0" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="480.0" y="600.2" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#7f1d1d" text-anchor="middle" font-weight="bold">정답 ③ 결함 부분을 깎아내고 재용접한다 — 그라인딩·가우징으로 완전히 제거 후</text>
+<rect x="32.0" y="626.0" width="896.0" height="60.0" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="662.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#334155" text-anchor="middle" font-weight="bold">오버랩 보수 = 결함부를 그라인딩·가우징으로 완전히 깎아낸 뒤 재용접</text>
+</svg>

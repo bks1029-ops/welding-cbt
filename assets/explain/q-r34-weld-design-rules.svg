@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" width="960" height="700">
+<rect x="0.0" y="0.0" width="960.0" height="700.0" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="480.0" y="44.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">용접 이음 설계 주의사항 — 맞대기가 원칙이다</text>
+<text x="480.0" y="76.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#6b7280" text-anchor="middle" font-weight="normal">맞대기는 응력 흐름이 자연스럽고 이음 효율이 높아 적극 권장</text>
+<line x1="40.0" y1="96.0" x2="920.0" y2="96.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<rect x="30.0" y="112.0" width="442.0" height="424.0" rx="14" fill="#f0fdf4" stroke="#86efac" stroke-width="2"/>
+<text x="251.0" y="146.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="19" fill="#15803d" text-anchor="middle" font-weight="bold">올바른 설계 주의사항 ✓</text>
+<line x1="44.0" y1="160.0" x2="458.0" y2="160.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="46.0" y="170.0" width="26.0" height="26.0" rx="6" fill="#f0fdf4" stroke="#86efac" stroke-width="1.5"/>
+<text x="59.0" y="189.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#15803d" text-anchor="middle" font-weight="bold">✓</text>
+<text x="82.0" y="189.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="start" font-weight="normal">맞대기 설계 — 응력 흐름 자연·효율↑</text>
+<rect x="46.0" y="204.0" width="26.0" height="26.0" rx="6" fill="#f0fdf4" stroke="#86efac" stroke-width="1.5"/>
+<text x="59.0" y="223.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#15803d" text-anchor="middle" font-weight="bold">✓</text>
+<text x="82.0" y="223.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="start" font-weight="normal">뒷면 용접 가능하게 → 용입부족 방지</text>
+<rect x="46.0" y="238.0" width="26.0" height="26.0" rx="6" fill="#f0fdf4" stroke="#86efac" stroke-width="1.5"/>
+<text x="59.0" y="257.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#15803d" text-anchor="middle" font-weight="bold">✓</text>
+<text x="82.0" y="257.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="start" font-weight="normal">이음부가 한곳에 집중하지 않게 분산</text>
+<rect x="46.0" y="272.0" width="26.0" height="26.0" rx="6" fill="#f0fdf4" stroke="#86efac" stroke-width="1.5"/>
+<text x="59.0" y="291.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#15803d" text-anchor="middle" font-weight="bold">✓</text>
+<text x="82.0" y="291.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="start" font-weight="normal">아래보기 용접을 많이 하도록 설계</text>
+<rect x="488.0" y="112.0" width="442.0" height="424.0" rx="14" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="709.0" y="146.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="20" fill="#dc2626" text-anchor="middle" font-weight="bold">틀린 설계 — 정답 ③</text>
+<line x1="502.0" y1="160.0" x2="916.0" y2="160.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="709.0" y="200.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">‘맞대기 용접은 가급적 피하고 필릿 용접을 하도록</text>
+<text x="709.0" y="230.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">한다’</text>
+<text x="709.0" y="330.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="17" fill="#dc2626" text-anchor="middle" font-weight="bold">✗ 정답 ③</text>
+<text x="709.0" y="370.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#5b6472" text-anchor="middle" font-weight="normal">맞대기는 응력이 자연스럽게 흐르고 이음 효율이 높아 될 수</text>
+<text x="709.0" y="394.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#5b6472" text-anchor="middle" font-weight="normal">있으면 맞대기로 설계한다. 피하고 필릿으로 하라는 설명은</text>
+<text x="709.0" y="418.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#5b6472" text-anchor="middle" font-weight="normal">정반대다.</text>
+<rect x="32.0" y="568.0" width="896.0" height="54.0" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="480.0" y="600.2" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#7f1d1d" text-anchor="middle" font-weight="bold">정답 ③ ‘맞대기를 피하고 필릿 용접을 하도록 한다’ — 맞대기가 응력 흐름·이음 효율이 좋다</text>
+<rect x="32.0" y="626.0" width="896.0" height="60.0" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="662.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#334155" text-anchor="middle" font-weight="bold">설계 주의 = 뒷면 용접 · 이음 분산 · 아래보기 · 맞대기 권장 (맞대기 피하고 필릿은 함정)</text>
+</svg>

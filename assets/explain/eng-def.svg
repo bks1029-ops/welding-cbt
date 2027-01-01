@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="680" viewBox="0 0 960 680">
+<rect x="0" y="0" width="960" height="680" fill="#ffffff"/>
+<text x="480.0" y="44" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">결함은 '어디서 · 언제' 생겼나로 이름이 갈린다</text>
+<text x="480.0" y="78" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="17" fill="#6b7280" text-anchor="middle">고온(응고 직후) vs 저온(식은 뒤) — 위치가 곧 이름</text>
+<line x1="40" y1="96" x2="920" y2="96" stroke="#cbd5e1" stroke-width="2"/>
+<rect x="60" y="120" width="400" height="190" rx="14" fill="#fff7ed" stroke="#ea580c" stroke-width="2"/>
+<text x="260" y="158" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="21" fill="#ea580c" text-anchor="middle" font-weight="bold">고온균열 — 응고 직후</text>
+<text x="260" y="198" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="bold">크레이터균열 (비드 끝·편석)</text>
+<text x="260" y="232" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="17" fill="#1f2937" text-anchor="middle">응고균열 · 라멜라 테어</text>
+<text x="260" y="272" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="16" fill="#6b7280" text-anchor="middle">비드 끝 + 불순물·편석 = 크레이터</text>
+<rect x="500" y="120" width="400" height="190" rx="14" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+<text x="700" y="158" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="21" fill="#2563eb" text-anchor="middle" font-weight="bold">저온균열 — 식은 뒤</text>
+<text x="700" y="198" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="bold">비드밑균열 (확산수소)</text>
+<text x="700" y="232" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="17" fill="#1f2937" text-anchor="middle">토균열 · 지연균열</text>
+<text x="700" y="272" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="16" fill="#6b7280" text-anchor="middle">열영향부 급랭 + 수소 = 비드밑</text>
+<rect x="60" y="334" width="840" height="210" rx="14" fill="#f3f6fb" stroke="#cbd5e1" stroke-width="2"/>
+<rect x="160" y="452" width="640" height="44" rx="4" fill="#d1d5db" stroke="#1f2937" stroke-width="2"/>
+<path d="M 330 452 Q 480 392 630 452" fill="#fca5a5" stroke="#1f2937" stroke-width="2"/>
+<circle cx="450" cy="440" r="9" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<circle cx="500" cy="430" r="7" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+<text x="475" y="402" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="16" fill="#dc2626" text-anchor="middle" font-weight="bold">기공 (수소·수분)</text>
+<line x1="330" y1="452" x2="306" y2="452" stroke="#dc2626" stroke-width="5" stroke-linecap="round"/>
+<text x="250" y="430" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="16" fill="#dc2626" text-anchor="middle" font-weight="bold">언더컷</text>
+<text x="250" y="518" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="14" fill="#6b7280" text-anchor="middle">토가 파임</text>
+<path d="M 630 452 Q 700 440 740 452" fill="#fca5a5" stroke="#1f2937" stroke-width="2"/>
+<text x="716" y="430" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="16" fill="#dc2626" text-anchor="middle" font-weight="bold">오버랩</text>
+<text x="716" y="518" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="14" fill="#6b7280" text-anchor="middle">표면만 덮음</text>
+<text x="480" y="528" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">세로균열은 열영향부에서 생기지 않는다</text>
+<rect x="60" y="568" width="840" height="84" rx="14" fill="#fef3c7" stroke="#f59e0b" stroke-width="2"/>
+<text x="480" y="602" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="bold">표면 기공 = MT · 표면 바로 밑 = RT (위치로 검사법이 갈린다)</text>
+<text x="480" y="632" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="17" fill="#6b7280" text-anchor="middle">언더컷 원인: 전류 과대 · 운봉 과속</text>
+</svg>

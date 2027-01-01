@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="640" viewBox="0 0 960 640">
+<rect x="0" y="0" width="960" height="640" fill="#ffffff"/>
+<text x="480.0" y="44" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">교류용접기 4종 — 전류를 무엇으로 조절하나</text>
+<text x="480.0" y="78" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="17" fill="#6b7280" text-anchor="middle">2차 회로의 누설 리액턴스를 키우는 네 가지 방법</text>
+<line x1="40" y1="96" x2="920" y2="96" stroke="#cbd5e1" stroke-width="2"/>
+<rect x="60" y="122" width="400" height="176" rx="14" fill="#f3f6fb" stroke="#2563eb" stroke-width="2"/>
+<text x="260" y="168" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="24" fill="#2563eb" text-anchor="middle" font-weight="bold">탭전환형</text>
+<text x="260" y="214" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="19" fill="#1f2937" text-anchor="middle" font-weight="bold">코일 권수(탭)를 바꿈</text>
+<text x="260" y="254" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="17" fill="#6b7280" text-anchor="middle">계단식 조절</text>
+<rect x="500" y="122" width="400" height="176" rx="14" fill="#f3f6fb" stroke="#0d9488" stroke-width="2"/>
+<text x="700" y="168" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="24" fill="#0d9488" text-anchor="middle" font-weight="bold">가동철심형</text>
+<text x="700" y="214" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="19" fill="#1f2937" text-anchor="middle" font-weight="bold">철심 출입 → 누설자속 조절</text>
+<text x="700" y="254" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="17" fill="#6b7280" text-anchor="middle">구조 간단</text>
+<rect x="60" y="318" width="400" height="176" rx="14" fill="#f3f6fb" stroke="#7c3aed" stroke-width="2"/>
+<text x="260" y="364" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="24" fill="#7c3aed" text-anchor="middle" font-weight="bold">가동코일형</text>
+<text x="260" y="410" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="19" fill="#1f2937" text-anchor="middle" font-weight="bold">1·2차 코일 간격 조절</text>
+<text x="260" y="450" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="17" fill="#6b7280" text-anchor="middle">간격↑ → 전류↓</text>
+<rect x="500" y="318" width="400" height="176" rx="14" fill="#f3f6fb" stroke="#dc2626" stroke-width="3"/>
+<text x="700" y="364" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="24" fill="#dc2626" text-anchor="middle" font-weight="bold">가포화리액터형</text>
+<text x="700" y="410" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="19" fill="#1f2937" text-anchor="middle" font-weight="bold">가변저항으로 원격 조정</text>
+<text x="700" y="450" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="17" fill="#6b7280" text-anchor="middle">소음 없음 · 핫스타트 쉬움</text>
+<rect x="60" y="524" width="840" height="84" rx="14" fill="#fef3c7" stroke="#f59e0b" stroke-width="2"/>
+<text x="480" y="558" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="19" fill="#1f2937" text-anchor="middle" font-weight="bold">AW-500 = 정격 2차 전류 500A · 정격부하전압 40V · 무부하전압 95V 이하</text>
+<text x="480" y="588" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="17" fill="#dc2626" text-anchor="middle" font-weight="bold">AW-200·300·400 무부하 85V 이하  ·  교류는 무부하전압이 높아 전격 위험이 더 크다</text>
+</svg>

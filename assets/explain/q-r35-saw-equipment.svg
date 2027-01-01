@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" width="960" height="700">
+<rect x="0.0" y="0.0" width="960.0" height="700.0" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="480.0" y="44.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">서브머지드 아크용접(SAW) 장치 — 플럭스는 회수해 다시 쓴다</text>
+<text x="480.0" y="76.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#6b7280" text-anchor="middle" font-weight="normal">용접헤드가 레일 위를 움직이고, 전압제어로 아크 길이를 일정하게 유지</text>
+<line x1="40.0" y1="96.0" x2="920.0" y2="96.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<rect x="30.0" y="112.0" width="442.0" height="200.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="251.0" y="144.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="19" fill="#2563eb" text-anchor="middle" font-weight="bold">용접헤드</text>
+<text x="251.0" y="172.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#6b7280" text-anchor="middle" font-weight="normal">와이어 송급장치 + 접촉팁 + 용제호퍼</text>
+<line x1="44.0" y1="188.0" x2="458.0" y2="188.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="251.0" y="210.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="normal">세 장치를 묶어 용접헤드라 한다</text>
+<text x="251.0" y="236.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#5b6472" text-anchor="middle" font-weight="normal">와이어·플럭스를 함께 공급</text>
+<rect x="488.0" y="112.0" width="442.0" height="200.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="709.0" y="144.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="19" fill="#2563eb" text-anchor="middle" font-weight="bold">주행 대차</text>
+<text x="709.0" y="172.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#6b7280" text-anchor="middle" font-weight="normal">가이드레일 위 · 강판 위를 이동</text>
+<line x1="502.0" y1="188.0" x2="916.0" y2="188.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="709.0" y="210.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="normal">용접헤드가 대차를 타고 이동</text>
+<text x="709.0" y="236.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#5b6472" text-anchor="middle" font-weight="normal">자동으로 긴 이음을 용접</text>
+<rect x="30.0" y="324.0" width="442.0" height="200.0" rx="14" fill="#fffbeb" stroke="#fcd34d" stroke-width="2"/>
+<text x="251.0" y="356.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="19" fill="#b45309" text-anchor="middle" font-weight="bold">송급속도 제어</text>
+<text x="251.0" y="384.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#6b7280" text-anchor="middle" font-weight="normal">전압제어장치</text>
+<line x1="44.0" y1="400.0" x2="458.0" y2="400.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="251.0" y="422.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="normal">아크 길이를 항상 일정하게 유지</text>
+<text x="251.0" y="448.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#5b6472" text-anchor="middle" font-weight="normal">전압을 보고 송급속도를 조절</text>
+<rect x="488.0" y="324.0" width="442.0" height="200.0" rx="14" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="709.0" y="356.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="19" fill="#dc2626" text-anchor="middle" font-weight="bold">플럭스 회수</text>
+<text x="709.0" y="384.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#6b7280" text-anchor="middle" font-weight="normal">진공 회수장치</text>
+<line x1="502.0" y1="400.0" x2="916.0" y2="400.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="679.1" y="416.0" width="59.7" height="24.0" rx="12" fill="#dc2626" stroke="none" stroke-width="0"/>
+<text x="709.0" y="433.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">정답 ④</text>
+<text x="709.0" y="464.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#dc2626" text-anchor="middle" font-weight="bold">용융되지 않은 용제를 모아 ‘재사용’</text>
+<text x="709.0" y="490.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#dc2626" text-anchor="middle" font-weight="bold">폐기하지 않는다</text>
+<rect x="32.0" y="568.0" width="896.0" height="54.0" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="480.0" y="600.2" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#7f1d1d" text-anchor="middle" font-weight="bold">④ ‘용융되지 않은 용제를 회수해 폐기한다’가 틀림 — 회수한 플럭스는 다시 깔아 쓴다</text>
+<rect x="32.0" y="626.0" width="896.0" height="60.0" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="662.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#334155" text-anchor="middle" font-weight="bold">SAW 헤드가 레일 위를 이동 · 전압제어로 아크 길이 일정 · 용제는 진공 회수 후 재사용</text>
+</svg>

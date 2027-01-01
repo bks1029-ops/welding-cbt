@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+<rect width="1200" height="760" fill="#f7f9fc"/>
+<text x="60" y="72" font-size="40" font-weight="bold" fill="#1f2937" style="font-family:'Noto Sans CJK KR',sans-serif">탄소가 많을수록 예열이 필요하다</text>
+<text x="60" y="112" font-size="24" fill="#5b6472" style="font-family:'Noto Sans CJK KR',sans-serif">급랭이 만드는 단단하고 깨지는 조직 — 마르텐사이트</text>
+<rect x="60" y="150" width="520" height="190" rx="16" fill="#fff7ed" stroke="#fdba74" stroke-width="2"/>
+<text x="320" y="196" font-size="28" fill="#dc2626" text-anchor="middle" font-weight="bold" style="font-family:'Noto Sans CJK KR',sans-serif">탄소 많음 + 급랭</text>
+<text x="320" y="242" font-size="24" fill="#1f2937" text-anchor="middle"  style="font-family:'Noto Sans CJK KR',sans-serif">뜨거운 열영향부 → 빠르게 식음</text>
+<text x="320" y="286" font-size="24" fill="#dc2626" text-anchor="middle" font-weight="bold" style="font-family:'Noto Sans CJK KR',sans-serif">마르텐사이트 (단단·깨짐·부피 변화)</text>
+<text x="320" y="326" font-size="24" fill="#dc2626" text-anchor="middle" font-weight="bold" style="font-family:'Noto Sans CJK KR',sans-serif">→ 수축 응력 → 균열</text>
+<rect x="620" y="150" width="520" height="190" rx="16" fill="#f0fdf4" stroke="#86efac" stroke-width="2"/>
+<text x="880" y="196" font-size="28" fill="#16a34a" text-anchor="middle" font-weight="bold" style="font-family:'Noto Sans CJK KR',sans-serif">예열하면</text>
+<text x="880" y="242" font-size="24" fill="#1f2937" text-anchor="middle"  style="font-family:'Noto Sans CJK KR',sans-serif">냉각속도가 늦어짐</text>
+<text x="880" y="286" font-size="24" fill="#16a34a" text-anchor="middle" font-weight="bold" style="font-family:'Noto Sans CJK KR',sans-serif">연한 조직 + 수소가 빠져나갈 시간</text>
+<text x="880" y="326" font-size="24" fill="#16a34a" text-anchor="middle" font-weight="bold" style="font-family:'Noto Sans CJK KR',sans-serif">→ 경화·균열 방지</text>
+<line x1="585" y1="245" x2="615" y2="245" stroke="#16a34a" stroke-width="5"/><polygon points="615,245 600,252 600,238" fill="#16a34a"/>
+<text x="60" y="420" font-size="26" fill="#1f2937" text-anchor="start" font-weight="bold" style="font-family:'Noto Sans CJK KR',sans-serif">탄소량 축 — 어디부터 예열하나</text>
+<rect x="60" y="460" width="500" height="64" fill="#bbf7d0"/>
+<rect x="560" y="460" width="300" height="64" fill="#fde68a"/>
+<rect x="860" y="460" width="280" height="64" fill="#fecaca"/>
+<text x="310" y="502" font-size="24" fill="#1f2937" text-anchor="middle" font-weight="bold" style="font-family:'Noto Sans CJK KR',sans-serif">0.3%C 이하 연강·순철</text>
+<text x="710" y="502" font-size="24" fill="#1f2937" text-anchor="middle" font-weight="bold" style="font-family:'Noto Sans CJK KR',sans-serif">중탄소강 이상</text>
+<text x="1000" y="502" font-size="23" fill="#1f2937" text-anchor="middle" font-weight="bold" style="font-family:'Noto Sans CJK KR',sans-serif">고탄소강·합금강·주철</text>
+<text x="310" y="556" font-size="22" fill="#5b6472" text-anchor="middle"  style="font-family:'Noto Sans CJK KR',sans-serif">예열 불필요 (0.2%C 이하 최고)</text>
+<text x="880" y="556" font-size="22" fill="#dc2626" text-anchor="middle" font-weight="bold" style="font-family:'Noto Sans CJK KR',sans-serif">예열 · 후열 필요</text>
+<rect x="60" y="596" width="1080" height="76" rx="16" fill="#eff6ff" stroke="#93c5fd" stroke-width="2"/>
+<text x="600" y="628" font-size="27" fill="#2563eb" text-anchor="middle" font-weight="bold" style="font-family:'Noto Sans CJK KR',sans-serif">탄소당량 CE ↑ → 경화능 ↑ → 예열·후열 필요</text>
+<text x="600" y="660" font-size="22" fill="#5b6472" text-anchor="middle"  style="font-family:'Noto Sans CJK KR',sans-serif">후열 = 식은 뒤 따뜻하게 유지해 확산수소 방출 → 지연균열 방지</text>
+<text x="60" y="716" font-size="22" fill="#5b6472" text-anchor="start"  style="font-family:'Noto Sans CJK KR',sans-serif">비유: 뜨거운 유리컵에 찬물 → 깨짐. 미지근한 물부터 = 예열</text>
+</svg>

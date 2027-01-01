@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 680" width="960" height="680">
+<rect x="0.0" y="0.0" width="960.0" height="680.0" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="480.0" y="44.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">아크에어가우징 — 탄소전극 아크 + 압축공기</text>
+<text x="480.0" y="76.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#6b7280" text-anchor="middle" font-weight="normal">아크로 녹이고 압축공기로 불어내어 홈을 판다 — 가스가우징보다 2~3배 빠르다</text>
+<line x1="40.0" y1="96.0" x2="920.0" y2="96.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<rect x="34.0" y="112.0" width="430.0" height="470.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="249.0" y="146.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="21" fill="#2563eb" text-anchor="middle" font-weight="bold">원리</text>
+<text x="249.0" y="170.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#6b7280" text-anchor="middle" font-weight="normal">탄소전극 + 압축공기</text>
+<line x1="50.0" y1="182.0" x2="448.0" y2="182.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="58.0" y="190.0" width="382.0" height="66.0" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="2"/>
+<text x="249.0" y="218.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">탄소전극과 모재 사이에 아크</text>
+<text x="249.0" y="242.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#5b6472" text-anchor="middle" font-weight="normal">모재를 녹인다</text>
+<line x1="249.0" y1="262.0" x2="249.0" y2="296.0" stroke="#475569" stroke-width="2.5" stroke-linecap="round"/>
+<polygon points="249.0,296.0 243.8,286.3 254.2,286.3" fill="#475569" stroke="none"/>
+<rect x="58.0" y="302.0" width="382.0" height="66.0" rx="10" fill="#fffbeb" stroke="#fcd34d" stroke-width="2"/>
+<text x="249.0" y="330.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#b45309" text-anchor="middle" font-weight="bold">압축공기 5~7kgf/cm² 분사</text>
+<text x="249.0" y="354.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#5b6472" text-anchor="middle" font-weight="normal">녹은 금속을 불어내 홈을 만든다</text>
+<rect x="58.0" y="384.0" width="382.0" height="170.0" rx="10" fill="#f0fdf4" stroke="#86efac" stroke-width="2"/>
+<text x="76.0" y="414.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15.5" fill="#15803d" text-anchor="start" font-weight="bold">주요 용도</text>
+<text x="76.0" y="444.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="start" font-weight="normal">○ 용접 균열·결함부 제거</text>
+<text x="76.0" y="472.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="start" font-weight="normal">○ 뒷면 따내기 · 홈 가공</text>
+<text x="76.0" y="500.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="start" font-weight="normal">○ 가접부 제거</text>
+<rect x="478.0" y="112.0" width="448.0" height="470.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="702.0" y="146.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="20" fill="#15803d" text-anchor="middle" font-weight="bold">특징</text>
+<text x="702.0" y="170.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#6b7280" text-anchor="middle" font-weight="normal">가스가우징과 비교</text>
+<line x1="494.0" y1="182.0" x2="910.0" y2="182.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="494.0" y="216.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#15803d" text-anchor="start" font-weight="bold">○ 가스가우징보다 2~3배 빠름</text>
+<text x="494.0" y="252.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="start" font-weight="normal">○ 직류 역극성(DCRP) 사용</text>
+<text x="494.0" y="288.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="start" font-weight="normal">○ 열 집중 좋고 가열범위 좁다</text>
+<text x="494.0" y="324.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#7f1d1d" text-anchor="start" font-weight="normal">× 소음이 매우 심함 → 귀마개</text>
+<text x="494.0" y="360.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#2563eb" text-anchor="start" font-weight="bold">→ 결함 제거·용접 보수에 널리 쓴다</text>
+<rect x="32.0" y="606.0" width="896.0" height="60.0" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="642.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#334155" text-anchor="middle" font-weight="bold">아크에어가우징 = 탄소아크 + 압축공기 · 능률 2~3배 · 소음 심함 (75-14·74-15·67-19)</text>
+</svg>

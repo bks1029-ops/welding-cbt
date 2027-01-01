@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" width="960" height="700">
+<rect x="0.0" y="0.0" width="960.0" height="700.0" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="480.0" y="44.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">플라즈마 제트 절단 — 이온화된 기체로 자른다</text>
+<text x="480.0" y="76.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#6b7280" text-anchor="middle" font-weight="normal">10,000~30,000℃ · 원자핵과 전자로 유리 · 노즐로 압축한 제트</text>
+<line x1="40.0" y1="96.0" x2="920.0" y2="96.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<rect x="34.0" y="112.0" width="440.0" height="480.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="254.0" y="146.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="21" fill="#2563eb" text-anchor="middle" font-weight="bold">플라즈마 제트 절단</text>
+<text x="254.0" y="170.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#6b7280" text-anchor="middle" font-weight="normal">노즐로 압축해 내뿜는다</text>
+<line x1="50.0" y1="182.0" x2="458.0" y2="182.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="74.0" y1="226.0" x2="158.0" y2="226.0" stroke="#2563eb" stroke-width="3" stroke-linecap="round"/>
+<polygon points="158.0,226.0 149.2,230.7 149.2,221.3" fill="#2563eb" stroke="none"/>
+<text x="64.0" y="216.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#2563eb" text-anchor="start" font-weight="bold">가스</text>
+<rect x="170.0" y="196.0" width="100.0" height="72.0" rx="6" fill="#64748b" stroke="#334155" stroke-width="2"/>
+<rect x="214.0" y="196.0" width="12.0" height="74.0" rx="2" fill="#1e293b" stroke="#0f172a" stroke-width="1"/>
+<polygon points="196.0,268.0 244.0,268.0 236.0,300.0 204.0,300.0" fill="#475569" stroke="#1f2937" stroke-width="2" stroke-linejoin="round"/>
+<text x="280.0" y="226.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#5b6472" text-anchor="start" font-weight="bold">전극</text>
+<text x="252.0" y="290.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#5b6472" text-anchor="start" font-weight="bold">노즐</text>
+<polygon points="205.0,300.0 235.0,300.0 282.0,486.0 158.0,486.0" fill="#a5f3fc" stroke="#06b6d4" stroke-width="2" stroke-linejoin="round"/>
+<line x1="220.0" y1="304.0" x2="220.0" y2="484.0" stroke="#22d3ee" stroke-width="4" stroke-linecap="round"/>
+<text x="292.0" y="380.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#0f766e" text-anchor="start" font-weight="bold">플라즈마 제트</text>
+<text x="292.0" y="400.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#0f766e" text-anchor="start" font-weight="normal">10,000~30,000℃</text>
+<rect x="64.0" y="486.0" width="206.0" height="44.0" rx="3" fill="#cbd5e1" stroke="#64748b" stroke-width="2"/>
+<text x="167.0" y="514.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="bold">금속</text>
+<rect x="300.0" y="470.0" width="122.0" height="60.0" rx="3" fill="#fed7aa" stroke="#c2410c" stroke-width="2"/>
+<line x1="310.0" y1="484.0" x2="412.0" y2="476.0" stroke="#ea580c" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="310.0" y1="498.0" x2="412.0" y2="490.0" stroke="#ea580c" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="310.0" y1="512.0" x2="412.0" y2="504.0" stroke="#ea580c" stroke-width="1.5" stroke-linecap="round"/>
+<text x="361.0" y="552.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#c2410c" text-anchor="middle" font-weight="bold">내화물 · 콘크리트</text>
+<text x="250.0" y="570.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="bold">금속은 물론 비금속도 절단</text>
+<rect x="488.0" y="112.0" width="438.0" height="480.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="707.0" y="146.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="21" fill="#2563eb" text-anchor="middle" font-weight="bold">무엇을 이용하나</text>
+<text x="707.0" y="170.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#6b7280" text-anchor="middle" font-weight="normal">이온화된 기체의 제트</text>
+<line x1="504.0" y1="182.0" x2="910.0" y2="182.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="506.0" y="196.0" width="402.0" height="92.0" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="2"/>
+<text x="707.0" y="226.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="18" fill="#2563eb" text-anchor="middle" font-weight="bold">정답 ④ 플라즈마 제트절단</text>
+<text x="707.0" y="258.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="normal">가스를 10,000~30,000℃로 가열 → 유리(이온화)</text>
+<text x="520.0" y="324.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="start" font-weight="normal">○ 원자핵과 전자로 유리된 이온 상태 이용</text>
+<text x="520.0" y="354.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="start" font-weight="normal">○ 좁은 노즐로 압축해 제트로 분출</text>
+<text x="520.0" y="384.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="start" font-weight="normal">○ 금속 + 콘크리트·내화물 모두 절단</text>
+<text x="520.0" y="414.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="start" font-weight="normal">○ 재료에 전기적 접촉 불필요 (74-13)</text>
+<rect x="506.0" y="444.0" width="402.0" height="130.0" rx="10" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="522.0" y="472.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#dc2626" text-anchor="start" font-weight="bold">아크 절단과의 차이</text>
+<text x="522.0" y="498.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#7f1d1d" text-anchor="start" font-weight="normal">× CO2 아크 · 불활성가스 아크 · 금속 아크 절단</text>
+<text x="522.0" y="521.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#7f1d1d" text-anchor="start" font-weight="normal">   → 전기 아크 열로 자른다</text>
+<text x="522.0" y="544.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#7f1d1d" text-anchor="start" font-weight="normal">○ 플라즈마는 이온화 기체의 고온 제트</text>
+<rect x="32.0" y="626.0" width="896.0" height="60.0" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="662.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#334155" text-anchor="middle" font-weight="bold">플라즈마 제트 = 10,000~30,000℃ 이온화 가스, 내화물도 절단 (32-43)</text>
+</svg>

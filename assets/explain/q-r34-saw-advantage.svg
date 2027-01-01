@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" width="960" height="700">
+<rect x="0.0" y="0.0" width="960.0" height="700.0" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="480.0" y="44.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">서브머지드 아크용접(SAW)의 장점과 한계</text>
+<text x="480.0" y="76.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#6b7280" text-anchor="middle" font-weight="normal">플럭스가 아크를 완전히 덮어 공기와 자외선을 차단 — 용착금속 품질이 양호</text>
+<line x1="40.0" y1="96.0" x2="920.0" y2="96.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<rect x="30.0" y="112.0" width="443.0" height="430.0" rx="14" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="251.5" y="144.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="19" fill="#dc2626" text-anchor="middle" font-weight="bold">장점</text>
+<text x="251.5" y="172.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#6b7280" text-anchor="middle" font-weight="normal">플럭스가 아크를 덮는다</text>
+<line x1="44.0" y1="188.0" x2="459.0" y2="188.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="163.8" y="204.0" width="175.4" height="24.0" rx="12" fill="#dc2626" stroke="none" stroke-width="0"/>
+<text x="251.5" y="221.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">정답 ② 용착금속 품질 양호</text>
+<text x="251.5" y="252.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">플럭스가 공기·자외선 차단</text>
+<text x="251.5" y="280.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#dc2626" text-anchor="middle" font-weight="bold">용착금속 품질 양호 ★</text>
+<text x="251.5" y="308.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">이음의 신뢰도가 높다</text>
+<text x="251.5" y="336.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">굵은 와이어 대전류 → 용입 깊음</text>
+<text x="251.5" y="364.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">용접속도 빠르고 능률 높음</text>
+<rect x="487.0" y="112.0" width="443.0" height="430.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="708.5" y="144.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="19" fill="#2563eb" text-anchor="middle" font-weight="bold">한계 · 부담</text>
+<text x="708.5" y="172.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#6b7280" text-anchor="middle" font-weight="normal">장점이 아닌 것</text>
+<line x1="501.0" y1="188.0" x2="916.0" y2="188.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="708.5" y="210.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">자유곡선 용접은 어렵다</text>
+<text x="708.5" y="238.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">자세 용접의 제한을 받는다</text>
+<text x="708.5" y="266.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">홈 가공이 정밀해야 한다</text>
+<text x="708.5" y="294.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#5b6472" text-anchor="middle" font-weight="normal">→ 조건·부담이지 장점이 아니다</text>
+<text x="708.5" y="322.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#5b6472" text-anchor="middle" font-weight="normal">아크가 보이지 않아 보며 못 함</text>
+<rect x="32.0" y="568.0" width="896.0" height="54.0" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="480.0" y="600.2" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#7f1d1d" text-anchor="middle" font-weight="bold">정답 ② 용착금속의 품질이 양호하다 — 플럭스가 대기 오염을 막아 품질·신뢰도가 높다</text>
+<rect x="32.0" y="626.0" width="896.0" height="60.0" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="662.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#334155" text-anchor="middle" font-weight="bold">SAW 장점 = 용착금속 품질 양호 · 깊은 용입 · 고능률 / 자유곡선·자세 제한은 단점</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="680" viewBox="0 0 960 680">
+<rect x="0" y="0" width="960" height="680" fill="#ffffff"/>
+<text x="480.0" y="44" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">특수용접 — 이름마다 열이 나는 자리가 다르다</text>
+<text x="480.0" y="78" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="17" fill="#6b7280" text-anchor="middle">열원의 정체를 먼저 잡으면 나머지가 따라온다</text>
+<line x1="40" y1="96" x2="920" y2="96" stroke="#cbd5e1" stroke-width="2"/>
+<rect x="60" y="118" width="840" height="72" rx="14" fill="#f3f6fb" stroke="#2563eb" stroke-width="2"/>
+<text x="88" y="164" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="20" fill="#2563eb" text-anchor="start" font-weight="bold">SAW 서브머지드</text>
+<text x="392" y="164" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="18" fill="#1f2937" text-anchor="start" font-weight="bold">플럭스 속 아크</text>
+<text x="892" y="164" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="16" fill="#6b7280" text-anchor="end">후판·긴 용접 · 자외선 차단</text>
+<rect x="60" y="202" width="840" height="72" rx="14" fill="#f3f6fb" stroke="#dc2626" stroke-width="2"/>
+<text x="88" y="248" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="20" fill="#dc2626" text-anchor="start" font-weight="bold">일렉트로슬래그</text>
+<text x="392" y="248" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="18" fill="#1f2937" text-anchor="start" font-weight="bold">용융 슬래그 저항열</text>
+<text x="892" y="248" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="16" fill="#6b7280" text-anchor="end">수냉동판 · 수직 1패스 · 초후판</text>
+<rect x="60" y="286" width="840" height="72" rx="14" fill="#f3f6fb" stroke="#ea580c" stroke-width="2"/>
+<text x="88" y="332" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="20" fill="#ea580c" text-anchor="start" font-weight="bold">테르밋</text>
+<text x="392" y="332" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="18" fill="#1f2937" text-anchor="start" font-weight="bold">산화철+알루미늄 산화열</text>
+<text x="892" y="332" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="16" fill="#6b7280" text-anchor="end">약 2,800℃ · 전원 불필요 · 레일</text>
+<rect x="60" y="370" width="840" height="72" rx="14" fill="#f3f6fb" stroke="#7c3aed" stroke-width="2"/>
+<text x="88" y="416" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="20" fill="#7c3aed" text-anchor="start" font-weight="bold">플라스마</text>
+<text x="392" y="416" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="18" fill="#1f2937" text-anchor="start" font-weight="bold">아크를 노즐로 압축</text>
+<text x="892" y="416" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="16" fill="#6b7280" text-anchor="end">고에너지 · STS 절단 N2+H2</text>
+<rect x="60" y="454" width="840" height="72" rx="14" fill="#f3f6fb" stroke="#0d9488" stroke-width="2"/>
+<text x="88" y="500" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="20" fill="#0d9488" text-anchor="start" font-weight="bold">레이저</text>
+<text x="392" y="500" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="18" fill="#1f2937" text-anchor="start" font-weight="bold">빛을 모아 좁고 깊게</text>
+<text x="892" y="500" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="16" fill="#6b7280" text-anchor="end">한면 접합 · 열영향부 작음 · 밝은 곳</text>
+<rect x="60" y="538" width="840" height="72" rx="14" fill="#f3f6fb" stroke="#16a34a" stroke-width="2"/>
+<text x="88" y="584" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="20" fill="#16a34a" text-anchor="start" font-weight="bold">전자빔</text>
+<text x="392" y="584" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="18" fill="#1f2937" text-anchor="start" font-weight="bold">진공 속 전자빔</text>
+<text x="892" y="584" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="16" fill="#6b7280" text-anchor="end">좁고 깊음 · 설치비 비쌈</text>
+<rect x="60" y="632" width="840" height="36" rx="14" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<text x="480" y="657" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="17" fill="#dc2626" text-anchor="middle" font-weight="bold">함정: 일렉트로슬래그는 아크열이 아니다 · 레이저는 어두운 곳이 아니라 밝은 곳</text>
+</svg>

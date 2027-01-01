@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" width="960" height="700">
+<rect x="0.0" y="0.0" width="960.0" height="700.0" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="480.0" y="44.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">풀림의 종류 — ‘등온풀림’은 풀림 가족이 아니다</text>
+<text x="480.0" y="76.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#6b7280" text-anchor="middle" font-weight="normal">가열 후 노랭(천천히 식힘)으로 말랑하게·응력 제거 — 목적마다 이름이 다르다</text>
+<line x1="40.0" y1="96.0" x2="920.0" y2="96.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<rect x="30.0" y="112.0" width="290.0" height="182.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="175.0" y="144.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="20" fill="#2563eb" text-anchor="middle" font-weight="bold">확산풀림</text>
+<text x="175.0" y="172.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="normal">편석 제거</text>
+<line x1="44.0" y1="188.0" x2="306.0" y2="188.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="175.0" y="210.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">조대·불균일 조직 고르게</text>
+<rect x="335.0" y="112.0" width="290.0" height="182.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="144.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="20" fill="#2563eb" text-anchor="middle" font-weight="bold">구상화풀림</text>
+<text x="480.0" y="172.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="normal">시멘타이트 구상화</text>
+<line x1="349.0" y1="188.0" x2="611.0" y2="188.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="480.0" y="210.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">층상 시멘타이트를 둥글게</text>
+<rect x="640.0" y="112.0" width="290.0" height="182.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="785.0" y="144.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="20" fill="#2563eb" text-anchor="middle" font-weight="bold">완전풀림</text>
+<text x="785.0" y="172.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="normal">연화·조직 미세화</text>
+<line x1="654.0" y1="188.0" x2="916.0" y2="188.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="785.0" y="210.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">A3 이상 → 서랭 (대표 풀림)</text>
+<rect x="30.0" y="310.0" width="290.0" height="182.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="175.0" y="342.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="20" fill="#2563eb" text-anchor="middle" font-weight="bold">응력제거풀림</text>
+<text x="175.0" y="370.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="normal">잔류응력 제거</text>
+<line x1="44.0" y1="386.0" x2="306.0" y2="386.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="175.0" y="408.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">용접·주조 후 응력 풀기</text>
+<rect x="335.0" y="310.0" width="290.0" height="182.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="342.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="20" fill="#2563eb" text-anchor="middle" font-weight="bold">프로세스풀림</text>
+<text x="480.0" y="370.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="normal">가공 도중</text>
+<line x1="349.0" y1="386.0" x2="611.0" y2="386.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="480.0" y="408.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">재결정으로 가공성 회복</text>
+<rect x="640.0" y="310.0" width="290.0" height="182.0" rx="14" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="785.0" y="342.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="20" fill="#dc2626" text-anchor="middle" font-weight="bold">등온풀림</text>
+<text x="785.0" y="370.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="normal">풀림 종류 아님</text>
+<line x1="654.0" y1="386.0" x2="916.0" y2="386.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="755.1" y="402.0" width="59.7" height="24.0" rx="12" fill="#dc2626" stroke="none" stroke-width="0"/>
+<text x="785.0" y="419.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">정답 ④</text>
+<text x="785.0" y="450.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">항온변태·담금질 계열 용어</text>
+<text x="785.0" y="474.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#dc2626" text-anchor="middle" font-weight="bold">풀림 종류에 넣지 않는다</text>
+<rect x="32.0" y="516.0" width="896.0" height="54.0" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="480.0" y="548.2" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#7f1d1d" text-anchor="middle" font-weight="bold">정답 ④ 등온풀림 — 담금질·항온변태와 관련된 열처리 용어로 풀림의 종류가 아니다</text>
+<rect x="32.0" y="626.0" width="896.0" height="60.0" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="662.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#334155" text-anchor="middle" font-weight="bold">풀림 = 확산·구상화·완전·응력제거·프로세스 / 등온풀림은 항온변태 계열 (02-heat-treatment)</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" width="960" height="700">
+<rect x="0.0" y="0.0" width="960.0" height="700.0" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="480.0" y="44.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">초음파 탐상(UT) — 내부 결함엔 강하지만 표면 바로 밑은 약하다</text>
+<text x="480.0" y="76.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#6b7280" text-anchor="middle" font-weight="normal">38-53 특징 중 틀린 것 — ‘표면균열의 검출이 양호하다’ (정답 ①)</text>
+<line x1="40.0" y1="96.0" x2="920.0" y2="96.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<rect x="30.0" y="110.0" width="443.0" height="420.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="251.5" y="142.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="19" fill="#2563eb" text-anchor="middle" font-weight="bold">장점 ✓</text>
+<line x1="44.0" y1="160.0" x2="459.0" y2="160.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="251.5" y="182.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#2563eb" text-anchor="middle" font-weight="bold">결함의 판 두께 방향 위치 추정이 쉽다</text>
+<text x="251.5" y="230.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#2563eb" text-anchor="middle" font-weight="bold">탐상 결과를 즉시 알 수 있다</text>
+<text x="251.5" y="278.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#2563eb" text-anchor="middle" font-weight="bold">자동 탐상이 가능하다</text>
+<text x="251.5" y="326.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#2563eb" text-anchor="middle" font-weight="bold">편면 접촉만으로 검사할 수 있다</text>
+<rect x="487.0" y="110.0" width="443.0" height="420.0" rx="14" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="708.5" y="142.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="19" fill="#dc2626" text-anchor="middle" font-weight="bold">정답 ① — 틀린 설명</text>
+<line x1="501.0" y1="160.0" x2="916.0" y2="160.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="635.8" y="176.0" width="145.5" height="24.0" rx="12" fill="#dc2626" stroke="none" stroke-width="0"/>
+<text x="708.5" y="193.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">표면균열 검출 양호 ✗</text>
+<text x="708.5" y="224.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">탐촉자를 대고 내부 반사를 본다</text>
+<text x="708.5" y="264.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#dc2626" text-anchor="middle" font-weight="bold">표면 바로 밑의 얕은 균열은 찾기 어렵다</text>
+<text x="708.5" y="304.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#dc2626" text-anchor="middle" font-weight="bold">→ 표면 결함은 MT·PT로 본다</text>
+<rect x="32.0" y="568.0" width="896.0" height="54.0" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="480.0" y="600.2" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#7f1d1d" text-anchor="middle" font-weight="bold">정답 ① 표면균열의 검출이 양호하다 — 초음파는 표면 바로 밑 얕은 균열을 찾기 어렵다</text>
+<rect x="32.0" y="626.0" width="896.0" height="60.0" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="662.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#334155" text-anchor="middle" font-weight="bold">UT = 내부 결함 · 두께 방향 위치 · 즉시 결과 · 자동 탐상 · 편면 검사 OK / 표면 바로 밑 얕은 균열은 약점 (32-49)</text>
+</svg>

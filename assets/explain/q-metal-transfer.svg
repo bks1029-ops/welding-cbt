@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 740" width="960" height="740">
+<rect width="960" height="740" fill="#ffffff"/>
+<text x="480" y="44" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">용접금속 이행 형식 — 무엇이 용적을 떼어내는가</text>
+<text x="480" y="76" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="17" fill="#6b7280" text-anchor="middle" font-weight="normal">① 단락형 · ② 스프레이형 · ③ 핀치 효과형은 기출에 있는 이름 / ④ 중력 효과형은 없다</text>
+<line x1="40" y1="96" x2="920" y2="96" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<rect x="34" y="112" width="282" height="362" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<rect x="339" y="112" width="282" height="362" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<rect x="644" y="112" width="282" height="362" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="175.0" y="150" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="22" fill="#2563eb" text-anchor="middle" font-weight="bold">① 단락형</text>
+<text x="175.0" y="176" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#6b7280" text-anchor="middle" font-weight="normal">Short-circuit · 소전류 · 박판</text>
+<rect x="170.0" y="192" width="10" height="62" rx="3" fill="#6b7280" stroke="none" stroke-width="2"/>
+<circle cx="175.0" cy="298" r="17" fill="#fbbf24" stroke="#d97706" stroke-width="2"/>
+<rect x="64" y="334" width="222" height="22" rx="2" fill="#d1d5db" stroke="#475569" stroke-width="2"/>
+<ellipse cx="175.0" cy="328" rx="60" ry="13" fill="#fb923c" stroke="#ea580c" stroke-width="2"/>
+<line x1="136" y1="270" x2="158" y2="270" stroke="#dc2626" stroke-width="4" stroke-linecap="round"/>
+<polygon points="158.0,270.0 149.0,274.9 149.0,265.1" fill="#dc2626" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<line x1="214" y1="270" x2="192" y2="270" stroke="#dc2626" stroke-width="4" stroke-linecap="round"/>
+<polygon points="192.0,270.0 201.0,265.1 201.0,274.9" fill="#dc2626" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<text x="220" y="275" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#dc2626" text-anchor="start" font-weight="bold">핀치력</text>
+<text x="175.0" y="390" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">용적이 모재에 닿아 단락,</text>
+<text x="175.0" y="418" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="normal">핀치력으로 목이 끊어져 떨어짐</text>
+<text x="175.0" y="448" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#5b6472" text-anchor="middle" font-weight="normal">소전류 · 박판 용접</text>
+<text x="480.0" y="150" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="22" fill="#2563eb" text-anchor="middle" font-weight="bold">② 스프레이형</text>
+<text x="480.0" y="176" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#6b7280" text-anchor="middle" font-weight="normal">Spray(분무형) · 고전류 · MIG 최다</text>
+<rect x="475.0" y="192" width="10" height="56" rx="3" fill="#6b7280" stroke="none" stroke-width="2"/>
+<circle cx="480.0" cy="254" r="8" fill="#fde68a" stroke="#d97706" stroke-width="2"/>
+<circle cx="475.0" cy="270" r="2.6" fill="#f59e0b" stroke="#ea580c" stroke-width="1.2"/>
+<circle cx="485.0" cy="272" r="2.6" fill="#f59e0b" stroke="#ea580c" stroke-width="1.2"/>
+<circle cx="469.0" cy="283" r="3" fill="#f59e0b" stroke="#ea580c" stroke-width="1.2"/>
+<circle cx="480.0" cy="286" r="3" fill="#f59e0b" stroke="#ea580c" stroke-width="1.2"/>
+<circle cx="491.0" cy="284" r="3" fill="#f59e0b" stroke="#ea580c" stroke-width="1.2"/>
+<circle cx="462.0" cy="297" r="3.2" fill="#f59e0b" stroke="#ea580c" stroke-width="1.2"/>
+<circle cx="474.0" cy="299" r="3.2" fill="#f59e0b" stroke="#ea580c" stroke-width="1.2"/>
+<circle cx="487.0" cy="298" r="3.2" fill="#f59e0b" stroke="#ea580c" stroke-width="1.2"/>
+<circle cx="499.0" cy="296" r="3.2" fill="#f59e0b" stroke="#ea580c" stroke-width="1.2"/>
+<circle cx="454.0" cy="310" r="3.6" fill="#f59e0b" stroke="#ea580c" stroke-width="1.2"/>
+<circle cx="467.0" cy="312" r="3.6" fill="#f59e0b" stroke="#ea580c" stroke-width="1.2"/>
+<circle cx="481.0" cy="311" r="3.6" fill="#f59e0b" stroke="#ea580c" stroke-width="1.2"/>
+<circle cx="494.0" cy="312" r="3.6" fill="#f59e0b" stroke="#ea580c" stroke-width="1.2"/>
+<circle cx="507.0" cy="309" r="3.6" fill="#f59e0b" stroke="#ea580c" stroke-width="1.2"/>
+<circle cx="446.0" cy="318" r="2.8" fill="#f59e0b" stroke="#ea580c" stroke-width="1.2"/>
+<circle cx="514.0" cy="318" r="2.8" fill="#f59e0b" stroke="#ea580c" stroke-width="1.2"/>
+<text x="494.0" y="232" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#0e7c7b" text-anchor="start" font-weight="bold">가는 입자로 분무</text>
+<rect x="372" y="334" width="216" height="22" rx="2" fill="#d1d5db" stroke="#475569" stroke-width="2"/>
+<ellipse cx="480.0" cy="328" rx="62" ry="13" fill="#fb923c" stroke="#ea580c" stroke-width="2"/>
+<text x="480.0" y="390" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">고전류·고전압에서 용적이</text>
+<text x="480.0" y="418" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="normal">가는 입자로 분무되듯 날아감</text>
+<text x="480.0" y="448" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#5b6472" text-anchor="middle" font-weight="normal">MIG에서 가장 많이 사용</text>
+<text x="785.0" y="150" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="22" fill="#2563eb" text-anchor="middle" font-weight="bold">③ 핀치 효과형</text>
+<text x="785.0" y="176" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#6b7280" text-anchor="middle" font-weight="normal">Pinch effect · 핀치력으로 목을 조여 뗌</text>
+<rect x="780.0" y="192" width="10" height="58" rx="3" fill="#6b7280" stroke="none" stroke-width="2"/>
+<polygon points="777.0,250.0 793.0,250.0 789.0,270.0 781.0,270.0" fill="#fbbf24" stroke="#d97706" stroke-width="1.5" stroke-linejoin="round"/>
+<ellipse cx="785.0" cy="286" rx="25" ry="20" fill="#fbbf24" stroke="#d97706" stroke-width="2"/>
+<line x1="723.0" y1="258" x2="771.0" y2="258" stroke="#dc2626" stroke-width="4" stroke-linecap="round"/>
+<polygon points="771.0,258.0 761.0,263.5 761.0,252.5" fill="#dc2626" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<line x1="847.0" y1="258" x2="799.0" y2="258" stroke="#dc2626" stroke-width="4" stroke-linecap="round"/>
+<polygon points="799.0,258.0 809.0,252.5 809.0,263.5" fill="#dc2626" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<text x="785.0" y="332" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">핀치력(전자기력)으로 목을 조여 뗌</text>
+<rect x="678" y="360" width="214" height="20" rx="2" fill="#d1d5db" stroke="#475569" stroke-width="2"/>
+<ellipse cx="785.0" cy="354" rx="56" ry="11" fill="#fb923c" stroke="#ea580c" stroke-width="2"/>
+<text x="785.0" y="400" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">이행 형식 이름으로 기출에 등장</text>
+<text x="785.0" y="426" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">‘일명 핀치효과형’ = 59-10·41-18</text>
+<text x="785.0" y="450" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#5b6472" text-anchor="middle" font-weight="normal">35-16은 ‘핀치효과 이행’을 보기로 씀</text>
+<rect x="34" y="490" width="892" height="116" rx="14" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<rect x="76" y="506" width="10" height="30" rx="3" fill="#6b7280" stroke="none" stroke-width="2"/>
+<circle cx="81" cy="549" r="11" fill="#fbbf24" stroke="#d97706" stroke-width="2"/>
+<line x1="81" y1="566" x2="81" y2="594" stroke="#dc2626" stroke-width="4" stroke-linecap="round"/>
+<polygon points="81.0,594.0 76.0,585.0 86.0,585.0" fill="#dc2626" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<text x="176" y="530" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="21" fill="#b91c1c" text-anchor="start" font-weight="bold">정답 ④ 중력 효과형 — 이런 이행 형식은 없다</text>
+<text x="176" y="562" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#1f2937" text-anchor="start" font-weight="normal">중력은 용적을 아래로 당기는 ‘방향’의 힘일 뿐, 이행 형식의 이름이 아니다.</text>
+<text x="176" y="590" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#5b6472" text-anchor="start" font-weight="normal">그래서 위보기에서는 중력 때문에 용융지가 처져 용락이 생긴다.</text>
+<rect x="34" y="618" width="892" height="106" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480" y="648" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">이행 형식을 정하는 것: 전류의 크기·파형 · 전류밀도 · 용접봉 성분 · 차폐가스 (31-10)</text>
+<text x="480" y="676" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#5b6472" text-anchor="middle" font-weight="normal">용접자세(중력 방향)는 이행 형식 자체를 바꾸는 요인이 아니다.</text>
+<text x="480" y="702" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#6b7280" text-anchor="middle" font-weight="normal">그 밖의 기출 이름: 글로뷸러형(입상) · 펄스형 — 기준은 용적을 떼어내는 힘(전류·전자기력)</text>
+</svg>

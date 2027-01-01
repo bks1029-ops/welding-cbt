@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" width="960" height="700">
+<rect x="0.0" y="0.0" width="960.0" height="700.0" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="480.0" y="44.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">E43 뒤 두 자리 — 피복제 계통 번호</text>
+<text x="480.0" y="76.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#6b7280" text-anchor="middle" font-weight="normal">E43 27 = 철분 산화철계 / 24 철분티탄 · 26 철분저수소 · 40 특수 피복</text>
+<line x1="40.0" y1="96.0" x2="920.0" y2="96.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<rect x="30.0" y="112.0" width="216.0" height="182.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="138.0" y="144.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="18" fill="#2563eb" text-anchor="middle" font-weight="bold">E43 01</text>
+<text x="138.0" y="172.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="normal">일미나이트계</text>
+<line x1="44.0" y1="188.0" x2="232.0" y2="188.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="138.0" y="210.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="normal">값싸고 작업성 좋음</text>
+<rect x="258.0" y="112.0" width="216.0" height="182.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="366.0" y="144.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="18" fill="#2563eb" text-anchor="middle" font-weight="bold">E43 11</text>
+<text x="366.0" y="172.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="normal">셀룰로오스계</text>
+<line x1="272.0" y1="188.0" x2="460.0" y2="188.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="366.0" y="210.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="normal">루트 패스·깊은 침투</text>
+<rect x="486.0" y="112.0" width="216.0" height="182.0" rx="14" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="2"/>
+<text x="594.0" y="144.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="18" fill="#6d28d9" text-anchor="middle" font-weight="bold">E43 13</text>
+<text x="594.0" y="172.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="normal">고산화티탄계</text>
+<line x1="500.0" y1="188.0" x2="688.0" y2="188.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="594.0" y="210.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="normal">아크·비드 외관 좋음</text>
+<rect x="714.0" y="112.0" width="216.0" height="182.0" rx="14" fill="#f0fdf4" stroke="#86efac" stroke-width="2"/>
+<text x="822.0" y="144.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="18" fill="#15803d" text-anchor="middle" font-weight="bold">E43 16</text>
+<text x="822.0" y="172.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="normal">저수소계</text>
+<line x1="728.0" y1="188.0" x2="916.0" y2="188.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="822.0" y="210.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="normal">수소 적음·300~350℃</text>
+<rect x="30.0" y="306.0" width="216.0" height="182.0" rx="14" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="2"/>
+<text x="138.0" y="338.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="18" fill="#6d28d9" text-anchor="middle" font-weight="bold">E43 24</text>
+<text x="138.0" y="366.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="normal">철분 고산화티탄계</text>
+<line x1="44.0" y1="382.0" x2="232.0" y2="382.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="138.0" y="404.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="normal">철분 티탄계</text>
+<text x="138.0" y="427.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#5b6472" text-anchor="middle" font-weight="normal">용착량 증가</text>
+<rect x="258.0" y="306.0" width="216.0" height="182.0" rx="14" fill="#f0fdf4" stroke="#86efac" stroke-width="2"/>
+<text x="366.0" y="338.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="18" fill="#15803d" text-anchor="middle" font-weight="bold">E43 26</text>
+<text x="366.0" y="366.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="normal">철분 저수소계</text>
+<line x1="272.0" y1="382.0" x2="460.0" y2="382.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="366.0" y="404.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="normal">저수소 + 철분</text>
+<rect x="486.0" y="306.0" width="216.0" height="182.0" rx="14" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="594.0" y="338.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="18" fill="#dc2626" text-anchor="middle" font-weight="bold">E43 27</text>
+<text x="594.0" y="366.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="normal">철분 산화철계 — 정답 ④</text>
+<line x1="500.0" y1="382.0" x2="688.0" y2="382.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="594.0" y="404.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#dc2626" text-anchor="middle" font-weight="bold">철분↑ 용착효율↑</text>
+<text x="594.0" y="427.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="normal">슬래그 잘 벗겨짐</text>
+<text x="594.0" y="450.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="normal">아래보기·수평 필릿</text>
+<rect x="714.0" y="306.0" width="216.0" height="182.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="822.0" y="338.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="18" fill="#475569" text-anchor="middle" font-weight="bold">E43 40</text>
+<text x="822.0" y="366.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="normal">특수 피복</text>
+<line x1="728.0" y1="382.0" x2="916.0" y2="382.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="822.0" y="404.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="normal">특수 계통</text>
+<rect x="32.0" y="504.0" width="896.0" height="56.0" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="480.0" y="537.2" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#7f1d1d" text-anchor="middle" font-weight="bold">정답 ④ E4327 = 철분 산화철계 — 철분으로 용착효율↑, 슬래그가 잘 벗겨져 아래보기·수평 필릿에 좋다</text>
+<rect x="32.0" y="626.0" width="896.0" height="60.0" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="662.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#334155" text-anchor="middle" font-weight="bold">E43 27=철분 산화철계 / 24 철분 고산화티탄계 / 26 철분 저수소계 / 40 특수 피복</text>
+</svg>

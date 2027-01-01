@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" width="960" height="700">
+<rect x="0.0" y="0.0" width="960.0" height="700.0" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="480.0" y="44.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">탄소량과 기계적 성질 — 단단해지면 덜 늘어난다</text>
+<text x="480.0" y="76.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#6b7280" text-anchor="middle" font-weight="normal">탄소가 늘면 펄라이트·시멘타이트 ↑ → 경도·인장강도 ↑, 연신율·인성 ↓</text>
+<line x1="40.0" y1="96.0" x2="920.0" y2="96.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<rect x="34.0" y="112.0" width="580.0" height="480.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="324.0" y="146.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="21" fill="#2563eb" text-anchor="middle" font-weight="bold">탄소량에 따른 기계적 성질</text>
+<text x="324.0" y="170.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#6b7280" text-anchor="middle" font-weight="normal">탄소 함량(%)에 따른 상대적 변화</text>
+<line x1="50.0" y1="182.0" x2="598.0" y2="182.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="150.0" y1="204.0" x2="190.0" y2="204.0" stroke="#2563eb" stroke-width="4" stroke-linecap="round"/>
+<text x="198.0" y="209.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#2563eb" text-anchor="start" font-weight="bold">경도 · 인장강도</text>
+<line x1="360.0" y1="204.0" x2="400.0" y2="204.0" stroke="#dc2626" stroke-width="4" stroke-linecap="round"/>
+<text x="408.0" y="209.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#dc2626" text-anchor="start" font-weight="bold">연신율 · 인성</text>
+<line x1="110.0" y1="232.0" x2="110.0" y2="500.0" stroke="#475569" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="110.0" y1="500.0" x2="556.0" y2="500.0" stroke="#475569" stroke-width="2.5" stroke-linecap="round"/>
+<text x="118.0" y="252.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#5b6472" text-anchor="start" font-weight="normal">성질 ↑</text>
+<path d="M 112 476 Q 250 430 420 312 Q 500 258 546 234" fill="none" stroke="#2563eb" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 112 264 Q 240 306 360 386 Q 460 450 546 482" fill="none" stroke="#dc2626" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="404.0" y="258.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#2563eb" text-anchor="middle" font-weight="bold">경도·인장강도</text>
+<text x="298.0" y="414.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#dc2626" text-anchor="middle" font-weight="bold">연신율·인성</text>
+<line x1="240.0" y1="232.0" x2="240.0" y2="500.0" stroke="#6b7280" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="5 5"/>
+<text x="246.0" y="470.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#5b6472" text-anchor="start" font-weight="normal">용접용 연강 0.2~0.25% 이하</text>
+<line x1="150.0" y1="500.0" x2="150.0" y2="508.0" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<text x="150.0" y="526.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#5b6472" text-anchor="middle" font-weight="normal">0.1%</text>
+<line x1="300.0" y1="500.0" x2="300.0" y2="508.0" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<text x="300.0" y="526.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#5b6472" text-anchor="middle" font-weight="normal">0.4%</text>
+<line x1="470.0" y1="500.0" x2="470.0" y2="508.0" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<text x="470.0" y="526.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#5b6472" text-anchor="middle" font-weight="normal">0.8%</text>
+<text x="350.0" y="552.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#475569" text-anchor="middle" font-weight="bold">탄소량(%)</text>
+<rect x="632.0" y="112.0" width="294.0" height="480.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="779.0" y="146.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="21" fill="#2563eb" text-anchor="middle" font-weight="bold">정리</text>
+<text x="779.0" y="170.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#6b7280" text-anchor="middle" font-weight="normal">탄소량 ↑ → ?</text>
+<line x1="648.0" y1="182.0" x2="910.0" y2="182.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="779.0" y="226.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="22" fill="#15803d" text-anchor="middle" font-weight="bold">경도 ↑</text>
+<text x="779.0" y="262.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="22" fill="#15803d" text-anchor="middle" font-weight="bold">인장강도 ↑</text>
+<text x="779.0" y="302.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="22" fill="#dc2626" text-anchor="middle" font-weight="bold">연신율 ↓</text>
+<text x="779.0" y="338.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="22" fill="#dc2626" text-anchor="middle" font-weight="bold">인성 ↓</text>
+<rect x="744.7" y="356.0" width="68.6" height="28.0" rx="13" fill="#dc2626" stroke="none" stroke-width="0"/>
+<text x="779.0" y="377.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">정답 ②</text>
+<text x="779.0" y="420.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#5b6472" text-anchor="middle" font-weight="normal">비유: 담금질한 대못 — 단단하지만 휘지</text>
+<text x="779.0" y="440.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#5b6472" text-anchor="middle" font-weight="normal">않고 부러진다</text>
+<text x="779.0" y="486.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="normal">그래서 용접용 연강은 탄소량을 낮춘다</text>
+<rect x="32.0" y="626.0" width="896.0" height="60.0" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="662.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#334155" text-anchor="middle" font-weight="bold">탄소량 ↑ → 경도·인장강도 ↑ / 연신율·인성 ↓ (32-26)</text>
+</svg>

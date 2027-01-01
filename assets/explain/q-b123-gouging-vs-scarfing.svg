@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 680" width="960" height="680">
+<rect x="0.0" y="0.0" width="960.0" height="680.0" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="480.0" y="44.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">가스가우징 vs 스카핑 — 토치로 깎는 두 가지</text>
+<text x="480.0" y="76.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#6b7280" text-anchor="middle" font-weight="normal">같은 불꽃이라도 파내는 깊이와 목적이 다르다</text>
+<line x1="40.0" y1="96.0" x2="920.0" y2="96.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<rect x="34.0" y="112.0" width="430.0" height="470.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="249.0" y="146.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="21" fill="#2563eb" text-anchor="middle" font-weight="bold">가스가우징</text>
+<text x="249.0" y="170.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#6b7280" text-anchor="middle" font-weight="normal">토치로 뒷면을 따내는 '가스 파내기'</text>
+<line x1="50.0" y1="182.0" x2="448.0" y2="182.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="50.0" y="204.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#1f2937" text-anchor="start" font-weight="normal">○ 용접부 뒷면을 따낸다</text>
+<text x="50.0" y="244.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#1f2937" text-anchor="start" font-weight="normal">○ U형·H형 용접 홈 가공</text>
+<text x="50.0" y="284.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#1f2937" text-anchor="start" font-weight="normal">○ 가접부·결함부 제거</text>
+<text x="50.0" y="324.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#1f2937" text-anchor="start" font-weight="normal">○ 깊은 홈을 판다</text>
+<rect x="478.0" y="112.0" width="448.0" height="470.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="702.0" y="146.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="21" fill="#15803d" text-anchor="middle" font-weight="bold">스카핑</text>
+<text x="702.0" y="170.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#6b7280" text-anchor="middle" font-weight="normal">표면을 얕고 넓게 벗겨 내는 불꽃가공</text>
+<line x1="494.0" y1="182.0" x2="910.0" y2="182.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="494.0" y="204.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#1f2937" text-anchor="start" font-weight="normal">○ 강재 표면의 탈탄층·흠 제거</text>
+<text x="494.0" y="244.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#1f2937" text-anchor="start" font-weight="normal">○ 개재물 제거</text>
+<text x="494.0" y="284.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#1f2937" text-anchor="start" font-weight="normal">○ 얇고 넓은 타원형 모양</text>
+<text x="494.0" y="324.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#1f2937" text-anchor="start" font-weight="normal">○ 표면 결함만 얕게 깎는다</text>
+<rect x="478.0" y="470.0" width="448.0" height="112.0" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="496.0" y="500.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#dc2626" text-anchor="start" font-weight="bold">구분 ✗</text>
+<text x="496.0" y="528.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#7f1d1d" text-anchor="start" font-weight="normal">‘강재 표면의 얕고 넓은 흠·탈탄층 제거’는 스카핑 — 가스가우징</text>
+<text x="496.0" y="552.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#7f1d1d" text-anchor="start" font-weight="normal">설명이 아니다</text>
+<rect x="32.0" y="606.0" width="896.0" height="60.0" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="642.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#334155" text-anchor="middle" font-weight="bold">가스가우징 = 뒷면 따내기·U/H 홈 (깊게) / 스카핑 = 표면 탈탄층·흠을 얕고 넓게 (75-15)</text>
+</svg>

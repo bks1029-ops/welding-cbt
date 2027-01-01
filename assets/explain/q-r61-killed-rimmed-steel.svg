@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" width="960" height="700">
+<rect x="0.0" y="0.0" width="960.0" height="700.0" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="480.0" y="44.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">킬드강·세미킬드강·림드강 — 탈산 정도로 갈린다</text>
+<text x="480.0" y="76.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#6b7280" text-anchor="middle" font-weight="normal">Fe-Si·Al로 완전히 탈산시킨 강이 킬드강이다(정답 ②)</text>
+<line x1="40.0" y1="96.0" x2="920.0" y2="96.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<rect x="30.0" y="112.0" width="290.7" height="420.0" rx="14" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="175.3" y="144.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="18" fill="#dc2626" text-anchor="middle" font-weight="bold">킬드강 · 정답</text>
+<line x1="44.0" y1="162.0" x2="306.7" y2="162.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="124.0" y="178.0" width="102.6" height="24.0" rx="12" fill="#dc2626" stroke="none" stroke-width="0"/>
+<text x="175.3" y="195.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">정답 ② 킬드강</text>
+<text x="175.3" y="226.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#dc2626" text-anchor="middle" font-weight="bold">Fe-Si·Al로 완전 탈산</text>
+<text x="175.3" y="270.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#dc2626" text-anchor="middle" font-weight="bold">기포·편석 적어 단면 양질</text>
+<text x="175.3" y="314.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">탄소량 0.15~0.3%</text>
+<text x="175.3" y="358.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">상부에 작은 수축관</text>
+<rect x="334.7" y="112.0" width="290.7" height="420.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="144.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="18" fill="#2563eb" text-anchor="middle" font-weight="bold">세미킬드강</text>
+<line x1="348.7" y1="162.0" x2="611.3" y2="162.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="441.1" y="178.0" width="77.9" height="24.0" rx="12" fill="#2563eb" stroke="none" stroke-width="0"/>
+<text x="480.0" y="195.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">중간 탈산</text>
+<text x="480.0" y="226.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">완전탈산과 약탈산의 중간</text>
+<text x="480.0" y="270.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">킬드강과 림드강 사이</text>
+<text x="480.0" y="314.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">기포는 어느 정도 남는다</text>
+<rect x="639.3" y="112.0" width="290.7" height="420.0" rx="14" fill="#fffbeb" stroke="#fcd34d" stroke-width="2"/>
+<text x="784.7" y="144.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="18" fill="#b45309" text-anchor="middle" font-weight="bold">림드강·캡트강</text>
+<line x1="653.3" y1="162.0" x2="916.0" y2="162.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="754.2" y="178.0" width="61.0" height="24.0" rx="12" fill="#b45309" stroke="none" stroke-width="0"/>
+<text x="784.7" y="195.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">약탈산</text>
+<text x="784.7" y="226.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#b45309" text-anchor="middle" font-weight="bold">림드강 — Fe-Mn 약탈산</text>
+<text x="784.7" y="270.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">기포 많아 품질 불균일</text>
+<text x="784.7" y="314.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">캡트강 — 림드강 리밍 억제</text>
+<text x="784.7" y="358.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">표면 깨끗·내부 세미킬드급</text>
+<rect x="32.0" y="568.0" width="896.0" height="54.0" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="480.0" y="600.2" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#7f1d1d" text-anchor="middle" font-weight="bold">정답 ② 킬드강 — Fe-Si나 Al 분말 같은 강한 탈산제로 완전히 탈산시킨 강이다</text>
+<rect x="32.0" y="626.0" width="896.0" height="60.0" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="662.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#334155" text-anchor="middle" font-weight="bold">킬드강 = Fe-Si·Al 완전탈산 → 기포·편석 적음 / 림드강 = 약탈산·기포 많음 (정답 ②)</text>
+</svg>

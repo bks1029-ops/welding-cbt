@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" width="960" height="700">
+<rect x="0.0" y="0.0" width="960.0" height="700.0" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="480.0" y="44.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">절단 산소 분출구 형상 — 후판은 직선형</text>
+<text x="480.0" y="76.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#6b7280" text-anchor="middle" font-weight="normal">후판은 산소 제트가 곧고 깊게 들어가야 한다</text>
+<line x1="40.0" y1="96.0" x2="920.0" y2="96.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<rect x="30.0" y="112.0" width="290.0" height="424.0" rx="14" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="175.0" y="144.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="20" fill="#dc2626" text-anchor="middle" font-weight="bold">직선형</text>
+<text x="175.0" y="168.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#6b7280" text-anchor="middle" font-weight="normal">후판 절단 — 정답 ①</text>
+<line x1="44.0" y1="180.0" x2="306.0" y2="180.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="105.0,210.0 149.0,210.0 149.0,310.0 105.0,310.0" fill="#94a3b8" stroke="#475569" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="245.0,210.0 201.0,210.0 201.0,310.0 245.0,310.0" fill="#94a3b8" stroke="#475569" stroke-width="2" stroke-linejoin="round"/>
+<line x1="175.0" y1="220.0" x2="175.0" y2="318.0" stroke="#2563eb" stroke-width="3" stroke-linecap="round"/>
+<polygon points="175.0,318.0 170.3,309.2 179.7,309.2" fill="#2563eb" stroke="none"/>
+<rect x="75.0" y="344.0" width="200.0" height="22.0" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="175.0" y="386.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#5b6472" text-anchor="middle" font-weight="normal">모재(판)</text>
+<text x="175.0" y="426.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">산소구가 곧게 뚫림</text>
+<text x="175.0" y="454.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">산소 유속을 높게 유지</text>
+<text x="175.0" y="482.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">두꺼운 판 깊이까지 침투</text>
+<rect x="335.0" y="112.0" width="290.0" height="424.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="144.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="20" fill="#2563eb" text-anchor="middle" font-weight="bold">다이버전트형</text>
+<text x="480.0" y="168.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#6b7280" text-anchor="middle" font-weight="normal">출구가 넓어짐 · 고속 분출</text>
+<line x1="349.0" y1="180.0" x2="611.0" y2="180.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="410.0,210.0 454.0,210.0 436.0,310.0 400.0,310.0" fill="#94a3b8" stroke="#475569" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="550.0,210.0 506.0,210.0 524.0,310.0 560.0,310.0" fill="#94a3b8" stroke="#475569" stroke-width="2" stroke-linejoin="round"/>
+<line x1="480.0" y1="220.0" x2="480.0" y2="300.0" stroke="#2563eb" stroke-width="3" stroke-linecap="round"/>
+<polygon points="480.0,300.0 475.3,291.2 484.7,291.2" fill="#2563eb" stroke="none"/>
+<rect x="380.0" y="344.0" width="200.0" height="22.0" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="480.0" y="386.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#5b6472" text-anchor="middle" font-weight="normal">모재(판)</text>
+<text x="480.0" y="426.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">출구 쪽이 넓어지는 노즐</text>
+<text x="480.0" y="454.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">고속 분출로 절단속도 ↑</text>
+<text x="480.0" y="482.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">일반 전단팁보다 20~25% 빠름</text>
+<rect x="640.0" y="112.0" width="290.0" height="424.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="785.0" y="144.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="20" fill="#2563eb" text-anchor="middle" font-weight="bold">저속 다이버전트형</text>
+<text x="785.0" y="168.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#6b7280" text-anchor="middle" font-weight="normal">가우징 · 스카핑용</text>
+<line x1="654.0" y1="180.0" x2="916.0" y2="180.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="709.0,210.0 751.0,210.0 719.0,300.0 681.0,300.0" fill="#94a3b8" stroke="#475569" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="861.0,210.0 819.0,210.0 851.0,300.0 889.0,300.0" fill="#94a3b8" stroke="#475569" stroke-width="2" stroke-linejoin="round"/>
+<line x1="785.0" y1="216.0" x2="785.0" y2="278.0" stroke="#2563eb" stroke-width="3" stroke-linecap="round"/>
+<polygon points="785.0,278.0 780.3,269.2 789.7,269.2" fill="#2563eb" stroke="none"/>
+<rect x="685.0" y="344.0" width="200.0" height="22.0" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="785.0" y="386.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#5b6472" text-anchor="middle" font-weight="normal">모재(판)</text>
+<text x="785.0" y="426.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">넓고 얕게 용적을 형성</text>
+<text x="785.0" y="454.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">가우징·스카핑에 사용</text>
+<text x="785.0" y="482.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">표면을 넓게 깎을 때</text>
+<rect x="32.0" y="568.0" width="896.0" height="54.0" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="480.0" y="600.2" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#7f1d1d" text-anchor="middle" font-weight="bold">정답 ① 직선형 — 후판은 산소 제트가 곧고 깊게 들어가야 하므로 곧게 뚫린 직선형 노즐</text>
+<rect x="32.0" y="626.0" width="896.0" height="60.0" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="662.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#334155" text-anchor="middle" font-weight="bold">직선형=후판 절단 / 다이버전트형=출구 넓어짐·고속 분출 / 저속다이버전트형=가우징·스카핑</text>
+</svg>

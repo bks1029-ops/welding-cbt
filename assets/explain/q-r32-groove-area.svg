@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 740" width="960" height="740">
+<rect x="0.0" y="0.0" width="960.0" height="740.0" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="480.0" y="44.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">홈 모양과 용착금속 양 — 같은 두께면 단면적이 작을수록 적다</text>
+<text x="480.0" y="76.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#6b7280" text-anchor="middle" font-weight="normal">루트 간격 0 · 루트면 3.2mm  /  양쪽에서 반씩 파 들어가는 X형이 가장 작다</text>
+<line x1="40.0" y1="96.0" x2="920.0" y2="96.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<rect x="34.0" y="112.0" width="172.0" height="420.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="120.0" y="146.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="20" fill="#2563eb" text-anchor="middle" font-weight="bold">V형</text>
+<line x1="50.0" y1="182.0" x2="190.0" y2="182.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="62.0" y="216.0" width="116.0" height="90.0" rx="2" fill="#cbd5e1" stroke="#64748b" stroke-width="1.5"/>
+<polygon points="80.0,216.0 120.0,282.0 160.0,216.0" fill="#fdba74" stroke="#ea580c" stroke-width="2" stroke-linejoin="round"/>
+<text x="120.0" y="344.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">홈 면적 보통</text>
+<text x="120.0" y="388.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#5b6472" text-anchor="middle" font-weight="normal">한쪽에서 V자로 파는</text>
+<text x="120.0" y="407.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#5b6472" text-anchor="middle" font-weight="normal">기본형</text>
+<rect x="216.0" y="112.0" width="172.0" height="420.0" rx="14" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+<text x="302.0" y="146.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="20" fill="#dc2626" text-anchor="middle" font-weight="bold">X형</text>
+<line x1="232.0" y1="182.0" x2="372.0" y2="182.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="302.0" y="170.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">정답 ④</text>
+<rect x="244.0" y="216.0" width="116.0" height="90.0" rx="2" fill="#cbd5e1" stroke="#64748b" stroke-width="1.5"/>
+<polygon points="262.0,216.0 302.0,250.0 342.0,216.0" fill="#fdba74" stroke="#ea580c" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="262.0,306.0 302.0,272.0 342.0,306.0" fill="#fdba74" stroke="#ea580c" stroke-width="2" stroke-linejoin="round"/>
+<text x="302.0" y="344.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#dc2626" text-anchor="middle" font-weight="bold">홈 면적 가장 작음</text>
+<text x="302.0" y="388.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#5b6472" text-anchor="middle" font-weight="normal">양쪽에서 반씩 → V의</text>
+<text x="302.0" y="407.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#5b6472" text-anchor="middle" font-weight="normal">절반 수준</text>
+<rect x="398.0" y="112.0" width="172.0" height="420.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="484.0" y="146.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="20" fill="#2563eb" text-anchor="middle" font-weight="bold">U형</text>
+<line x1="414.0" y1="182.0" x2="554.0" y2="182.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="426.0" y="216.0" width="116.0" height="90.0" rx="2" fill="#cbd5e1" stroke="#64748b" stroke-width="1.5"/>
+<path d="M 452.0 216 L 452.0 254 Q 452.0 282 484.0 282 Q 516.0 282 516.0 254 L 516.0 216 Z" fill="#fdba74" stroke="#ea580c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="484.0" y="344.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">홈 면적 큼</text>
+<text x="484.0" y="388.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#5b6472" text-anchor="middle" font-weight="normal">바닥이 둥근 홈 — 가공성</text>
+<text x="484.0" y="407.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#5b6472" text-anchor="middle" font-weight="normal">좋음</text>
+<rect x="580.0" y="112.0" width="172.0" height="420.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="666.0" y="146.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="20" fill="#2563eb" text-anchor="middle" font-weight="bold">J형</text>
+<line x1="596.0" y1="182.0" x2="736.0" y2="182.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="608.0" y="216.0" width="116.0" height="90.0" rx="2" fill="#cbd5e1" stroke="#64748b" stroke-width="1.5"/>
+<path d="M 636.0 216 L 702.0 216 L 702.0 284 Q 658.0 284 636.0 262 Z" fill="#fdba74" stroke="#ea580c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="666.0" y="344.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">홈 면적 큼</text>
+<text x="666.0" y="388.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#5b6472" text-anchor="middle" font-weight="normal">한쪽에서 U자 모양으로</text>
+<text x="666.0" y="407.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#5b6472" text-anchor="middle" font-weight="normal">파는 홈</text>
+<rect x="762.0" y="112.0" width="172.0" height="420.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="848.0" y="146.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="20" fill="#2563eb" text-anchor="middle" font-weight="bold">H형</text>
+<line x1="778.0" y1="182.0" x2="918.0" y2="182.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="790.0" y="216.0" width="116.0" height="90.0" rx="2" fill="#cbd5e1" stroke="#64748b" stroke-width="1.5"/>
+<path d="M 834.0 216 L 834.0 250 Q 834.0 260 848.0 260 Q 862.0 260 862.0 250 L 862.0 216 Z" fill="#fdba74" stroke="#ea580c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 834.0 306 L 834.0 272 Q 834.0 262 848.0 262 Q 862.0 262 862.0 272 L 862.0 306 Z" fill="#fdba74" stroke="#ea580c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="848.0" y="344.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">홈 면적 큼</text>
+<text x="848.0" y="388.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#5b6472" text-anchor="middle" font-weight="normal">양쪽에서 깊게 파는 홈</text>
+<rect x="34.0" y="548.0" width="892.0" height="76.0" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="480.0" y="578.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#dc2626" text-anchor="middle" font-weight="bold">같은 두께에서 용착금속의 양은 홈 단면적에 비례한다</text>
+<text x="480.0" y="604.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#7f1d1d" text-anchor="middle" font-weight="normal">X형(양면 V)이 단면적 가장 작음 → 용착금속·용접시간·열 입력 모두 절약</text>
+<rect x="32.0" y="666.0" width="896.0" height="60.0" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="702.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#334155" text-anchor="middle" font-weight="bold">루트 간격 0 · 루트면 3.2mm — 홈 단면적이 작을수록 용착금속이 적다: X형 (32-09)</text>
+</svg>

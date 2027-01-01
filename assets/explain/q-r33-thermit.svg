@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" width="960" height="700">
+<rect x="0.0" y="0.0" width="960.0" height="700.0" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="480.0" y="44.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">테르밋 반응 — 산화철의 산소를 알루미늄이 뺏는다</text>
+<text x="480.0" y="76.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#6b7280" text-anchor="middle" font-weight="normal">전원·가스 없이 화학 반응열로 쇳물을 만든다</text>
+<line x1="40.0" y1="96.0" x2="920.0" y2="96.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<rect x="36.0" y="112.0" width="236.0" height="92.0" rx="12" fill="#fffbeb" stroke="#fcd34d" stroke-width="2"/>
+<text x="154.0" y="150.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="22" fill="#b45309" text-anchor="middle" font-weight="bold">3FeO</text>
+<text x="154.0" y="182.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">산화철</text>
+<text x="292.0" y="166.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="26" fill="#475569" text-anchor="middle" font-weight="bold">+</text>
+<rect x="310.0" y="112.0" width="236.0" height="92.0" rx="12" fill="#eff6ff" stroke="#93c5fd" stroke-width="2"/>
+<text x="428.0" y="150.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="22" fill="#2563eb" text-anchor="middle" font-weight="bold">2Al</text>
+<text x="428.0" y="182.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">알루미늄</text>
+<line x1="556.0" y1="158.0" x2="648.0" y2="158.0" stroke="#dc2626" stroke-width="4" stroke-linecap="round"/>
+<polygon points="648.0,158.0 636.5,164.1 636.5,151.9" fill="#dc2626" stroke="none"/>
+<text x="602.0" y="130.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#dc2626" text-anchor="middle" font-weight="bold">약 2,800℃</text>
+<rect x="656.0" y="112.0" width="268.0" height="92.0" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="790.0" y="150.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="22" fill="#dc2626" text-anchor="middle" font-weight="bold">Al2O3 + 3Fe</text>
+<text x="790.0" y="182.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">산화알루미늄 + 쇳물</text>
+<rect x="30.0" y="224.0" width="443.0" height="320.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="251.5" y="256.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="19" fill="#2563eb" text-anchor="middle" font-weight="bold">반응의 원리</text>
+<line x1="44.0" y1="274.0" x2="459.0" y2="274.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="251.5" y="296.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#2563eb" text-anchor="middle" font-weight="bold">알루미늄이 산소를 빼앗는다</text>
+<text x="251.5" y="338.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">Al2O3 + Fe 쇳물이 생긴다</text>
+<text x="251.5" y="380.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">반응열로 약 2,800℃</text>
+<text x="251.5" y="422.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">모재보다 먼저 쇳물이 흘러 이음부를 채움</text>
+<text x="251.5" y="464.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#5b6472" text-anchor="middle" font-weight="normal">전원·가스가 필요 없다</text>
+<rect x="487.0" y="224.0" width="443.0" height="320.0" rx="14" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="708.5" y="256.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="19" fill="#dc2626" text-anchor="middle" font-weight="bold">온도 보기 — 정답 ②</text>
+<line x1="501.0" y1="274.0" x2="916.0" y2="274.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="654.6" y="290.0" width="107.8" height="24.0" rx="12" fill="#dc2626" stroke="none" stroke-width="0"/>
+<text x="708.5" y="307.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">정답 ② 2800℃</text>
+<text x="708.5" y="338.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#5b6472" text-anchor="middle" font-weight="normal">2000℃ — 낮다</text>
+<text x="708.5" y="378.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#dc2626" text-anchor="middle" font-weight="bold">2800℃ — 정답 ★</text>
+<text x="708.5" y="418.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#5b6472" text-anchor="middle" font-weight="normal">4000℃ — 플라스마 수준</text>
+<text x="708.5" y="458.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#5b6472" text-anchor="middle" font-weight="normal">5800℃ — 태양 표면 수준</text>
+<rect x="32.0" y="568.0" width="896.0" height="54.0" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="480.0" y="600.2" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#7f1d1d" text-anchor="middle" font-weight="bold">정답 ② 2800℃ — 산화철과 알루미늄의 반응열로 약 2,800℃까지 올라간다</text>
+<rect x="32.0" y="626.0" width="896.0" height="60.0" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="662.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#334155" text-anchor="middle" font-weight="bold">테르밋 = FeO + Al → Al2O3 + Fe · 반응열 약 2,800℃ · 전원 불필요</text>
+</svg>

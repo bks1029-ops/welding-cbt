@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" width="960" height="700">
+<rect x="0.0" y="0.0" width="960.0" height="700.0" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="480.0" y="44.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">형광 침투검사 5단계 — 전처리→침투→수세→현상→검사</text>
+<text x="480.0" y="76.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#6b7280" text-anchor="middle" font-weight="normal">표면 결함 속으로 형광 액을 스며들게 해 자외선 아래에서 결함을 찾는 비파괴검사 — 순서가 바뀌면 검사가 안 된다</text>
+<line x1="40.0" y1="96.0" x2="920.0" y2="96.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<rect x="24.0" y="116.0" width="161.6" height="200.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<circle cx="104.8" cy="148.0" r="17.0" fill="#2563eb" stroke="none" stroke-width="0"/>
+<text x="104.8" y="154.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="bold">1</text>
+<text x="104.8" y="192.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#2563eb" text-anchor="middle" font-weight="bold">전처리</text>
+<text x="104.8" y="218.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="normal">표면의</text>
+<text x="104.8" y="235.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="normal">기름·녹·이물질 제거</text>
+<text x="104.8" y="252.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="normal">(세척·건조)</text>
+<line x1="189.6" y1="216.0" x2="207.6" y2="216.0" stroke="#475569" stroke-width="3" stroke-linecap="round"/>
+<polygon points="207.6,216.0 199.7,220.2 199.7,211.8" fill="#475569" stroke="none"/>
+<rect x="211.6" y="116.0" width="161.6" height="200.0" rx="14" fill="#f0fdfa" stroke="#5eead4" stroke-width="2"/>
+<circle cx="292.4" cy="148.0" r="17.0" fill="#0f766e" stroke="none" stroke-width="0"/>
+<text x="292.4" y="154.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="bold">2</text>
+<text x="292.4" y="192.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#0f766e" text-anchor="middle" font-weight="bold">침투</text>
+<text x="292.4" y="218.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="normal">형광 침투액을 도포해</text>
+<text x="292.4" y="235.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="normal">결함 속으로 스며들게</text>
+<line x1="377.2" y1="216.0" x2="395.2" y2="216.0" stroke="#475569" stroke-width="3" stroke-linecap="round"/>
+<polygon points="395.2,216.0 387.3,220.2 387.3,211.8" fill="#475569" stroke="none"/>
+<rect x="399.2" y="116.0" width="161.6" height="200.0" rx="14" fill="#f0fdfa" stroke="#5eead4" stroke-width="2"/>
+<circle cx="480.0" cy="148.0" r="17.0" fill="#0f766e" stroke="none" stroke-width="0"/>
+<text x="480.0" y="154.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="bold">3</text>
+<text x="480.0" y="192.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#0f766e" text-anchor="middle" font-weight="bold">수세</text>
+<text x="480.0" y="218.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="normal">표면에 남은 침투액을</text>
+<text x="480.0" y="235.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="normal">물로 씻어냄</text>
+<line x1="564.8" y1="216.0" x2="582.8" y2="216.0" stroke="#475569" stroke-width="3" stroke-linecap="round"/>
+<polygon points="582.8,216.0 574.9,220.2 574.9,211.8" fill="#475569" stroke="none"/>
+<rect x="586.8" y="116.0" width="161.6" height="200.0" rx="14" fill="#f0fdf4" stroke="#86efac" stroke-width="2"/>
+<circle cx="667.6" cy="148.0" r="17.0" fill="#15803d" stroke="none" stroke-width="0"/>
+<text x="667.6" y="154.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="bold">4</text>
+<text x="667.6" y="192.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#15803d" text-anchor="middle" font-weight="bold">현상제 살포·건조</text>
+<text x="667.6" y="218.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="normal">결함 속 액이 표면으로</text>
+<text x="667.6" y="235.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="normal">번져 나오게</text>
+<line x1="752.4" y1="216.0" x2="770.4" y2="216.0" stroke="#475569" stroke-width="3" stroke-linecap="round"/>
+<polygon points="770.4,216.0 762.5,220.2 762.5,211.8" fill="#475569" stroke="none"/>
+<rect x="774.4" y="116.0" width="161.6" height="200.0" rx="14" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<circle cx="855.2" cy="148.0" r="17.0" fill="#dc2626" stroke="none" stroke-width="0"/>
+<text x="855.2" y="154.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="bold">5</text>
+<text x="855.2" y="192.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#dc2626" text-anchor="middle" font-weight="bold">검사</text>
+<text x="855.2" y="218.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="normal">자외선(UV) 아래에서</text>
+<text x="855.2" y="235.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="normal">형광 빛으로 결함 확인</text>
+<text x="855.2" y="252.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="normal">★</text>
+<rect x="30.0" y="338.0" width="900.0" height="206.0" rx="14" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="480.0" y="370.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="19" fill="#dc2626" text-anchor="middle" font-weight="bold">순서가 바뀌면 검사가 되지 않는다</text>
+<line x1="44.0" y1="388.0" x2="916.0" y2="388.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="480.0" y="410.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#dc2626" text-anchor="middle" font-weight="bold">시작을 '수세'로 하거나 침투보다 현상제를 먼저 바르는 보기는 모두 틀림</text>
+<text x="480.0" y="440.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">전처리 없이 침투하면 오염 위에 발라 결함이 가려진다</text>
+<text x="480.0" y="470.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">현상제는 결함 속 액이 표면으로 번져 나와 자외선에서 빛나게 한다</text>
+<text x="480.0" y="500.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#15803d" text-anchor="middle" font-weight="bold">→ 정답 ① 전처리 → 침투 → 수세 → 현상제 살포·건조 → 검사</text>
+<rect x="32.0" y="568.0" width="896.0" height="54.0" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="480.0" y="600.2" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#7f1d1d" text-anchor="middle" font-weight="bold">정답 ① 전처리→침투→수세→현상제 살포와 건조→검사 — 형광 침투검사의 올바른 5단계 순서다</text>
+<rect x="32.0" y="626.0" width="896.0" height="60.0" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="662.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#334155" text-anchor="middle" font-weight="bold">형광 침투검사 = 전처리 → 침투 → 수세 → 현상제 살포·건조 → 검사(자외선)</text>
+</svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" width="960" height="700">
+<rect x="0.0" y="0.0" width="960.0" height="700.0" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="480.0" y="44.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">OC곡선 — L(p)는 로트의 합격확률, α는 생산자 위험</text>
+<text x="480.0" y="76.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#6b7280" text-anchor="middle" font-weight="normal">로트의 불량률 p에 따라 그 로트가 합격될 확률 L(p)을 그린 곡선</text>
+<line x1="40.0" y1="96.0" x2="920.0" y2="96.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<rect x="30.0" y="108.0" width="462.0" height="444.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<line x1="90.0" y1="155.0" x2="90.0" y2="500.0" stroke="#475569" stroke-width="3" stroke-linecap="round"/>
+<line x1="90.0" y1="500.0" x2="455.0" y2="500.0" stroke="#475569" stroke-width="3" stroke-linecap="round"/>
+<text x="82.0" y="165.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#5b6472" text-anchor="end" font-weight="normal">1.0</text>
+<text x="82.0" y="233.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#5b6472" text-anchor="end" font-weight="normal">0.8</text>
+<text x="82.0" y="301.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#5b6472" text-anchor="end" font-weight="normal">0.6</text>
+<text x="82.0" y="369.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#5b6472" text-anchor="end" font-weight="normal">0.4</text>
+<text x="82.0" y="437.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#5b6472" text-anchor="end" font-weight="normal">0.2</text>
+<text x="82.0" y="505.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#5b6472" text-anchor="end" font-weight="normal">0</text>
+<text x="163.0" y="522.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#5b6472" text-anchor="middle" font-weight="normal">5</text>
+<text x="236.0" y="522.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#5b6472" text-anchor="middle" font-weight="normal">10</text>
+<text x="309.0" y="522.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#5b6472" text-anchor="middle" font-weight="normal">15</text>
+<text x="382.0" y="522.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#5b6472" text-anchor="middle" font-weight="normal">20</text>
+<text x="455.0" y="522.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#5b6472" text-anchor="middle" font-weight="normal">25</text>
+<text x="442.0" y="542.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#475569" text-anchor="middle" font-weight="bold">p (%)</text>
+<text x="98.0" y="140.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#475569" text-anchor="start" font-weight="bold">L(p)</text>
+<path d="M90,160 C125,162 180,178 207,201 C250,238 282,338 309,371 C335,405 355,442 382,459 C405,473 430,480 455,486" fill="none" stroke="#dc2626" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="215.0" y1="160.0" x2="215.0" y2="200.0" stroke="#2563eb" stroke-width="2.5" stroke-linecap="round"/>
+<polygon points="215.0,200.0 211.2,192.9 218.8,192.9" fill="#2563eb" stroke="none"/>
+<text x="226.0" y="192.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="20" fill="#2563eb" text-anchor="start" font-weight="bold">α</text>
+<line x1="382.0" y1="500.0" x2="382.0" y2="464.0" stroke="#2563eb" stroke-width="2.5" stroke-linecap="round"/>
+<polygon points="382.0,464.0 385.8,471.1 378.2,471.1" fill="#2563eb" stroke="none"/>
+<text x="393.0" y="492.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="20" fill="#2563eb" text-anchor="start" font-weight="bold">β</text>
+<text x="408.0" y="190.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#5b6472" text-anchor="middle" font-weight="normal">N=1,000 · n=30 · c=3</text>
+<rect x="510.0" y="108.0" width="420.0" height="130.0" rx="14" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="720.0" y="140.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="18" fill="#dc2626" text-anchor="middle" font-weight="bold">L(p) — 정답 ②</text>
+<line x1="524.0" y1="158.0" x2="916.0" y2="158.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="720.0" y="180.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">로트의 합격확률</text>
+<text x="720.0" y="210.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">세로축의 뜻 그대로</text>
+<rect x="510.0" y="248.0" width="420.0" height="140.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="720.0" y="280.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="18" fill="#2563eb" text-anchor="middle" font-weight="bold">α = 생산자 위험</text>
+<line x1="524.0" y1="298.0" x2="916.0" y2="298.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="720.0" y="320.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">좋은 로트를 불합격시킬 확률</text>
+<text x="720.0" y="350.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#5b6472" text-anchor="middle" font-weight="normal">소비자 위험이 아니다</text>
+<rect x="510.0" y="398.0" width="420.0" height="154.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="720.0" y="430.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="18" fill="#2563eb" text-anchor="middle" font-weight="bold">β = 소비자 위험</text>
+<line x1="524.0" y1="448.0" x2="916.0" y2="448.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="720.0" y="470.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">나쁜 로트를 합격시킬 확률</text>
+<text x="720.0" y="500.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#5b6472" text-anchor="middle" font-weight="normal">생산자 위험이 아니다</text>
+<rect x="32.0" y="568.0" width="896.0" height="54.0" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="480.0" y="600.2" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#7f1d1d" text-anchor="middle" font-weight="bold">정답 ② L(p): 로트의 합격확률 — α는 생산자 위험, β는 소비자 위험</text>
+<rect x="32.0" y="626.0" width="896.0" height="60.0" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="662.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#334155" text-anchor="middle" font-weight="bold">OC곡선 = L(p) 합격확률 · α 생산자 위험(좋은 로트 불합격) · β 소비자 위험(나쁜 로트 합격)</text>
+</svg>

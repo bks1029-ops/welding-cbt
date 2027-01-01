@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 740" width="960" height="740">
+<rect x="0.0" y="0.0" width="960.0" height="740.0" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="480.0" y="44.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">계획공정도 주공정 — 가장 긴 경로 1 → 3 → 6 (45주)</text>
+<text x="480.0" y="76.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#6b7280" text-anchor="middle" font-weight="normal">화살표 옆 숫자는 활동시간[주] · 점선 화살표(3→4)는 시간 0인 더미(dummy) 활동</text>
+<line x1="40.0" y1="96.0" x2="920.0" y2="96.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<line x1="97.0" y1="274.0" x2="187.0" y2="189.0" stroke="#475569" stroke-width="3" stroke-linecap="round"/>
+<polygon points="187.0,189.0 183.5,199.4 176.4,191.9" fill="#475569" stroke="none"/>
+<text x="112.0" y="216.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="18" fill="#1f2937" text-anchor="start" font-weight="bold">10</text>
+<line x1="97.0" y1="306.0" x2="187.0" y2="391.0" stroke="#475569" stroke-width="3" stroke-linecap="round"/>
+<polygon points="187.0,391.0 176.4,388.1 183.5,380.6" fill="#475569" stroke="none"/>
+<text x="100.0" y="386.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="18" fill="#1f2937" text-anchor="start" font-weight="bold">15</text>
+<line x1="236.0" y1="170.0" x2="564.0" y2="170.0" stroke="#475569" stroke-width="3" stroke-linecap="round"/>
+<polygon points="564.0,170.0 554.3,175.2 554.3,164.8" fill="#475569" stroke="none"/>
+<text x="400.0" y="156.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="bold">20</text>
+<line x1="210.0" y1="196.0" x2="210.0" y2="290.0" stroke="#475569" stroke-width="3" stroke-linecap="round"/>
+<line x1="210.0" y1="290.0" x2="414.0" y2="290.0" stroke="#475569" stroke-width="3" stroke-linecap="round"/>
+<polygon points="414.0,290.0 404.3,295.2 404.3,284.8" fill="#475569" stroke="none"/>
+<text x="312.0" y="276.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="bold">8</text>
+<line x1="236.8" y1="396.0" x2="403.3" y2="309.1" stroke="#475569" stroke-width="3" stroke-linecap="round" stroke-dasharray="10 6"/>
+<polygon points="416.8,302.1 407.9,313.4 402.4,303.0" fill="#475569" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<text x="318.0" y="352.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#6b7280" text-anchor="middle" font-weight="normal">더미 0</text>
+<line x1="236.0" y1="410.0" x2="830.0" y2="410.0" stroke="#475569" stroke-width="3" stroke-linecap="round"/>
+<line x1="830.0" y1="410.0" x2="830.0" y2="318.0" stroke="#475569" stroke-width="3" stroke-linecap="round"/>
+<polygon points="830.0,318.0 835.2,327.7 824.8,327.7" fill="#475569" stroke="none"/>
+<text x="520.0" y="434.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="bold">30</text>
+<line x1="466.0" y1="290.0" x2="590.0" y2="290.0" stroke="#475569" stroke-width="3" stroke-linecap="round"/>
+<line x1="590.0" y1="290.0" x2="590.0" y2="198.0" stroke="#475569" stroke-width="3" stroke-linecap="round"/>
+<polygon points="590.0,198.0 595.2,207.7 584.8,207.7" fill="#475569" stroke="none"/>
+<text x="524.0" y="276.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="bold">14</text>
+<line x1="613.3" y1="181.6" x2="806.7" y2="278.4" stroke="#475569" stroke-width="3" stroke-linecap="round"/>
+<polygon points="806.7,278.4 795.7,278.7 800.4,269.4" fill="#475569" stroke="none"/>
+<text x="742.0" y="214.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="bold">12</text>
+<circle cx="80.0" cy="290.0" r="26.0" fill="#ffffff" stroke="#1f2937" stroke-width="2.5"/>
+<text x="80.0" y="297.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="20" fill="#1f2937" text-anchor="middle" font-weight="bold">1</text>
+<circle cx="210.0" cy="170.0" r="26.0" fill="#ffffff" stroke="#1f2937" stroke-width="2.5"/>
+<text x="210.0" y="177.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="20" fill="#1f2937" text-anchor="middle" font-weight="bold">2</text>
+<circle cx="210.0" cy="410.0" r="26.0" fill="#ffffff" stroke="#1f2937" stroke-width="2.5"/>
+<text x="210.0" y="417.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="20" fill="#1f2937" text-anchor="middle" font-weight="bold">3</text>
+<circle cx="440.0" cy="290.0" r="26.0" fill="#ffffff" stroke="#1f2937" stroke-width="2.5"/>
+<text x="440.0" y="297.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="20" fill="#1f2937" text-anchor="middle" font-weight="bold">4</text>
+<circle cx="590.0" cy="170.0" r="26.0" fill="#ffffff" stroke="#1f2937" stroke-width="2.5"/>
+<text x="590.0" y="177.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="20" fill="#1f2937" text-anchor="middle" font-weight="bold">5</text>
+<circle cx="830.0" cy="290.0" r="26.0" fill="#ffffff" stroke="#1f2937" stroke-width="2.5"/>
+<text x="830.0" y="297.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="20" fill="#1f2937" text-anchor="middle" font-weight="bold">6</text>
+<rect x="30.0" y="478.0" width="210.0" height="74.0" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="135.0" y="506.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#475569" text-anchor="middle" font-weight="bold">1 - 2 - 5 - 6</text>
+<text x="135.0" y="534.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">10+20+12 = 42주</text>
+<rect x="252.0" y="478.0" width="210.0" height="74.0" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="357.0" y="506.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#475569" text-anchor="middle" font-weight="bold">1 - 2 - 4 - 5 - 6</text>
+<text x="357.0" y="534.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">10+8+14+12 = 44주</text>
+<rect x="474.0" y="478.0" width="210.0" height="74.0" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="579.0" y="506.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#475569" text-anchor="middle" font-weight="bold">1 - 3 - 4 - 5 - 6</text>
+<text x="579.0" y="534.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">15+0+14+12 = 41주</text>
+<rect x="696.0" y="478.0" width="210.0" height="74.0" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="801.0" y="506.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#dc2626" text-anchor="middle" font-weight="bold">1 - 3 - 6  ★ 정답</text>
+<text x="801.0" y="534.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#7f1d1d" text-anchor="middle" font-weight="bold">15 + 30 = 45주 (최대)</text>
+<rect x="32.0" y="570.0" width="896.0" height="54.0" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="480.0" y="602.2" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#7f1d1d" text-anchor="middle" font-weight="bold">정답 ④ 1 - 3 - 6 — 15 + 30 = 45주로 가장 긴 경로가 주공정(임계경로)이다</text>
+<rect x="32.0" y="666.0" width="896.0" height="60.0" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="702.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#334155" text-anchor="middle" font-weight="bold">주공정 = 가장 오래 걸리는 경로 / 1-3-6(45) &gt; 1-2-4-5-6(44) &gt; 1-2-5-6(42) &gt; 1-3-4-5-6(41)</text>
+</svg>

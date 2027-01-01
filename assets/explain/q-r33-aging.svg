@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" width="960" height="700">
+<rect x="0.0" y="0.0" width="960.0" height="700.0" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="480.0" y="44.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">시효 — 과포화 고용체가 시간이 지나며 단단해진다</text>
+<text x="480.0" y="76.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#6b7280" text-anchor="middle" font-weight="normal">상온 방치 = 자연시효 · 가열 촉진 = 인공시효</text>
+<line x1="40.0" y1="96.0" x2="920.0" y2="96.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<rect x="30.0" y="112.0" width="180.0" height="92.0" rx="12" fill="#eff6ff" stroke="#93c5fd" stroke-width="2"/>
+<text x="120.0" y="164.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#2563eb" text-anchor="middle" font-weight="bold">가열 후 급랭</text>
+<line x1="210.0" y1="158.0" x2="250.0" y2="158.0" stroke="#475569" stroke-width="3" stroke-linecap="round"/>
+<polygon points="250.0,158.0 241.2,162.7 241.2,153.3" fill="#475569" stroke="none"/>
+<rect x="250.0" y="112.0" width="180.0" height="92.0" rx="12" fill="#eff6ff" stroke="#93c5fd" stroke-width="2"/>
+<text x="340.0" y="164.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#2563eb" text-anchor="middle" font-weight="bold">과포화 고용체</text>
+<line x1="430.0" y1="158.0" x2="470.0" y2="158.0" stroke="#475569" stroke-width="3" stroke-linecap="round"/>
+<polygon points="470.0,158.0 461.2,162.7 461.2,153.3" fill="#475569" stroke="none"/>
+<rect x="470.0" y="112.0" width="250.0" height="92.0" rx="12" fill="#fffbeb" stroke="#fcd34d" stroke-width="2"/>
+<text x="595.0" y="164.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#b45309" text-anchor="middle" font-weight="bold">상온 방치 · 가열 촉진</text>
+<line x1="720.0" y1="158.0" x2="760.0" y2="158.0" stroke="#475569" stroke-width="3" stroke-linecap="round"/>
+<polygon points="760.0,158.0 751.2,162.7 751.2,153.3" fill="#475569" stroke="none"/>
+<rect x="760.0" y="112.0" width="170.0" height="92.0" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="845.0" y="164.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#dc2626" text-anchor="middle" font-weight="bold">미세 석출</text>
+<text x="595.0" y="232.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#dc2626" text-anchor="middle" font-weight="bold">시간이 지나며 강도·경도↑</text>
+<rect x="30.0" y="250.0" width="443.0" height="294.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="251.5" y="282.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="19" fill="#2563eb" text-anchor="middle" font-weight="bold">대표 예 — 두랄루민</text>
+<line x1="44.0" y1="300.0" x2="459.0" y2="300.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="251.5" y="322.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#2563eb" text-anchor="middle" font-weight="bold">Al-Cu 합금</text>
+<text x="251.5" y="358.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">상온에 두면 자연시효</text>
+<text x="251.5" y="394.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">강도·경도가 높아진다</text>
+<rect x="487.0" y="250.0" width="443.0" height="294.0" rx="14" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="708.5" y="282.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="19" fill="#dc2626" text-anchor="middle" font-weight="bold">보기 함정 — 정답 ① 시효</text>
+<line x1="501.0" y1="300.0" x2="916.0" y2="300.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="708.5" y="322.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#5b6472" text-anchor="middle" font-weight="normal">연성 = 잘 늘어나는 성질</text>
+<text x="708.5" y="358.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#5b6472" text-anchor="middle" font-weight="normal">노치 = 시험편의 V자 홈</text>
+<text x="708.5" y="394.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#5b6472" text-anchor="middle" font-weight="normal">취성 = 잘 부러지는 성질</text>
+<rect x="32.0" y="568.0" width="896.0" height="54.0" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="480.0" y="600.2" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#7f1d1d" text-anchor="middle" font-weight="bold">정답 ① 시효 — 과포화 고용체를 상온·고온에 두면 시간이 지나며 성질이 변한다</text>
+<rect x="32.0" y="626.0" width="896.0" height="60.0" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="662.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#334155" text-anchor="middle" font-weight="bold">시효 = 과포화 고용체 → 시간이 지나며 미세 석출 → 강도·경도↑ (두랄루민)</text>
+</svg>

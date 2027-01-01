@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" width="960" height="700">
+<rect x="0.0" y="0.0" width="960.0" height="700.0" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="480.0" y="44.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">통계량 4가지 — 중앙값 · 제곱합 · 시료분산 · 범위</text>
+<text x="480.0" y="76.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#6b7280" text-anchor="middle" font-weight="normal">38-55 원문에 데이터 표가 없어 수치 검산은 불가 (정답 ② 제곱합 7.59)</text>
+<line x1="40.0" y1="96.0" x2="920.0" y2="96.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<rect x="30.0" y="110.0" width="443.0" height="190.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="251.5" y="142.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="18" fill="#2563eb" text-anchor="middle" font-weight="bold">중앙값 Me = 24.3</text>
+<line x1="44.0" y1="160.0" x2="459.0" y2="160.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="251.5" y="182.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">값을 크기순으로 늘어놓은 가운데 값</text>
+<text x="251.5" y="212.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#5b6472" text-anchor="middle" font-weight="normal">보기 ① — 옳은 계산으로 본다</text>
+<rect x="487.0" y="110.0" width="443.0" height="190.0" rx="14" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="708.5" y="142.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="18" fill="#dc2626" text-anchor="middle" font-weight="bold">제곱합 S</text>
+<line x1="501.0" y1="160.0" x2="916.0" y2="160.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="629.8" y="176.0" width="157.5" height="24.0" rx="12" fill="#dc2626" stroke="none" stroke-width="0"/>
+<text x="708.5" y="193.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">정답 ② S = 7.59가 틀림</text>
+<text x="708.5" y="224.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">S = Σ(xᵢ − x̄)²</text>
+<text x="708.5" y="252.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">각 값에서 평균을 뺀 것을 제곱해 더한 값</text>
+<rect x="30.0" y="314.0" width="443.0" height="190.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="251.5" y="346.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="18" fill="#2563eb" text-anchor="middle" font-weight="bold">시료분산 s² = 8.988</text>
+<line x1="44.0" y1="364.0" x2="459.0" y2="364.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="251.5" y="386.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">s² = S ÷ (n − 1)</text>
+<text x="251.5" y="416.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">제곱합을 (n−1)로 나눈 값</text>
+<rect x="487.0" y="314.0" width="443.0" height="190.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="708.5" y="346.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="18" fill="#2563eb" text-anchor="middle" font-weight="bold">범위 R = 7.6</text>
+<line x1="501.0" y1="364.0" x2="916.0" y2="364.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="708.5" y="386.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">R = 최댓값 − 최솟값</text>
+<text x="708.5" y="416.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">데이터가 퍼진 폭</text>
+<rect x="30.0" y="512.0" width="900.0" height="44.0" rx="10" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="480.0" y="540.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#7f1d1d" text-anchor="middle" font-weight="bold">원문 지문에 ‘다음 데이터로부터’라면서 데이터 표가 없다 → ans ② 유지(원문 불변)</text>
+<rect x="32.0" y="568.0" width="896.0" height="54.0" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="480.0" y="600.2" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#7f1d1d" text-anchor="middle" font-weight="bold">정답 ② 제곱합(S)=7.59 — 제곱합 S는 각 값에서 평균을 뺀 것을 제곱해 더한 값</text>
+<rect x="32.0" y="626.0" width="896.0" height="60.0" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="662.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#334155" text-anchor="middle" font-weight="bold">S = Σ(xᵢ−x̄)² · s² = S ÷ (n−1) · R = 최대−최소 · Me = 가운데 값 — 데이터 표 누락은 note 참조</text>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 660" width="960" height="660">
+<rect x="0.0" y="0.0" width="960.0" height="660.0" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="480.0" y="44.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">주철 보수용접 — 로킹법</text>
+<text x="480.0" y="76.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#6b7280" text-anchor="middle" font-weight="normal">스터드 볼트 대신 용접부 바닥에 둥근 홈을 파서 그 홈에 걸리도록 용착한다</text>
+<line x1="40.0" y1="96.0" x2="920.0" y2="96.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<rect x="34.0" y="112.0" width="430.0" height="450.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="249.0" y="146.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="21" fill="#2563eb" text-anchor="middle" font-weight="bold">로킹법의 모양</text>
+<text x="249.0" y="170.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#6b7280" text-anchor="middle" font-weight="normal">홈에 걸쳐 힘을 받게 한다</text>
+<line x1="50.0" y1="182.0" x2="448.0" y2="182.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="64.0" y="320.0" width="370.0" height="60.0" rx="6" fill="#cbd5e1" stroke="#94a3b8" stroke-width="2"/>
+<text x="249.0" y="356.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#334155" text-anchor="middle" font-weight="bold">주철 모재</text>
+<rect x="120.0" y="270.0" width="258.0" height="50.0" rx="0" fill="#e2e8f0" stroke="#cbd5e1" stroke-width="2"/>
+<rect x="180.0" y="290.0" width="138.0" height="30.0" rx="10" fill="#fca5a5" stroke="#dc2626" stroke-width="2"/>
+<text x="249.0" y="311.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#7f1d1d" text-anchor="middle" font-weight="bold">둥근 홈 + 용착금속</text>
+<text x="249.0" y="256.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#5b6472" text-anchor="middle" font-weight="normal">홈에 걸리도록 용착 → 하중을 받는다</text>
+<text x="249.0" y="424.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">스터드 볼트를 박지 않는다</text>
+<rect x="478.0" y="112.0" width="448.0" height="450.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="702.0" y="146.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="20" fill="#2563eb" text-anchor="middle" font-weight="bold">주철 보수용접 비교</text>
+<text x="702.0" y="170.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#6b7280" text-anchor="middle" font-weight="normal">이름과 방법을 구분</text>
+<line x1="494.0" y1="182.0" x2="910.0" y2="182.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="494.0" y="216.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="start" font-weight="normal">○ 스터드법 — 스터드 볼트를 박아 용접</text>
+<text x="494.0" y="252.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="start" font-weight="normal">○ 비녀장법 — 홈에 꺾쇠(비녀장) 보강</text>
+<text x="494.0" y="288.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="start" font-weight="normal">○ 버터링법 — 모재 면에 먼저 얇게 용착</text>
+<text x="494.0" y="324.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#dc2626" text-anchor="start" font-weight="bold">○ 로킹법 — 둥근 홈에 걸리도록 용착</text>
+<rect x="32.0" y="586.0" width="896.0" height="60.0" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="622.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#334155" text-anchor="middle" font-weight="bold">로킹법 = 스터드 볼트 대신 둥근 홈에 걸어 하중을 받게 하는 주철 보수용접 (75-35·64-45)</text>
+</svg>

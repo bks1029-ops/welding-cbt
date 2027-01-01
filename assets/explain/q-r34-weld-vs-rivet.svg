@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" width="960" height="700">
+<rect x="0.0" y="0.0" width="960.0" height="700.0" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="480.0" y="44.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">용접 이음 vs 리벳 이음 — 왜 수밀·기밀성이 좋은가</text>
+<text x="480.0" y="76.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#6b7280" text-anchor="middle" font-weight="normal">리벳은 구멍을 뚫어 겹치고, 용접은 모재를 녹여 한 덩어리로 잇는다</text>
+<line x1="40.0" y1="96.0" x2="920.0" y2="96.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<rect x="30.0" y="112.0" width="442.0" height="246.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="251.0" y="144.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="20" fill="#2563eb" text-anchor="middle" font-weight="bold">리벳 이음</text>
+<text x="251.0" y="168.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="normal">구멍을 뚫어 겹치고 리벳으로 조임 — 틈이 생긴다</text>
+<line x1="44.0" y1="180.0" x2="458.0" y2="180.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="70.0" y="216.0" width="200.0" height="24.0" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<rect x="232.0" y="240.0" width="200.0" height="24.0" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<circle cx="110.0" cy="228.0" r="7.0" fill="#ffffff" stroke="#2563eb" stroke-width="1.5"/>
+<circle cx="110.0" cy="252.0" r="7.0" fill="#ffffff" stroke="#2563eb" stroke-width="1.5"/>
+<circle cx="200.0" cy="228.0" r="7.0" fill="#ffffff" stroke="#2563eb" stroke-width="1.5"/>
+<circle cx="200.0" cy="252.0" r="7.0" fill="#ffffff" stroke="#2563eb" stroke-width="1.5"/>
+<circle cx="290.0" cy="228.0" r="7.0" fill="#ffffff" stroke="#2563eb" stroke-width="1.5"/>
+<circle cx="290.0" cy="252.0" r="7.0" fill="#ffffff" stroke="#2563eb" stroke-width="1.5"/>
+<circle cx="380.0" cy="228.0" r="7.0" fill="#ffffff" stroke="#2563eb" stroke-width="1.5"/>
+<circle cx="380.0" cy="252.0" r="7.0" fill="#ffffff" stroke="#2563eb" stroke-width="1.5"/>
+<text x="251.0" y="300.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#dc2626" text-anchor="middle" font-weight="bold">겹친 사이 틈으로 물·공기가 샐 수 있음</text>
+<rect x="488.0" y="112.0" width="442.0" height="246.0" rx="14" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="709.0" y="144.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="20" fill="#dc2626" text-anchor="middle" font-weight="bold">용접 이음 — 정답 ④</text>
+<text x="709.0" y="168.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="normal">모재를 녹여 한 덩어리로 이음 — 틈이 없다</text>
+<line x1="502.0" y1="180.0" x2="916.0" y2="180.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="546.0" y="226.0" width="150.0" height="26.0" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<rect x="724.0" y="226.0" width="150.0" height="26.0" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<polygon points="686.0,214.0 708.0,214.0 720.0,239.0 708.0,264.0 686.0,264.0" fill="#dc2626" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<text x="709.0" y="300.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#dc2626" text-anchor="middle" font-weight="bold">이음부가 막혀 수밀·기밀성이 좋다</text>
+<rect x="30.0" y="370.0" width="443.0" height="186.0" rx="14" fill="#f0fdf4" stroke="#86efac" stroke-width="2"/>
+<text x="251.5" y="402.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="18" fill="#15803d" text-anchor="middle" font-weight="bold">용접의 장점</text>
+<text x="251.5" y="430.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="normal">리벳보다 유리한 점</text>
+<line x1="44.0" y1="446.0" x2="459.0" y2="446.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="251.5" y="468.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#15803d" text-anchor="middle" font-weight="bold">수밀·기밀성이 좋다</text>
+<text x="251.5" y="494.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">구멍 뚫기·리벳 박기 공정 절약</text>
+<text x="251.5" y="520.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">단면 손실이 없어 이음 효율↑</text>
+<rect x="487.0" y="370.0" width="443.0" height="186.0" rx="14" fill="#fffbeb" stroke="#fcd34d" stroke-width="2"/>
+<text x="708.5" y="402.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="18" fill="#b45309" text-anchor="middle" font-weight="bold">용접의 단점</text>
+<text x="708.5" y="430.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="normal">주의할 점</text>
+<line x1="501.0" y1="446.0" x2="916.0" y2="446.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="708.5" y="468.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">응력 집중에 민감</text>
+<text x="708.5" y="494.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">재질 변형·잔류응력 남음</text>
+<text x="708.5" y="520.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">내부 결함 검사가 어렵다</text>
+<rect x="32.0" y="568.0" width="896.0" height="54.0" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="480.0" y="600.2" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#7f1d1d" text-anchor="middle" font-weight="bold">정답 ④ 수밀 및 기밀성이 좋다 — 모재가 녹아 한 덩어리로 이어져 틈이 없다</text>
+<rect x="32.0" y="626.0" width="896.0" height="60.0" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="662.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#334155" text-anchor="middle" font-weight="bold">용접 장점 = 수밀·기밀 · 공정 절약 · 이음효율↑ / 단점 = 응력집중 민감 · 잔류응력 · 내부검사 어려움</text>
+</svg>

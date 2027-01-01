@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" width="960" height="700">
+<rect x="0.0" y="0.0" width="960.0" height="700.0" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="480.0" y="44.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">연료가스 발열량 비교 — 부탄이 가장 크다</text>
+<text x="480.0" y="76.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#6b7280" text-anchor="middle" font-weight="normal">단위 부피당 실제 발열량 (kcal/m³)</text>
+<line x1="40.0" y1="96.0" x2="920.0" y2="96.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<text x="168.0" y="153.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="17" fill="#dc2626" text-anchor="end" font-weight="bold">부탄</text>
+<rect x="180.0" y="122.0" width="608.4" height="46.0" rx="8" fill="#dc2626" stroke="none" stroke-width="0"/>
+<text x="196.0" y="153.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#ffffff" text-anchor="start" font-weight="bold">26,000 kcal/m³ ★ 정답 ③</text>
+<text x="168.0" y="221.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="17" fill="#b45309" text-anchor="end" font-weight="bold">아세틸렌</text>
+<rect x="180.0" y="190.0" width="292.5" height="46.0" rx="8" fill="#b45309" stroke="none" stroke-width="0"/>
+<text x="196.0" y="221.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#ffffff" text-anchor="start" font-weight="bold">12,500</text>
+<text x="168.0" y="289.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="17" fill="#2563eb" text-anchor="end" font-weight="bold">메탄</text>
+<rect x="180.0" y="258.0" width="198.9" height="46.0" rx="8" fill="#2563eb" stroke="none" stroke-width="0"/>
+<text x="388.9" y="289.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#2563eb" text-anchor="start" font-weight="bold">8,500</text>
+<text x="168.0" y="357.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="17" fill="#0f766e" text-anchor="end" font-weight="bold">수소</text>
+<rect x="180.0" y="326.0" width="56.2" height="46.0" rx="8" fill="#0f766e" stroke="none" stroke-width="0"/>
+<text x="246.2" y="357.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#0f766e" text-anchor="start" font-weight="bold">2,400</text>
+<rect x="30.0" y="408.0" width="900.0" height="140.0" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="442.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">아세틸렌은 불꽃 온도가 가장 높다 (약 3,000℃ 이상) → 금속을 빨리 녹인다</text>
+<text x="480.0" y="476.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#5b6472" text-anchor="middle" font-weight="normal">하지만 발열량은 부탄의 절반 수준 — 총 발열량은 탄화수소가 길수록 크다</text>
+<text x="480.0" y="510.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#5b6472" text-anchor="middle" font-weight="normal">그래서 큰 열량이 필요한 가열·절단에는 부탄이 유리하다</text>
+<rect x="32.0" y="568.0" width="896.0" height="54.0" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="480.0" y="600.2" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#7f1d1d" text-anchor="middle" font-weight="bold">정답 ③ 부탄 — 약 26,000kcal/m³ (아세틸렌 12,500 · 메탄 8,500 · 수소 2,400)</text>
+<rect x="32.0" y="626.0" width="896.0" height="60.0" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="662.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#334155" text-anchor="middle" font-weight="bold">발열량: 부탄 &gt; 아세틸렌 &gt; 메탄 &gt; 수소 / 불꽃 온도는 아세틸렌이 최고</text>
+</svg>

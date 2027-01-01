@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" width="960" height="700">
+<rect x="0.0" y="0.0" width="960.0" height="700.0" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="480.0" y="44.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">용접기 2차 케이블 — 가는 구리선 0.2~0.5mm를 꼬아 유연하게</text>
+<text x="480.0" y="76.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#6b7280" text-anchor="middle" font-weight="normal">2차 전류는 수백 A · 케이블을 자주 움직인다 → 유연성이 관건</text>
+<line x1="40.0" y1="96.0" x2="920.0" y2="96.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<rect x="30.0" y="110.0" width="443.0" height="270.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="251.5" y="142.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="19" fill="#2563eb" text-anchor="middle" font-weight="bold">2차 케이블의 조건</text>
+<line x1="44.0" y1="160.0" x2="459.0" y2="160.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="188.2" y="176.0" width="126.5" height="24.0" rx="12" fill="#2563eb" stroke="none" stroke-width="0"/>
+<text x="251.5" y="193.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">정답 ① 0.2~0.5mm</text>
+<text x="251.5" y="224.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#2563eb" text-anchor="middle" font-weight="bold">전류 수백 A → 구리로 전도성 확보</text>
+<text x="251.5" y="256.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#2563eb" text-anchor="middle" font-weight="bold">자주 굽히고 끌고 다님 → 유연해야</text>
+<text x="251.5" y="288.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">지름 0.2~0.5mm 가는 구리선을</text>
+<text x="251.5" y="320.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#15803d" text-anchor="middle" font-weight="bold">여러 가닥 꼬아 케이블로 만든다</text>
+<rect x="487.0" y="110.0" width="443.0" height="270.0" rx="14" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="708.5" y="142.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="19" fill="#dc2626" text-anchor="middle" font-weight="bold">굵은 선은 왜 안 되나</text>
+<line x1="501.0" y1="160.0" x2="916.0" y2="160.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="708.5" y="182.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#dc2626" text-anchor="middle" font-weight="bold">0.7~2.0mm 굵은 선은 뻣뻣하다</text>
+<text x="708.5" y="214.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">같은 단면적이면 가닥 수가 줄어</text>
+<text x="708.5" y="246.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">휘어질 때 잘 끊어진다</text>
+<text x="708.5" y="278.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#5b6472" text-anchor="middle" font-weight="normal">→ 이동이 잦은 2차선에 부적합</text>
+<rect x="30.0" y="400.0" width="900.0" height="150.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="70.0" y="436.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#475569" text-anchor="start" font-weight="bold">2차 케이블 단면</text>
+<circle cx="250.0" cy="486.0" r="52.0" fill="#eff6ff" stroke="#2563eb" stroke-width="3"/>
+<circle cx="250.0" cy="486.0" r="8.0" fill="#2563eb" stroke="none" stroke-width="2"/>
+<circle cx="266.7" cy="489.4" r="7.5" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<circle cx="255.4" cy="502.1" r="7.5" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<circle cx="238.7" cy="498.7" r="7.5" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<circle cx="233.3" cy="482.6" r="7.5" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<circle cx="244.6" cy="469.9" r="7.5" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<circle cx="261.3" cy="473.3" r="7.5" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<circle cx="283.0" cy="486.0" r="7.5" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<circle cx="278.6" cy="502.5" r="7.5" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<circle cx="266.5" cy="514.6" r="7.5" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<circle cx="250.0" cy="519.0" r="7.5" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<circle cx="233.5" cy="514.6" r="7.5" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<circle cx="221.4" cy="502.5" r="7.5" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<circle cx="217.0" cy="486.0" r="7.5" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<circle cx="221.4" cy="469.5" r="7.5" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<circle cx="233.5" cy="457.4" r="7.5" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<circle cx="250.0" cy="453.0" r="7.5" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<circle cx="266.5" cy="457.4" r="7.5" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<circle cx="278.6" cy="469.5" r="7.5" fill="#2563eb" stroke="#ffffff" stroke-width="1"/>
+<text x="390.0" y="452.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">가는 구리선(지름 0.2~0.5mm) 여러 가닥</text>
+<text x="390.0" y="482.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#5b6472" text-anchor="start" font-weight="normal">→ 굵은 단선보다 잘 휘고, 끊어지지 않는다</text>
+<text x="390.0" y="512.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#5b6472" text-anchor="start" font-weight="normal">전류는 크게 흐르면서도 케이블은 부드럽게 움직인다</text>
+<rect x="32.0" y="568.0" width="896.0" height="54.0" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="480.0" y="600.2" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#7f1d1d" text-anchor="middle" font-weight="bold">정답 ① 0.2~0.5mm — 가는 구리선을 여러 가닥 꼬아 유연한 2차 케이블로</text>
+<rect x="32.0" y="626.0" width="896.0" height="60.0" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="662.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#334155" text-anchor="middle" font-weight="bold">2차 케이블 = 지름 0.2~0.5mm 가는 구리선을 여러 가닥 꼬아 유연하게 (전류 큼·자주 움직임)</text>
+</svg>

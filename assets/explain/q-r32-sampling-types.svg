@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 740" width="960" height="740">
+<rect x="0.0" y="0.0" width="960.0" height="740.0" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="480.0" y="44.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">샘플링 검사 4형제 — 누구를 보호하나</text>
+<text x="480.0" y="76.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#6b7280" text-anchor="middle" font-weight="normal">규준형 = 생산자 위험 α와 소비자 위험 β를 미리 정해 양쪽을 보호</text>
+<line x1="40.0" y1="96.0" x2="920.0" y2="96.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<rect x="34.0" y="112.0" width="436.0" height="196.0" rx="14" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+<text x="252.0" y="152.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="19" fill="#2563eb" text-anchor="middle" font-weight="bold">규준형 샘플링 검사</text>
+<text x="252.0" y="176.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#5b6472" text-anchor="middle" font-weight="bold">공급자 보호 + 구입자 보증 — 정답 ①</text>
+<line x1="50.0" y1="190.0" x2="454.0" y2="190.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="252.0" y="224.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">생산자 위험 α와 소비자 위험 β의 정도를 미리 정해 두고, 두</text>
+<text x="252.0" y="248.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">위험을 만족하도록 합격판정 기준을 정한다</text>
+<rect x="490.0" y="112.0" width="436.0" height="196.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="708.0" y="152.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="19" fill="#475569" text-anchor="middle" font-weight="bold">조정형 샘플링 검사</text>
+<text x="708.0" y="176.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#5b6472" text-anchor="middle" font-weight="bold">검사 강도를 조정</text>
+<line x1="506.0" y1="190.0" x2="910.0" y2="190.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="708.0" y="224.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">과거 검사 성적에 따라 검사 수준(엄격·보통·수월)을</text>
+<text x="708.0" y="248.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">늘리거나 줄여 스크리닝한다</text>
+<rect x="34.0" y="320.0" width="436.0" height="196.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="252.0" y="360.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="19" fill="#475569" text-anchor="middle" font-weight="bold">선별형 샘플링 검사</text>
+<text x="252.0" y="384.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#5b6472" text-anchor="middle" font-weight="bold">불합격 로트를 전수 선별</text>
+<line x1="50.0" y1="398.0" x2="454.0" y2="398.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="252.0" y="432.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">합격·불합격으로 로트를 나누고, 불합격 로트는 전수</text>
+<text x="252.0" y="456.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">선별하여 합격품만 남긴다</text>
+<rect x="490.0" y="320.0" width="436.0" height="196.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="708.0" y="360.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="19" fill="#475569" text-anchor="middle" font-weight="bold">연속생산형 샘플링 검사</text>
+<text x="708.0" y="384.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#5b6472" text-anchor="middle" font-weight="bold">공정 중 주기적 샘플링</text>
+<line x1="506.0" y1="398.0" x2="910.0" y2="398.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="708.0" y="432.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">제조 공정 사이에 일정 간격으로 표본을 뽑아 공정이 안정</text>
+<text x="708.0" y="456.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">상태인지 관리한다</text>
+<rect x="818.0" y="100.0" width="59.7" height="26.0" rx="13" fill="#dc2626" stroke="none" stroke-width="0"/>
+<text x="847.9" y="119.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">정답 ①</text>
+<rect x="34.0" y="536.0" width="892.0" height="88.0" rx="12" fill="#fffbeb" stroke="#fcd34d" stroke-width="2"/>
+<text x="480.0" y="568.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#b45309" text-anchor="middle" font-weight="bold">α = 생산자(공급자) 위험 — 좋은 로트를 불합격시킬 위험</text>
+<text x="480.0" y="598.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#b45309" text-anchor="middle" font-weight="bold">β = 소비자(구입자) 위험 — 나쁜 로트를 합격시킬 위험</text>
+<rect x="32.0" y="666.0" width="896.0" height="60.0" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="702.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#334155" text-anchor="middle" font-weight="bold">규준형 = α·β 규정해 공급자·구입자 양쪽 보호 (59-55·44-56)</text>
+</svg>

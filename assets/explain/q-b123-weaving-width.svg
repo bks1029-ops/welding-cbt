@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 660" width="960" height="660">
+<rect x="0.0" y="0.0" width="960.0" height="660.0" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="480.0" y="44.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">운봉폭 — 심선 지름의 2~3배</text>
+<text x="480.0" y="76.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#6b7280" text-anchor="middle" font-weight="normal">위빙 폭이 넓을수록 용융지가 커진다 — 위보기에서는 작게 유지</text>
+<line x1="40.0" y1="96.0" x2="920.0" y2="96.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<rect x="34.0" y="112.0" width="430.0" height="450.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="249.0" y="146.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="21" fill="#2563eb" text-anchor="middle" font-weight="bold">운봉폭이란</text>
+<text x="249.0" y="170.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#6b7280" text-anchor="middle" font-weight="normal">용접봉 끝을 좌우로 흔드는 폭</text>
+<line x1="50.0" y1="182.0" x2="448.0" y2="182.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="64.0" y="200.0" width="370.0" height="130.0" rx="12" fill="#eff6ff" stroke="#93c5fd" stroke-width="2"/>
+<text x="249.0" y="232.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">심선(용접봉 심) 지름 d</text>
+<rect x="84.0" y="252.0" width="96.0" height="20.0" rx="6" fill="#94a3b8" stroke="none" stroke-width="2"/>
+<text x="132.0" y="267.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">d</text>
+<rect x="84.0" y="252.0" width="96.0" height="20.0" rx="6" fill="none" stroke="#2563eb" stroke-width="2"/>
+<line x1="64.0" y1="300.0" x2="204.0" y2="300.0" stroke="#2563eb" stroke-width="2.5" stroke-linecap="round"/>
+<polygon points="204.0,300.0 194.3,305.2 194.3,294.8" fill="#2563eb" stroke="none"/>
+<text x="134.0" y="318.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">2d ~ 3d</text>
+<text x="300.0" y="280.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">→ 적합 범위</text>
+<text x="300.0" y="304.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#5b6472" text-anchor="middle" font-weight="normal">비드 폭을 고르게 채운다</text>
+<rect x="478.0" y="112.0" width="448.0" height="450.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="702.0" y="146.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="20" fill="#15803d" text-anchor="middle" font-weight="bold">언제 좋은가</text>
+<text x="702.0" y="170.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#6b7280" text-anchor="middle" font-weight="normal">폭이 문제를 만든다</text>
+<line x1="494.0" y1="182.0" x2="910.0" y2="182.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="494.0" y="216.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#15803d" text-anchor="start" font-weight="bold">○ 2~3배 — 비드 폭·용입 균일</text>
+<text x="494.0" y="252.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#7f1d1d" text-anchor="start" font-weight="normal">× 너무 좁음 — 폭 부족·슬래그 혼입</text>
+<text x="494.0" y="288.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#7f1d1d" text-anchor="start" font-weight="normal">× 너무 넓음 — 용융지↑ 용락·용입 불균일</text>
+<text x="494.0" y="324.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#2563eb" text-anchor="start" font-weight="bold">위보기 — 작게 유지</text>
+<text x="494.0" y="360.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="start" font-weight="normal">직선형·부채꼴 모양·백 스텝</text>
+<text x="494.0" y="396.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#5b6472" text-anchor="start" font-weight="normal">삼각형 운봉은 아래보기용</text>
+<rect x="32.0" y="586.0" width="896.0" height="60.0" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="622.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#334155" text-anchor="middle" font-weight="bold">운봉폭은 심선 지름의 2~3배 — 위보기는 '작게, 짧게' (75-07·72-05·64-05)</text>
+</svg>

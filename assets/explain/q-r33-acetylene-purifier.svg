@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" width="960" height="700">
+<rect x="0.0" y="0.0" width="960.0" height="700.0" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="480.0" y="44.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">아세틸렌 정제 — 인화수소(PH3)가 폭발 위험</text>
+<text x="480.0" y="76.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#6b7280" text-anchor="middle" font-weight="normal">발생기 가스를 정제기로 통과시켜 인화수소를 걸러 낸다</text>
+<line x1="40.0" y1="96.0" x2="920.0" y2="96.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<rect x="30.0" y="114.0" width="190.0" height="86.0" rx="12" fill="#eff6ff" stroke="#93c5fd" stroke-width="2"/>
+<text x="125.0" y="164.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="18" fill="#2563eb" text-anchor="middle" font-weight="bold">탄화칼슘 + 물</text>
+<line x1="220.0" y1="157.0" x2="270.0" y2="157.0" stroke="#475569" stroke-width="3" stroke-linecap="round"/>
+<polygon points="270.0,157.0 261.2,161.7 261.2,152.3" fill="#475569" stroke="none"/>
+<rect x="270.0" y="114.0" width="170.0" height="86.0" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="355.0" y="164.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="18" fill="#475569" text-anchor="middle" font-weight="bold">발생기</text>
+<line x1="440.0" y1="157.0" x2="490.0" y2="157.0" stroke="#475569" stroke-width="3" stroke-linecap="round"/>
+<polygon points="490.0,157.0 481.2,161.7 481.2,152.3" fill="#475569" stroke="none"/>
+<rect x="490.0" y="114.0" width="190.0" height="86.0" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="585.0" y="164.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="20" fill="#dc2626" text-anchor="middle" font-weight="bold">정제기</text>
+<line x1="680.0" y1="157.0" x2="730.0" y2="157.0" stroke="#475569" stroke-width="3" stroke-linecap="round"/>
+<polygon points="730.0,157.0 721.2,161.7 721.2,152.3" fill="#475569" stroke="none"/>
+<rect x="730.0" y="114.0" width="200.0" height="86.0" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="830.0" y="164.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="18" fill="#475569" text-anchor="middle" font-weight="bold">토치</text>
+<text x="585.0" y="226.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#dc2626" text-anchor="middle" font-weight="bold">PH3 제거</text>
+<text x="585.0" y="248.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#5b6472" text-anchor="middle" font-weight="normal">인화수소를 걸러 냄</text>
+<rect x="30.0" y="268.0" width="443.0" height="276.0" rx="14" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="251.5" y="300.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="19" fill="#dc2626" text-anchor="middle" font-weight="bold">인화수소(포스핀 PH3)</text>
+<line x1="44.0" y1="318.0" x2="459.0" y2="318.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="193.7" y="334.0" width="115.6" height="24.0" rx="12" fill="#dc2626" stroke="none" stroke-width="0"/>
+<text x="251.5" y="351.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">정답 ② 인화수소</text>
+<text x="251.5" y="382.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#dc2626" text-anchor="middle" font-weight="bold">공기 중에서 저절로 타며 폭발</text>
+<text x="251.5" y="416.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">아세틸렌에 섞일 수 있는 불순물</text>
+<text x="251.5" y="450.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">정제기로 제거한다</text>
+<rect x="487.0" y="268.0" width="443.0" height="276.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="708.5" y="300.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="19" fill="#2563eb" text-anchor="middle" font-weight="bold">나머지 불순물</text>
+<line x1="501.0" y1="318.0" x2="916.0" y2="318.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="708.5" y="340.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#2563eb" text-anchor="middle" font-weight="bold">암모니아 · 유화수소 · 질소</text>
+<text x="708.5" y="374.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">냄새·부식성은 있으나</text>
+<text x="708.5" y="408.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">폭발 위험 가스로 꼽지 않는다</text>
+<rect x="32.0" y="568.0" width="896.0" height="54.0" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="480.0" y="600.2" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#7f1d1d" text-anchor="middle" font-weight="bold">정답 ② 인화수소 — 아세틸렌 발생기 가스의 폭발 위험 불순물, 정제기로 제거</text>
+<rect x="32.0" y="626.0" width="896.0" height="60.0" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="662.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#334155" text-anchor="middle" font-weight="bold">아세틸렌 불순물 중 폭발 위험 = 인화수소(포스핀 PH3) → 정제기로 제거</text>
+</svg>

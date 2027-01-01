@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" width="960" height="700">
+<rect x="0.0" y="0.0" width="960.0" height="700.0" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="480.0" y="44.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">용접봉 용융속도 — 아크 전류에 비례한다</text>
+<text x="480.0" y="76.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#6b7280" text-anchor="middle" font-weight="normal">단위시간당 소비되는 봉의 중량으로 표시 · 전압·지름은 거의 무관</text>
+<line x1="40.0" y1="96.0" x2="920.0" y2="96.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<rect x="30.0" y="108.0" width="448.0" height="444.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="254.0" y="138.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#475569" text-anchor="middle" font-weight="bold">전류가 커지면 봉이 빨리 녹는다</text>
+<line x1="110.0" y1="160.0" x2="110.0" y2="492.0" stroke="#475569" stroke-width="3" stroke-linecap="round"/>
+<line x1="110.0" y1="492.0" x2="440.0" y2="492.0" stroke="#475569" stroke-width="3" stroke-linecap="round"/>
+<text x="76.0" y="150.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#475569" text-anchor="start" font-weight="bold">용융속도</text>
+<text x="440.0" y="520.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#475569" text-anchor="middle" font-weight="bold">아크 전류 (A)</text>
+<line x1="132.0" y1="462.0" x2="414.0" y2="214.0" stroke="#dc2626" stroke-width="4" stroke-linecap="round"/>
+<circle cx="160.0" cy="437.0" r="7.0" fill="#dc2626" stroke="#ffffff" stroke-width="2"/>
+<circle cx="230.0" cy="376.0" r="7.0" fill="#dc2626" stroke="#ffffff" stroke-width="2"/>
+<circle cx="300.0" cy="314.0" r="7.0" fill="#dc2626" stroke="#ffffff" stroke-width="2"/>
+<circle cx="370.0" cy="252.0" r="7.0" fill="#dc2626" stroke="#ffffff" stroke-width="2"/>
+<text x="300.0" y="250.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#dc2626" text-anchor="start" font-weight="bold">비례 ↑</text>
+<text x="254.0" y="540.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="normal">전류↑ → 저항열↑ → 봉이 더 빨리 녹는다</text>
+<rect x="494.0" y="108.0" width="436.0" height="196.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="712.0" y="140.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="19" fill="#2563eb" text-anchor="middle" font-weight="bold">맞는 설명 ✓</text>
+<line x1="508.0" y1="158.0" x2="916.0" y2="158.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="712.0" y="180.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#2563eb" text-anchor="middle" font-weight="bold">단위시간당 소비 중량으로 표시</text>
+<text x="712.0" y="212.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">아크 전압은 거의 관계없다</text>
+<text x="712.0" y="244.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">같은 종류면 지름도 무관</text>
+<rect x="494.0" y="320.0" width="436.0" height="232.0" rx="14" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="712.0" y="352.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="19" fill="#dc2626" text-anchor="middle" font-weight="bold">틀린 설명 — 정답 ①</text>
+<line x1="508.0" y1="370.0" x2="916.0" y2="370.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="624.3" y="386.0" width="175.4" height="24.0" rx="12" fill="#dc2626" stroke="none" stroke-width="0"/>
+<text x="712.0" y="403.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">정답 ① 아크 전류에 반비례</text>
+<text x="712.0" y="434.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#dc2626" text-anchor="middle" font-weight="bold">아크 전류에 반비례 ×</text>
+<text x="712.0" y="464.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">실제로는 비례한다</text>
+<text x="712.0" y="494.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">전류↑ → 저항열↑ → 빨리 녹음</text>
+<rect x="32.0" y="568.0" width="896.0" height="54.0" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="480.0" y="600.2" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#7f1d1d" text-anchor="middle" font-weight="bold">정답 ① 아크 전류에 반비례 — 용융속도는 전류에 비례한다</text>
+<rect x="32.0" y="626.0" width="896.0" height="60.0" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="662.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#334155" text-anchor="middle" font-weight="bold">용융속도 = 단위시간당 소비 중량 · 전류에 비례 · 전압·지름은 거의 무관</text>
+</svg>

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" width="960" height="700">
+<rect x="0.0" y="0.0" width="960.0" height="700.0" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="480.0" y="44.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">계획공정도 주공정 — 가장 긴 경로 ①-③-⑥ (45)</text>
+<text x="480.0" y="76.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#6b7280" text-anchor="middle" font-weight="normal">화살표 옆 숫자는 활동시간 · 점선 ③→④는 시간 0인 더미(dummy) · 경로별 합이 가장 큰 길이 주공정</text>
+<line x1="40.0" y1="96.0" x2="920.0" y2="96.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<line x1="107.3" y1="275.5" x2="223.1" y2="185.8" stroke="#475569" stroke-width="2.5" stroke-linecap="round"/>
+<polygon points="223.1,185.8 218.6,195.8 212.2,187.6" fill="#475569" stroke="none"/>
+<text x="151.2" y="218.6" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">10</text>
+<line x1="273.0" y1="168.0" x2="603.0" y2="168.0" stroke="#475569" stroke-width="2.5" stroke-linecap="round"/>
+<polygon points="603.0,168.0 593.3,173.2 593.3,162.8" fill="#475569" stroke="none"/>
+<text x="438.0" y="154.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">20</text>
+<line x1="269.1" y1="182.0" x2="439.2" y2="285.0" stroke="#475569" stroke-width="2.5" stroke-linecap="round"/>
+<polygon points="439.2,285.0 428.2,284.4 433.6,275.5" fill="#475569" stroke="none"/>
+<text x="332.1" y="235.5" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">8</text>
+<line x1="269.7" y1="405.1" x2="438.5" y2="313.8" stroke="#5b6472" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="7 6"/>
+<polygon points="438.5,313.8 432.4,323.0 427.5,313.9" fill="#5b6472" stroke="none"/>
+<text x="324.1" y="365.5" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="17" fill="#5b6472" text-anchor="middle" font-weight="bold">0</text>
+<line x1="485.2" y1="283.3" x2="609.2" y2="185.9" stroke="#475569" stroke-width="2.5" stroke-linecap="round"/>
+<polygon points="609.2,185.9 604.8,196.0 598.4,187.9" fill="#475569" stroke="none"/>
+<text x="563.2" y="238.6" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">14</text>
+<line x1="655.7" y1="181.0" x2="832.6" y2="278.1" stroke="#475569" stroke-width="2.5" stroke-linecap="round"/>
+<polygon points="832.6,278.1 821.6,277.9 826.5,268.9" fill="#475569" stroke="none"/>
+<text x="760.1" y="219.5" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="17" fill="#1f2937" text-anchor="middle" font-weight="bold">12</text>
+<line x1="107.2" y1="308.7" x2="223.2" y2="400.1" stroke="#15803d" stroke-width="4.5" stroke-linecap="round"/>
+<polygon points="223.2,400.1 209.4,397.6 217.6,387.2" fill="#15803d" stroke="none"/>
+<text x="151.2" y="368.4" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="17" fill="#15803d" text-anchor="middle" font-weight="bold">15</text>
+<line x1="272.4" y1="412.6" x2="829.6" y2="297.8" stroke="#15803d" stroke-width="4.5" stroke-linecap="round"/>
+<polygon points="829.6,297.8 818.8,306.8 816.2,293.9" fill="#15803d" stroke="none"/>
+<text x="551.0" y="375.2" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="17" fill="#15803d" text-anchor="middle" font-weight="bold">30</text>
+<circle cx="86.0" cy="292.0" r="25.0" fill="#f0fdf4" stroke="#15803d" stroke-width="3"/>
+<text x="86.0" y="299.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="21" fill="#15803d" text-anchor="middle" font-weight="bold">1</text>
+<circle cx="246.0" cy="168.0" r="25.0" fill="#ffffff" stroke="#475569" stroke-width="3"/>
+<text x="246.0" y="175.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="21" fill="#1f2937" text-anchor="middle" font-weight="bold">2</text>
+<circle cx="246.0" cy="418.0" r="25.0" fill="#f0fdf4" stroke="#15803d" stroke-width="3"/>
+<text x="246.0" y="425.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="21" fill="#15803d" text-anchor="middle" font-weight="bold">3</text>
+<circle cx="464.0" cy="300.0" r="25.0" fill="#ffffff" stroke="#475569" stroke-width="3"/>
+<text x="464.0" y="307.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="21" fill="#1f2937" text-anchor="middle" font-weight="bold">4</text>
+<circle cx="632.0" cy="168.0" r="25.0" fill="#ffffff" stroke="#475569" stroke-width="3"/>
+<text x="632.0" y="175.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="21" fill="#1f2937" text-anchor="middle" font-weight="bold">5</text>
+<circle cx="858.0" cy="292.0" r="25.0" fill="#f0fdf4" stroke="#15803d" stroke-width="3"/>
+<text x="858.0" y="299.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="21" fill="#15803d" text-anchor="middle" font-weight="bold">6</text>
+<text x="770.0" y="430.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#15803d" text-anchor="middle" font-weight="bold">★ 초록 = 주공정 ①-③-⑥</text>
+<rect x="32.0" y="448.0" width="896.0" height="104.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="474.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#15803d" text-anchor="middle" font-weight="bold">①-③-⑥ : 15 + 30 = 45  ★ 가장 길다 → 주공정 (정답 ①)</text>
+<text x="480.0" y="500.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">①-②-④-⑤-⑥ : 10 + 8 + 14 + 12 = 44      ①-②-⑤-⑥ : 10 + 20 + 12 = 42</text>
+<text x="480.0" y="526.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">①-③-④-⑤-⑥ : 15 + 0(더미) + 14 + 12 = 41</text>
+<rect x="32.0" y="568.0" width="896.0" height="54.0" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="480.0" y="600.2" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#7f1d1d" text-anchor="middle" font-weight="bold">정답 ① ①-③-⑥ — 15 + 30 = 45로 가장 오래 걸리는 경로가 주공정(임계경로)이다</text>
+<rect x="32.0" y="626.0" width="896.0" height="60.0" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="662.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#334155" text-anchor="middle" font-weight="bold">주공정 = 가장 긴 경로 / ①-③-⑥ 45 &gt; ①-②-④-⑤-⑥ 44 &gt; ①-②-⑤-⑥ 42 &gt; 41</text>
+</svg>

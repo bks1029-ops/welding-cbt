@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" width="960" height="700">
+<rect x="0.0" y="0.0" width="960.0" height="700.0" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="480.0" y="44.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">균열 보수 — 양단에 정지구멍을 뚫고 깎아낸 뒤 재용접</text>
+<text x="480.0" y="76.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#6b7280" text-anchor="middle" font-weight="normal">균열은 가장 치명적인 결함 — 드릴 정지구멍으로 번짐을 멈추고 그라인딩 → 규정 홈 → 재용접</text>
+<line x1="40.0" y1="96.0" x2="920.0" y2="96.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<rect x="96.0" y="150.0" width="768.0" height="250.0" rx="8" fill="#e2e8f0" stroke="#475569" stroke-width="2"/>
+<text x="480.0" y="186.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#5b6472" text-anchor="middle" font-weight="bold">용접부 모재</text>
+<path d="M 300,260 L 340,290 L 360,270 L 400,305 L 430,285 L 470,320 L 500,300 L 540,330" fill="none" stroke="#dc2626" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="296.0" cy="258.0" r="17.0" fill="#ffffff" stroke="#2563eb" stroke-width="3"/>
+<circle cx="544.0" cy="332.0" r="17.0" fill="#ffffff" stroke="#2563eb" stroke-width="3"/>
+<text x="296.0" y="264.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="17" fill="#2563eb" text-anchor="middle" font-weight="bold">○</text>
+<text x="544.0" y="338.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="17" fill="#2563eb" text-anchor="middle" font-weight="bold">○</text>
+<text x="170.0" y="232.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">정지구멍</text>
+<line x1="222.0" y1="240.0" x2="278.0" y2="252.0" stroke="#2563eb" stroke-width="2.5" stroke-linecap="round"/>
+<polygon points="278.0,252.0 269.3,254.5 271.1,246.2" fill="#2563eb" stroke="none"/>
+<text x="700.0" y="372.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">정지구멍</text>
+<line x1="648.0" y1="362.0" x2="562.0" y2="342.0" stroke="#2563eb" stroke-width="2.5" stroke-linecap="round"/>
+<polygon points="562.0,342.0 570.7,339.7 568.8,347.9" fill="#2563eb" stroke="none"/>
+<text x="430.0" y="382.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#dc2626" text-anchor="middle" font-weight="bold">균열(crack)</text>
+<line x1="470.0" y1="352.0" x2="492.0" y2="322.0" stroke="#dc2626" stroke-width="2.5" stroke-linecap="round"/>
+<polygon points="492.0,322.0 490.7,330.9 483.9,325.9" fill="#dc2626" stroke="none"/>
+<rect x="32.0" y="424.0" width="896.0" height="126.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="452.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="18" fill="#2563eb" text-anchor="middle" font-weight="bold">균열 보수 순서</text>
+<text x="480.0" y="482.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">① 균열 양단에 드릴로 정지구멍 → 균열이 더 번지는 것을 멈춘다</text>
+<text x="480.0" y="508.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">② 그라인딩으로 균열을 완전히 깎아낸다</text>
+<text x="480.0" y="534.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#15803d" text-anchor="middle" font-weight="bold">③ 규정의 홈으로 다듬어 재용접 — 정답 ① 균열(crack)</text>
+<rect x="32.0" y="568.0" width="896.0" height="54.0" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="480.0" y="600.2" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#7f1d1d" text-anchor="middle" font-weight="bold">정답 ① 균열(crack) — 가장 치명적인 결함이라 양단에 정지구멍을 뚫고 깎아내어 규정의 홈으로 다듬질한다</text>
+<rect x="32.0" y="626.0" width="896.0" height="60.0" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="662.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#334155" text-anchor="middle" font-weight="bold">균열 = 가장 치명적 결함 → 양단 정지구멍 → 그라인딩 제거 → 규정 홈 → 재용접</text>
+</svg>

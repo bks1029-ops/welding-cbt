@@ -12,7 +12,7 @@
  H. 이전 버전 기록(wrongIds 없음) — 안내 문구 + 전체 풀기
  I. 뒤로가기(cbtBack) — review→rounds→home
  J. 콘솔 오류 0 · 가로 넘침 0
- K. download.html — APK v1.0.7 링크 200·크기
+ K. download.html — APK v1.0.8 링크 200·크기
 
 로컬: python3 tools/verify-v103.py      배포본: python3 tools/verify-v103.py --live
 """
@@ -130,6 +130,9 @@ def main():
         page.wait_for_timeout(200)
         check('누르면 펼쳐짐', page.evaluate('() => !document.querySelector(".expbody").hidden'))
         check('버튼 글자 바뀜', '해설 접기' in page.locator('[data-act="exp-toggle"]').first.inner_text())
+        # v1.0.8: 심화 해설이 먼저 열리고 기출 원본 해설(.exp)은 접힌 details 안에 있다 → 펼쳐서 확인
+        page.evaluate('() => { document.querySelectorAll(".expbody details").forEach(d => { if (d.querySelector(".exp")) d.open = true; }); }')
+        page.wait_for_timeout(120)
         shown = page.locator('.expbody .exp').first.inner_text()
         exp_db = page.evaluate('''() => {
             const id = document.querySelector(".expbody").id.replace("exp-", "");
@@ -245,14 +248,14 @@ def main():
         page.goto(BASE + 'download.html', wait_until='load')
         page.wait_for_timeout(300)
         href = page.get_attribute('#apkBtn', 'href')
-        check('APK 링크 v1.0.7', href.endswith('downloads/welding-cbt-v1.0.7.apk'), href)
+        check('APK 링크 v1.0.8', href.endswith('downloads/welding-cbt-v1.0.8.apk'), href)
         apk_url = href if href.startswith('http') else BASE + href.lstrip('./')
         resp = page.request.get(apk_url)
         size = len(resp.body()) if resp.status == 200 else 0
         check('APK 200 OK', resp.status == 200, str(resp.status))
         check('APK 6MB 이상', size > 6 * 1024 * 1024, f'{size / 1048576:.2f}MB')
         check('웹 버튼 → ./', page.get_attribute('#webBtn', 'href') == './')
-        check('버전 표기 v1.0.7', 'v1.0.7' in page.content())
+        check('버전 표기 v1.0.8', 'v1.0.8' in page.content())
         shot(page, 'v3-05-download.png')
 
         browser.close()

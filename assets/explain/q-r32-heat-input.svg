@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" width="960" height="700">
+<rect x="0.0" y="0.0" width="960.0" height="700.0" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="480.0" y="44.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">용접입열 계산 — 속도를 초당으로 바꿔라</text>
+<text x="480.0" y="76.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#6b7280" text-anchor="middle" font-weight="normal">H = (아크전압 × 아크전류) ÷ 용접속도</text>
+<line x1="40.0" y1="96.0" x2="920.0" y2="96.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<rect x="34.0" y="112.0" width="430.0" height="480.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="249.0" y="146.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="21" fill="#2563eb" text-anchor="middle" font-weight="bold">주어진 조건</text>
+<text x="249.0" y="170.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#6b7280" text-anchor="middle" font-weight="normal">피복 아크 용접</text>
+<line x1="50.0" y1="182.0" x2="448.0" y2="182.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="54.0" y="198.0" width="390.0" height="70.0" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="74.0" y="241.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#5b6472" text-anchor="start" font-weight="bold">아크전압</text>
+<text x="424.0" y="243.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="26" fill="#2563eb" text-anchor="end" font-weight="bold">30 V</text>
+<rect x="54.0" y="282.0" width="390.0" height="70.0" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="74.0" y="325.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#5b6472" text-anchor="start" font-weight="bold">아크전류</text>
+<text x="424.0" y="327.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="26" fill="#2563eb" text-anchor="end" font-weight="bold">150 A</text>
+<rect x="54.0" y="366.0" width="390.0" height="70.0" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="74.0" y="409.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#5b6472" text-anchor="start" font-weight="bold">용접속도</text>
+<text x="424.0" y="411.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="26" fill="#b45309" text-anchor="end" font-weight="bold">20 cm/min</text>
+<rect x="54.0" y="450.0" width="390.0" height="72.0" rx="10" fill="#fffbeb" stroke="#fcd34d" stroke-width="2"/>
+<text x="249.0" y="482.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="18" fill="#b45309" text-anchor="middle" font-weight="bold">20 cm/min ÷ 60 = 1/3 cm/s</text>
+<text x="249.0" y="506.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#5b6472" text-anchor="middle" font-weight="normal">속도는 초당(cm/s)으로 바꾼다</text>
+<text x="249.0" y="550.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#dc2626" text-anchor="middle" font-weight="normal">분당 속도를 그대로 나누면 단위가 틀린다</text>
+<rect x="478.0" y="112.0" width="448.0" height="480.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="702.0" y="146.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="21" fill="#2563eb" text-anchor="middle" font-weight="bold">계산</text>
+<text x="702.0" y="170.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#6b7280" text-anchor="middle" font-weight="normal">H = (전압 × 전류) ÷ 용접속도</text>
+<line x1="494.0" y1="182.0" x2="910.0" y2="182.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="498.0" y="196.0" width="408.0" height="58.0" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="510.0" y="232.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#1f2937" text-anchor="start" font-weight="bold">① 30 V × 150 A = 4,500 J/s</text>
+<rect x="498.0" y="264.0" width="408.0" height="58.0" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="510.0" y="300.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#1f2937" text-anchor="start" font-weight="bold">② 20 cm/min ÷ 60 = 1/3 cm/s</text>
+<rect x="498.0" y="332.0" width="408.0" height="58.0" rx="10" fill="#f0fdf4" stroke="#86efac" stroke-width="2"/>
+<text x="510.0" y="368.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#15803d" text-anchor="start" font-weight="bold">③ 4,500 ÷ (1/3) = 13,500 J/cm</text>
+<rect x="498.0" y="404.0" width="408.0" height="78.0" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="2"/>
+<text x="702.0" y="436.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="22" fill="#2563eb" text-anchor="middle" font-weight="bold">정답 ① 13,500 J/cm</text>
+<text x="702.0" y="464.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#5b6472" text-anchor="middle" font-weight="normal">용접입열 H</text>
+<rect x="498.0" y="496.0" width="408.0" height="78.0" rx="10" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="514.0" y="520.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#7f1d1d" text-anchor="start" font-weight="bold">함정: 4,500 ÷ 20 = 225 (단위 틀림)</text>
+<text x="514.0" y="544.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#7f1d1d" text-anchor="start" font-weight="normal">15,000 · 12,000 · 11,000은 계산 함정</text>
+<rect x="32.0" y="626.0" width="896.0" height="60.0" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="662.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#334155" text-anchor="middle" font-weight="bold">H = (V×A) ÷ v — 20cm/min = 1/3cm/s → 13,500 J/cm (32-52)</text>
+</svg>

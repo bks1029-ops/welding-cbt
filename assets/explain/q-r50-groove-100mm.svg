@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" width="960" height="700">
+<rect x="0.0" y="0.0" width="960.0" height="700.0" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="480.0" y="44.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">두께 100mm 판 홈 — 변형을 줄이는 ① X형(양면 V)</text>
+<text x="480.0" y="76.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#6b7280" text-anchor="middle" font-weight="normal">양쪽에서 반씩 파는 X형이 홈 면적·용착금속·변형이 가장 작다 — V형·한쪽 홈·둥근 홈은 부적합</text>
+<line x1="40.0" y1="96.0" x2="920.0" y2="96.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<rect x="30.0" y="112.0" width="443.0" height="196.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<rect x="44.0" y="126.0" width="176.0" height="168.0" rx="12" fill="#eff6ff" stroke="#e2e8f0" stroke-width="1.5"/>
+<polygon points="46.0,166.0 109.0,166.0 126.0,204.0 109.0,242.0 46.0,242.0" fill="#e2e8f0" stroke="#1f2937" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="218.0,166.0 155.0,166.0 138.0,204.0 155.0,242.0 218.0,242.0" fill="#e2e8f0" stroke="#1f2937" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="234.0" y="154.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#2563eb" text-anchor="start" font-weight="bold">① X형 홈 — 정답 ①</text>
+<text x="234.0" y="184.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#2563eb" text-anchor="start" font-weight="normal">양쪽에서 V자로 반씩 파는 홈</text>
+<text x="234.0" y="210.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#1f2937" text-anchor="start" font-weight="normal">홈 면적·용착금속이 가장 작다</text>
+<text x="234.0" y="236.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#1f2937" text-anchor="start" font-weight="normal">양면 용접 → 변형이 가장 적다</text>
+<rect x="487.0" y="112.0" width="443.0" height="196.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<rect x="501.0" y="126.0" width="176.0" height="168.0" rx="12" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.5"/>
+<polygon points="503.0,166.0 566.0,166.0 583.0,242.0 503.0,242.0" fill="#e2e8f0" stroke="#1f2937" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="675.0,166.0 612.0,166.0 595.0,242.0 675.0,242.0" fill="#e2e8f0" stroke="#1f2937" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="691.0" y="154.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#475569" text-anchor="start" font-weight="bold">② V형 홈</text>
+<text x="691.0" y="184.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#1f2937" text-anchor="start" font-weight="normal">한쪽에서만 파는 홈</text>
+<text x="691.0" y="210.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#1f2937" text-anchor="start" font-weight="normal">용착금속·변형이 커진다</text>
+<text x="691.0" y="236.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#6b7280" text-anchor="start" font-weight="normal">100mm 판에는 부적합</text>
+<rect x="30.0" y="322.0" width="443.0" height="196.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<rect x="44.0" y="336.0" width="176.0" height="168.0" rx="12" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.5"/>
+<polygon points="46.0,376.0 126.0,376.0 126.0,452.0 46.0,452.0" fill="#e2e8f0" stroke="#1f2937" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="218.0,376.0 155.0,376.0 138.0,452.0 218.0,452.0" fill="#e2e8f0" stroke="#1f2937" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="234.0" y="364.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#475569" text-anchor="start" font-weight="bold">③ 한쪽 경사 홈</text>
+<text x="234.0" y="394.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#1f2937" text-anchor="start" font-weight="normal">한쪽 판만 비스듬히 깎은 홈</text>
+<text x="234.0" y="420.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#6b7280" text-anchor="start" font-weight="normal">양면 용접 형상이 아니다</text>
+<rect x="487.0" y="322.0" width="443.0" height="196.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<rect x="501.0" y="336.0" width="176.0" height="168.0" rx="12" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1.5"/>
+<polygon points="503.0,376.0 557.0,376.0 571.0,396.0 575.0,414.0 571.0,432.0 557.0,452.0 503.0,452.0" fill="#e2e8f0" stroke="#1f2937" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="675.0,376.0 621.0,376.0 607.0,396.0 603.0,414.0 607.0,432.0 621.0,452.0 675.0,452.0" fill="#e2e8f0" stroke="#1f2937" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="691.0" y="364.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#475569" text-anchor="start" font-weight="bold">④ 둥근 홈(U형 계열)</text>
+<text x="691.0" y="394.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#1f2937" text-anchor="start" font-weight="normal">바닥이 둥근 홈</text>
+<text x="691.0" y="420.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#1f2937" text-anchor="start" font-weight="normal">홈 면적이 커서 변형이 크다</text>
+<rect x="32.0" y="568.0" width="896.0" height="54.0" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="480.0" y="600.2" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#7f1d1d" text-anchor="middle" font-weight="bold">정답 ① X형 홈 — 홈 면적이 작고 양면에서 용접하므로 두께 100mm 판의 변형을 가장 줄인다</text>
+<rect x="32.0" y="626.0" width="896.0" height="60.0" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="662.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#334155" text-anchor="middle" font-weight="bold">두께 100mm 변형 최소 = ① X형 홈(양면 V) / V형·한쪽 홈·둥근 홈은 용착금속·변형 큼</text>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" width="960" height="700">
+<rect x="0.0" y="0.0" width="960.0" height="700.0" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="480.0" y="44.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">지그(Jig) 설계의 목적 — 공정을 줄이고 품질을 고르게</text>
+<text x="480.0" y="76.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#6b7280" text-anchor="middle" font-weight="normal">위치 결정과 클램프가 빨라져 공정수↓ · 능률↑ / ‘공정수가 늘어난다’는 틀린 말</text>
+<line x1="40.0" y1="96.0" x2="920.0" y2="96.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<rect x="30.0" y="112.0" width="214.5" height="316.0" rx="14" fill="#f0fdf4" stroke="#86efac" stroke-width="2"/>
+<text x="137.2" y="144.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="18" fill="#15803d" text-anchor="middle" font-weight="bold">공정수 ↓</text>
+<text x="137.2" y="172.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="normal">생산능률 ↑</text>
+<line x1="44.0" y1="188.0" x2="230.5" y2="188.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="137.2" y="210.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">위치 결정·클램프가 빨라</text>
+<text x="137.2" y="235.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#15803d" text-anchor="middle" font-weight="bold">공정 수가 줄어든다</text>
+<text x="137.2" y="260.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#5b6472" text-anchor="middle" font-weight="normal">현장 반복 작업에 유리</text>
+<rect x="258.5" y="112.0" width="214.5" height="316.0" rx="14" fill="#f0fdf4" stroke="#86efac" stroke-width="2"/>
+<text x="365.8" y="144.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="18" fill="#15803d" text-anchor="middle" font-weight="bold">정밀도 ↑</text>
+<text x="365.8" y="172.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="normal">제품 정밀도 증가</text>
+<line x1="272.5" y1="188.0" x2="459.0" y2="188.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="365.8" y="210.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">정해진 위치에 잡아 주어</text>
+<text x="365.8" y="235.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#15803d" text-anchor="middle" font-weight="bold">치수 편차가 줄어든다</text>
+<rect x="487.0" y="112.0" width="214.5" height="316.0" rx="14" fill="#f0fdf4" stroke="#86efac" stroke-width="2"/>
+<text x="594.2" y="144.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="18" fill="#15803d" text-anchor="middle" font-weight="bold">경제적 생산</text>
+<text x="594.2" y="172.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="normal">원가 절감</text>
+<line x1="501.0" y1="188.0" x2="687.5" y2="188.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="594.2" y="210.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">공정·불량이 줄어</text>
+<text x="594.2" y="235.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#15803d" text-anchor="middle" font-weight="bold">경제적 생산이 가능</text>
+<rect x="715.5" y="112.0" width="214.5" height="316.0" rx="14" fill="#f0fdf4" stroke="#86efac" stroke-width="2"/>
+<text x="822.8" y="144.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="18" fill="#15803d" text-anchor="middle" font-weight="bold">불량 ↓</text>
+<text x="822.8" y="172.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="normal">미숙련공도 용이</text>
+<line x1="729.5" y1="188.0" x2="916.0" y2="188.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="822.8" y="210.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">불량이 적고</text>
+<text x="822.8" y="235.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#15803d" text-anchor="middle" font-weight="bold">누구나 작업하기 쉽다</text>
+<rect x="30.0" y="444.0" width="900.0" height="100.0" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="480.0" y="478.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="17" fill="#dc2626" text-anchor="middle" font-weight="bold">✗ ‘공정수가 늘어나고 생산능률이 향상된다’ — 정답 ① (틀린 설명)</text>
+<text x="480.0" y="512.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="normal">지그를 쓰면 공정수는 ‘줄어든다’ — 늘어난다고 한 부분이 틀렸다</text>
+<rect x="32.0" y="568.0" width="896.0" height="54.0" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="480.0" y="600.2" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#7f1d1d" text-anchor="middle" font-weight="bold">정답 ① ‘공정수가 늘어나고…’ — 지그는 공정수를 줄이고 능률을 높인다</text>
+<rect x="32.0" y="626.0" width="896.0" height="60.0" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="662.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#334155" text-anchor="middle" font-weight="bold">지그 목적 = 공정수↓·능률↑ · 정밀도↑ · 경제성 · 불량↓·미숙련공 용이</text>
+</svg>

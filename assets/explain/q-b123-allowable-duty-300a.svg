@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" width="960" height="640">
+<rect x="0.0" y="0.0" width="960.0" height="640.0" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="480.0" y="44.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">허용사용률 — 300A·40% 용접기를 200A로 쓰면?</text>
+<text x="480.0" y="76.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#6b7280" text-anchor="middle" font-weight="normal">허용사용률(%) = 정격사용률 × (정격전류 ÷ 실제전류)²</text>
+<line x1="40.0" y1="96.0" x2="920.0" y2="96.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<rect x="34.0" y="112.0" width="430.0" height="420.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="249.0" y="146.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="21" fill="#2563eb" text-anchor="middle" font-weight="bold">계산</text>
+<text x="249.0" y="170.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#6b7280" text-anchor="middle" font-weight="normal">전류를 낮추면 사용률은 제곱으로 는다</text>
+<line x1="50.0" y1="182.0" x2="448.0" y2="182.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="58.0" y="196.0" width="382.0" height="66.0" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="2"/>
+<text x="249.0" y="224.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#2563eb" text-anchor="middle" font-weight="bold">정격 2차 전류 300A · 정격사용률 40%</text>
+<text x="249.0" y="248.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#5b6472" text-anchor="middle" font-weight="normal">10분 중 4분 용접 · 6분 휴식</text>
+<line x1="140.0" y1="270.0" x2="140.0" y2="304.0" stroke="#475569" stroke-width="2.5" stroke-linecap="round"/>
+<polygon points="140.0,304.0 134.8,294.3 145.2,294.3" fill="#475569" stroke="none"/>
+<rect x="58.0" y="310.0" width="382.0" height="66.0" rx="10" fill="#f0fdf4" stroke="#86efac" stroke-width="2"/>
+<text x="249.0" y="340.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15.5" fill="#15803d" text-anchor="middle" font-weight="bold">200A로 사용: 40 × (300 ÷ 200)²</text>
+<text x="249.0" y="364.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#5b6472" text-anchor="middle" font-weight="normal">= 40 × 2.25</text>
+<rect x="58.0" y="392.0" width="382.0" height="92.0" rx="10" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="249.0" y="424.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="24" fill="#dc2626" text-anchor="middle" font-weight="bold">허용사용률 = 90%</text>
+<text x="249.0" y="458.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#7f1d1d" text-anchor="middle" font-weight="normal">제곱 비례를 빼먹으면 60% ← 함정</text>
+<rect x="478.0" y="112.0" width="448.0" height="420.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="702.0" y="146.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="21" fill="#15803d" text-anchor="middle" font-weight="bold">공식</text>
+<text x="702.0" y="170.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#6b7280" text-anchor="middle" font-weight="normal">기준은 10분 사이클</text>
+<line x1="494.0" y1="182.0" x2="910.0" y2="182.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="494.0" y="204.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="start" font-weight="normal">허용사용률 = 정격사용률 ×</text>
+<text x="494.0" y="238.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#2563eb" text-anchor="start" font-weight="bold">          (정격전류 ÷ 실제전류)²</text>
+<text x="494.0" y="272.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="start" font-weight="normal"></text>
+<text x="494.0" y="306.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="start" font-weight="normal">○ 전류를 낮추면 사용률 ↑</text>
+<text x="494.0" y="340.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="start" font-weight="normal">○ 전류를 높이면 사용률 ↓</text>
+<text x="494.0" y="374.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="start" font-weight="normal">○ 발열은 전류의 제곱(I²R)에 비례</text>
+<rect x="32.0" y="566.0" width="896.0" height="60.0" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="602.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#334155" text-anchor="middle" font-weight="bold">300A·40% 용접기를 200A로 쓰면 40 × (300/200)² = 90% (31-03)</text>
+</svg>

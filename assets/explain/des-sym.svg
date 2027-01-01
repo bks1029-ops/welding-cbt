@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+<rect width="1200" height="760" fill="#f7f9fc"/>
+<text x="60" y="72" font-size="40" font-weight="bold" fill="#1f2937" style="font-family:'Noto Sans CJK KR',sans-serif">기호는 '어디에 무엇을 어떻게' 세 칸으로 읽는다</text>
+<text x="60" y="112" font-size="24" fill="#5b6472" style="font-family:'Noto Sans CJK KR',sans-serif">기준선 위아래 · 왼쪽 숫자 · 오른쪽 길이</text>
+<rect x="60" y="150" width="1080" height="300" rx="16" fill="#fff" stroke="#cbd5e1" stroke-width="2"/>
+<line x1="200" y1="300" x2="820" y2="300" stroke="#1f2937" stroke-width="5"/>
+<line x1="820" y1="300" x2="980" y2="400" stroke="#1f2937" stroke-width="5"/>
+<polygon points="980,400 940,392 962,362" fill="#1f2937"/>
+<polygon points="480,300 480,360 540,300" fill="#ea580c"/>
+<polygon points="480,300 480,252 528,300" fill="#94a3b8"/>
+<text x="430" y="348" font-size="34" fill="#dc2626" text-anchor="end" font-weight="bold" style="font-family:'Noto Sans CJK KR',sans-serif">a5</text>
+<text x="560" y="348" font-size="34" fill="#dc2626" text-anchor="start" font-weight="bold" style="font-family:'Noto Sans CJK KR',sans-serif">4×300(50)</text>
+<text x="300" y="252" font-size="24" fill="#7c3aed" text-anchor="middle" font-weight="bold" style="font-family:'Noto Sans CJK KR',sans-serif">기준선 위 = 반대쪽 면</text>
+<text x="300" y="392" font-size="24" fill="#ea580c" text-anchor="middle" font-weight="bold" style="font-family:'Noto Sans CJK KR',sans-serif">기준선 아래 = 화살표 쪽 면</text>
+<text x="990" y="440" font-size="22" fill="#5b6472" text-anchor="start"  style="font-family:'Noto Sans CJK KR',sans-serif">화살표</text>
+<text x="600" y="196" font-size="23" fill="#5b6472" text-anchor="middle"  style="font-family:'Noto Sans CJK KR',sans-serif">왼쪽 숫자 = 목두께·다리 길이   ·   오른쪽 = 길이·간격   ·   꼬리 = 현장 깃발·공정</text>
+<rect x="60" y="486" width="1080" height="110" rx="16" fill="#eff6ff" stroke="#93c5fd" stroke-width="2"/>
+<text x="600" y="532" font-size="29" fill="#2563eb" text-anchor="middle" font-weight="bold" style="font-family:'Noto Sans CJK KR',sans-serif">a5 △4×300(50)  →  목두께 5mm · 용접부 4개 · 길이 300mm · 간격 50mm</text>
+<text x="600" y="572" font-size="24" fill="#dc2626" text-anchor="middle" font-weight="bold" style="font-family:'Noto Sans CJK KR',sans-serif">n은 '목 길이의 개수'가 아니라 용접부 수!</text>
+<rect x="60" y="620" width="1080" height="64" rx="16" fill="#fff7ed" stroke="#fdba74" stroke-width="2"/>
+<text x="600" y="662" font-size="24" fill="#1f2937" text-anchor="middle"  style="font-family:'Noto Sans CJK KR',sans-serif">보조기호: 온둘레 ○ · 현장 깃발 · 끝단부 매끄럽게 ∪ · 볼록/오목 곡선 · 덮개판 네모</text>
+<text x="60" y="716" font-size="22" fill="#5b6472" text-anchor="start"  style="font-family:'Noto Sans CJK KR',sans-serif">오목은 아래로 파인 곡선 — 볼록과 뒤집어 내는 것이 함정</text>
+</svg>

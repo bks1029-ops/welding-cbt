@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" width="960" height="700">
+<rect x="0.0" y="0.0" width="960.0" height="700.0" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="480.0" y="44.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">가장 잘된 용접 설계 — ④ 두께 차를 5(t1−t)로 완만하게</text>
+<text x="480.0" y="76.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#6b7280" text-anchor="middle" font-weight="normal">하중이 단면 중심을 지나고, 단면이 급격히 바뀌지 않게</text>
+<line x1="40.0" y1="96.0" x2="920.0" y2="96.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<rect x="30.0" y="108.0" width="216.0" height="330.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="138.0" y="138.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#475569" text-anchor="middle" font-weight="bold">① T 이음</text>
+<text x="138.0" y="418.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="11.5" fill="#dc2626" text-anchor="middle" font-weight="bold">한쪽 필릿 → 편심 하중·굽힘</text>
+<rect x="258.0" y="108.0" width="216.0" height="330.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="366.0" y="138.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#475569" text-anchor="middle" font-weight="bold">② 겹침 이음</text>
+<text x="366.0" y="418.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="11.5" fill="#dc2626" text-anchor="middle" font-weight="bold">하중선 어긋남 → 굽힘</text>
+<rect x="486.0" y="108.0" width="216.0" height="330.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="594.0" y="138.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#475569" text-anchor="middle" font-weight="bold">③ 관-평판 필릿</text>
+<text x="594.0" y="418.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="11.5" fill="#dc2626" text-anchor="middle" font-weight="bold">곡면 접촉 → 용입 불균일</text>
+<rect x="714.0" y="108.0" width="216.0" height="330.0" rx="14" fill="#f0fdf4" stroke="#86efac" stroke-width="2"/>
+<text x="822.0" y="138.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#15803d" text-anchor="middle" font-weight="bold">④ 맞대기 — 정답</text>
+<text x="822.0" y="418.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="11.5" fill="#15803d" text-anchor="middle" font-weight="bold">경사 이행 → 응력 집중 없음</text>
+<rect x="60.0" y="290.0" width="156.0" height="34.0" rx="3" fill="#e5e7eb" stroke="#475569" stroke-width="1.5"/>
+<rect x="122.0" y="186.0" width="32.0" height="104.0" rx="3" fill="#e5e7eb" stroke="#475569" stroke-width="1.5"/>
+<polygon points="154.0,290.0 154.0,262.0 182.0,290.0" fill="#c2410c" stroke="#c2410c" stroke-width="1.5" stroke-linejoin="round"/>
+<line x1="48.0" y1="226.0" x2="114.0" y2="226.0" stroke="#dc2626" stroke-width="3" stroke-linecap="round"/>
+<polygon points="114.0,226.0 106.1,230.2 106.1,221.8" fill="#dc2626" stroke="none"/>
+<text x="50.0" y="214.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#dc2626" text-anchor="start" font-weight="bold">W</text>
+<text x="138.0" y="356.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12" fill="#5b6472" text-anchor="middle" font-weight="normal">편심 W → 굽힘 추가</text>
+<rect x="282.0" y="286.0" width="110.0" height="28.0" rx="3" fill="#e5e7eb" stroke="#475569" stroke-width="1.5"/>
+<rect x="344.0" y="258.0" width="110.0" height="28.0" rx="3" fill="#e5e7eb" stroke="#475569" stroke-width="1.5"/>
+<polygon points="344.0,258.0 344.0,286.0 328.0,286.0" fill="#c2410c" stroke="#c2410c" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="454.0,286.0 454.0,258.0 470.0,258.0" fill="#c2410c" stroke="#c2410c" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="366.0" y="356.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12" fill="#5b6472" text-anchor="middle" font-weight="normal">판이 겹쳐 하중선 어긋남</text>
+<circle cx="594.0" cy="226.0" r="44.0" fill="#e5e7eb" stroke="#475569" stroke-width="2.5"/>
+<rect x="512.0" y="270.0" width="164.0" height="28.0" rx="3" fill="#e5e7eb" stroke="#475569" stroke-width="1.5"/>
+<polygon points="554.0,270.0 554.0,242.0 532.0,270.0" fill="#c2410c" stroke="#c2410c" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="634.0,270.0 634.0,242.0 656.0,270.0" fill="#c2410c" stroke="#c2410c" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="594.0" y="356.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12" fill="#5b6472" text-anchor="middle" font-weight="normal">곡면이 점처럼 닿는다</text>
+<rect x="740.0" y="252.0" width="70.0" height="22.0" rx="3" fill="#e5e7eb" stroke="#475569" stroke-width="1.5"/>
+<rect x="810.0" y="252.0" width="18.0" height="22.0" rx="2" fill="#c2410c" stroke="#c2410c" stroke-width="0"/>
+<polygon points="828.0,252.0 890.0,236.0 890.0,274.0 828.0,274.0" fill="#e5e7eb" stroke="#475569" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="890.0" y="236.0" width="22.0" height="38.0" rx="3" fill="#e5e7eb" stroke="#475569" stroke-width="1.5"/>
+<line x1="828.0" y1="218.0" x2="890.0" y2="218.0" stroke="#dc2626" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="828.0" y1="212.0" x2="828.0" y2="224.0" stroke="#dc2626" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="890.0" y1="212.0" x2="890.0" y2="224.0" stroke="#dc2626" stroke-width="1.5" stroke-linecap="round"/>
+<text x="859.0" y="208.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">5(t1−t)</text>
+<text x="822.0" y="356.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12" fill="#15803d" text-anchor="middle" font-weight="bold">맞대기 + 경사 이행</text>
+<rect x="32.0" y="568.0" width="896.0" height="54.0" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="480.0" y="600.2" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#7f1d1d" text-anchor="middle" font-weight="bold">정답 ④ — 두께 차를 5(t1−t)로 완만하게 이은 맞대기 이음 (응력 집중 없음)</text>
+<rect x="32.0" y="626.0" width="896.0" height="60.0" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="662.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#334155" text-anchor="middle" font-weight="bold">하중이 단면 중심을 지나는 맞대기 + 두께 차는 5(t1−t) 경사 이행</text>
+</svg>

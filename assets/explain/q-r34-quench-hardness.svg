@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" width="960" height="700">
+<rect x="0.0" y="0.0" width="960.0" height="700.0" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="480.0" y="44.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">담금질 조직의 경도 순서 — 마르텐사이트가 가장 단단하다</text>
+<text x="480.0" y="76.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#6b7280" text-anchor="middle" font-weight="normal">펄라이트 &lt; 솔바이트 &lt; 트루스타이트 &lt; 마르텐사이트 (정답 ③)</text>
+<line x1="40.0" y1="96.0" x2="920.0" y2="96.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<line x1="70.0" y1="470.0" x2="890.0" y2="470.0" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<rect x="130.0" y="350.0" width="130.0" height="120.0" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="195.0" y="320.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#2563eb" text-anchor="middle" font-weight="bold">펄라이트</text>
+<text x="195.0" y="340.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="normal">층상 조직 · 가장 무름</text>
+<rect x="325.0" y="280.0" width="130.0" height="190.0" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="390.0" y="250.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#2563eb" text-anchor="middle" font-weight="bold">솔바이트</text>
+<text x="390.0" y="270.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="normal">미세한 펄라이트</text>
+<rect x="520.0" y="210.0" width="130.0" height="260.0" rx="8" fill="#fffbeb" stroke="#fcd34d" stroke-width="2"/>
+<text x="585.0" y="180.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#b45309" text-anchor="middle" font-weight="bold">트루스타이트</text>
+<text x="585.0" y="200.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="normal">더 미세한 조직</text>
+<rect x="715.0" y="140.0" width="130.0" height="330.0" rx="8" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="780.0" y="110.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#dc2626" text-anchor="middle" font-weight="bold">마르텐사이트</text>
+<text x="780.0" y="130.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="normal">가장 단단 · 취성 ★</text>
+<rect x="715.5" y="482.0" width="129.0" height="24.0" rx="13" fill="#dc2626" stroke="none" stroke-width="0"/>
+<text x="780.0" y="499.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#ffffff" text-anchor="middle" font-weight="bold">정답 ③ — 경도 최고</text>
+<text x="480.0" y="524.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#334155" text-anchor="middle" font-weight="bold">냉각이 빠를수록 탄소가 더 많이 들어간 단단한 조직이 된다 — 담금질 = A3/A1 이상 가열 후 급랭</text>
+<rect x="32.0" y="568.0" width="896.0" height="54.0" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="480.0" y="600.2" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#7f1d1d" text-anchor="middle" font-weight="bold">정답 ③ 마르텐사이트 — 펄라이트 → 솔바이트 → 트루스타이트 → 마르텐사이트 순으로 단단해진다</text>
+<rect x="32.0" y="626.0" width="896.0" height="60.0" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="662.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#334155" text-anchor="middle" font-weight="bold">담금질 조직 경도 = 펄라이트 &lt; 솔바이트 &lt; 트루스타이트 &lt; 마르텐사이트(최고)</text>
+</svg>

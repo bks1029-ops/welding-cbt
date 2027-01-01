@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" width="960" height="700">
+<rect x="0.0" y="0.0" width="960.0" height="700.0" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="480.0" y="44.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">라미네이션(lamination) — 판 내부의 평면 박리는 초음파로 찾는다</text>
+<text x="480.0" y="76.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#6b7280" text-anchor="middle" font-weight="normal">압연판 내부가 판과 나란하게 층층이 벌어진 평면 결함</text>
+<line x1="40.0" y1="96.0" x2="920.0" y2="96.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<rect x="30.0" y="112.0" width="420.0" height="424.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="240.0" y="142.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="18" fill="#2563eb" text-anchor="middle" font-weight="bold">초음파 탐상</text>
+<rect x="190.0" y="168.0" width="100.0" height="34.0" rx="6" fill="#94a3b8" stroke="#475569" stroke-width="2"/>
+<text x="240.0" y="190.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#ffffff" text-anchor="middle" font-weight="bold">프로브</text>
+<rect x="70.0" y="236.0" width="340.0" height="140.0" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<path d="M 90 306 L 130 300 L 170 310 L 210 302 L 250 310 L 290 300 L 330 308 L 390 302" fill="none" stroke="#dc2626" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="240.0" y="336.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">라미네이션(평면 박리)</text>
+<line x1="214.0" y1="204.0" x2="214.0" y2="298.0" stroke="#2563eb" stroke-width="2.5" stroke-linecap="round"/>
+<polygon points="214.0,298.0 210.2,290.9 217.8,290.9" fill="#2563eb" stroke="none"/>
+<line x1="266.0" y1="300.0" x2="266.0" y2="208.0" stroke="#15803d" stroke-width="2.5" stroke-linecap="round"/>
+<polygon points="266.0,208.0 269.8,215.1 262.2,215.1" fill="#15803d" stroke="none"/>
+<text x="240.0" y="226.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12" fill="#1f2937" text-anchor="start" font-weight="normal"></text>
+<line x1="168.0" y1="250.0" x2="168.0" y2="300.0" stroke="#2563eb" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="4,3"/>
+<text x="240.0" y="412.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#2563eb" text-anchor="middle" font-weight="bold">음파가 판과 나란한 박리면에 부딪혀 반사</text>
+<text x="240.0" y="438.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#2563eb" text-anchor="middle" font-weight="bold">→ 내부 평면 박리를 가장 잘 검출</text>
+<text x="240.0" y="480.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#5b6472" text-anchor="middle" font-weight="normal">RT는 두께 방향 밀도차 검사라 평면 결함에 약함</text>
+<text x="240.0" y="502.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#5b6472" text-anchor="middle" font-weight="normal">MT·PT는 표면에 열린 결함만 본다</text>
+<rect x="466.0" y="112.0" width="464.0" height="136.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="698.0" y="144.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="18" fill="#2563eb" text-anchor="middle" font-weight="bold">라미네이션</text>
+<line x1="480.0" y1="162.0" x2="916.0" y2="162.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="698.0" y="184.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">압연 중 기공·개재물이 눌려 생긴 층상 박리</text>
+<text x="698.0" y="209.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">판과 나란한 평면 결함</text>
+<rect x="466.0" y="260.0" width="464.0" height="136.0" rx="14" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="698.0" y="292.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="18" fill="#dc2626" text-anchor="middle" font-weight="bold">초음파 탐상(UT) — 정답 ④</text>
+<line x1="480.0" y1="310.0" x2="916.0" y2="310.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="668.1" y="326.0" width="59.7" height="24.0" rx="12" fill="#dc2626" stroke="none" stroke-width="0"/>
+<text x="698.0" y="343.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">정답 ④</text>
+<text x="698.0" y="374.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">판과 나란한 면에서 음파가 반사</text>
+<text x="698.0" y="399.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">내부 깊은 평면 박리를 잘 찾음</text>
+<rect x="466.0" y="408.0" width="464.0" height="128.0" rx="14" fill="#fffbeb" stroke="#fcd34d" stroke-width="2"/>
+<text x="698.0" y="440.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="18" fill="#b45309" text-anchor="middle" font-weight="bold">다른 검사는 왜 안 되나</text>
+<line x1="480.0" y1="458.0" x2="916.0" y2="458.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="698.0" y="480.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="normal">RT = 두께 방향 밀도차 → 평면 결함에 약함</text>
+<text x="698.0" y="505.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="normal">MT·PT = 표면에 열린 결함만</text>
+<rect x="32.0" y="568.0" width="896.0" height="54.0" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="480.0" y="600.2" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#7f1d1d" text-anchor="middle" font-weight="bold">정답 ④ 초음파 탐상시험(UT) — 라미네이션은 판 내부의 평면 박리 결함이다 (33-48·48-45)</text>
+<rect x="32.0" y="626.0" width="896.0" height="60.0" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="662.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#334155" text-anchor="middle" font-weight="bold">라미네이션 = 판 내부 평면 박리 → 초음파 탐상(UT) / RT는 평면 결함에 약하고 MT·PT는 표면만</text>
+</svg>

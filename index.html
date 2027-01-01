@@ -751,6 +751,38 @@ img{max-width:100%;height:auto}
 .weakrow .wbar{height:4px;border-radius:99px;background:var(--line);overflow:hidden;margin-top:3px}
 .weakrow .wbar i{display:block;height:100%;background:var(--book-2);border-radius:99px}
 .weakrow .wg{flex:0 0 auto;font-size:11.5px;font-weight:700;color:var(--book);white-space:nowrap}
+
+/* ── v1.0.8: 전체 문항 심화 해설·도해 카드 ── */
+.dx{margin-top:10px}
+.rvfb .dx{margin-top:10px;background:var(--paper);border:1.5px solid var(--line-2);border-radius:16px;padding:13px 13px 14px;box-shadow:var(--shadow)}
+.dx-head{display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin-bottom:7px}
+.dx-k{font-size:11.5px;font-weight:800;letter-spacing:.02em;color:#fff;background:linear-gradient(135deg,#1d4ed8,#2f6f9f);border-radius:999px;padding:3px 10px;white-space:nowrap}
+.dx-ans{font-size:11.5px;font-weight:800;color:var(--ok);background:var(--ok-soft);border:1px solid color-mix(in srgb,var(--ok) 30%,transparent);border-radius:999px;padding:2px 9px;white-space:nowrap}
+.dx-sub{font-size:10.5px;font-weight:800;letter-spacing:.06em;color:var(--steel);margin-bottom:5px}
+.dx-why{font-size:14px;line-height:1.78;color:var(--ink-2);margin:0;overflow-wrap:anywhere}
+.dx-figwrap{margin:12px 0 0;padding:0}
+.dx-fig{display:block;width:100%;background:#fff;border:1px solid var(--line);border-radius:12px;padding:6px}
+.dx-fig:active{transform:scale(.997)}
+.dx-fig img{display:block;width:100%;height:auto;border-radius:8px}
+.dx-fig .zoomhint{display:block;text-align:right;font-size:10.5px;font-weight:700;color:#3f6b7a;padding:5px 4px 1px}
+.dx-cap{margin:6px 2px 0;font-size:11.5px;line-height:1.55;color:var(--muted);overflow-wrap:anywhere}
+.dx-wrong{margin-top:13px;border-top:1px dashed var(--line);padding-top:11px}
+.dx-w{display:flex;gap:8px;align-items:flex-start;padding:6px 0;border-top:1px dashed var(--line);font-size:12.8px;line-height:1.62;color:var(--ink-2)}
+.dx-w:first-of-type{border-top:0;padding-top:0}
+.dx-bub{flex:0 0 auto;width:22px;height:22px;border-radius:50%;display:grid;place-items:center;font-size:11px;font-weight:800;color:#fff;background:var(--bad);margin-top:1px}
+.dx-wt{flex:1 1 auto;min-width:0;overflow-wrap:anywhere}
+.dx-tip{margin-top:12px;display:flex;gap:8px;align-items:flex-start;background:var(--book-soft);border:1px solid color-mix(in srgb,var(--book) 28%,transparent);border-radius:11px;padding:10px 11px}
+.dx-tipk{flex:0 0 auto;font-size:11px;font-weight:800;color:var(--book);white-space:nowrap}
+.dx-tipt{flex:1 1 auto;min-width:0;font-size:12.8px;line-height:1.62;color:var(--ink);font-weight:600;overflow-wrap:anywhere}
+.dx-note{margin:9px 2px 0;font-size:11px;line-height:1.55;color:var(--muted);overflow-wrap:anywhere}
+.dx-notek{display:inline-block;font-weight:800;color:var(--ink-2);border:1px solid var(--line-2);border-radius:5px;padding:0 4px;margin-right:5px;font-size:10px}
+.dx-more{margin-top:10px;border:1px solid var(--line);border-radius:12px;background:var(--paper-2);padding:2px 12px}
+.dx-more summary{font-size:12.5px;font-weight:700;color:var(--steel);padding:10px 0;cursor:pointer;line-height:1.45;overflow-wrap:anywhere}
+.dx-more-body{padding:8px 0 10px;border-top:1px dashed var(--line)}
+.dx-more-body .rvstudy{margin-top:0}
+.dx-more-body .sol-exp{font-size:13.2px;line-height:1.68;color:var(--ink-2);overflow-wrap:anywhere;margin-top:0}
+.dx-more-body .exp{margin-top:0}
+.dxzoom .zoom-stage img{width:1200px}
 </style>
 </head>
 <body>
@@ -759,6 +791,7 @@ img{max-width:100%;height:auto}
 <script src="data.js"></script>
 <script src="study.js"></script>
 <script src="materials.js"></script>
+<script src="explanations.js"></script>
 <script>
 "use strict";
 /* ══════════════════════════════════════════════════════
@@ -771,7 +804,7 @@ const ALL = D.questions;
 const BY_ID = new Map(ALL.map(q => [q.id, q]));
 const SUBJECTS = D.meta.subjects;
 const K = { hist: "cbt_history", wrong: "cbt_wrong_ids", last: "cbt_last_wrong", study: "cbt_study_done", auto: "cbt_exam_auto", session: "cbt_session", review: "cbt_review" };
-const APP_VERSION = "1.0.7";
+const APP_VERSION = "1.0.8";
 const CIRC = ["①", "②", "③", "④"];
 
 function read(k, fb) { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : fb; } catch (e) { return fb; } }
@@ -822,6 +855,11 @@ let oxAns = {};            // OX 문제 번호 -> 고른 답 "O" | "X"
 function matCards(g) { return (MT.topics || []).map((t, i) => [t, i]).filter(x => g === "all" || x[0].g === g); }
 function matQuiz(g) { return (MT.quiz || []).filter(q => g === "all" || (q.g || "재료") === g); }
 function matTopicCount(g) { return matCards(g).reduce((n, x) => n + (x[0].topicIds || []).length, 0); }
+
+/* ── v1.0.8: 전체 1,853문항 심화 해설·도해 (explanations.js) ── */
+const EX = window.CBT_EXPLAIN || {};
+let dxZoom = null;         // {src, alt, title} — 심화 해설 도해 크게 보기
+function explOf(q) { return q ? EX[q.id] || null : null; }
 
 /* ── 풀이 중 자동 저장(localStorage) — 앱을 꺼도 이어서 풀 수 있게 ── */
 function saveSession() {
@@ -1417,7 +1455,7 @@ function askRound(rn) {
   modal = {
     title: `${rn}회 · 최근 ${rec.score}점`,
     body: `<div class="rstat"><div>맞힌 문항<b>${rec.correct != null ? rec.correct : r.count - wids.length} / ${rec.total || r.count}</b></div><div>틀린 문항<b>${wids.length}</b></div></div>
-      <br>어떻게 볼까요? <strong>틀린 문항만 보기</strong>는 해설을 접었다 펼치며, <strong>이 회차 틀린 것만 복습하기</strong>는 학습실 정리와 그림으로 바로 복습합니다.`,
+      <br>어떻게 볼까요? <strong>틀린 문항만 보기</strong>는 해설을 접었다 펼치며, <strong>이 회차 틀린 것만 복습하기</strong>는 심화 해설과 도해로 바로 복습합니다.`,
     klass: "stacked",
     actions: [
       { label: "틀린 문항만 보기", act: "round-wrong", round: rn, primary: true },
@@ -1505,6 +1543,62 @@ function qCardHTML(q, i, ansSel, mode) {
   ${solHTML(q)}`;
 }
 
+/* ─────────────────────────  v1.0.8 전체 문항 심화 해설·도해  ───────────────────────── */
+function aiBtnHTML(q, my) {
+  return `<button class="aibtn" type="button" data-act="ask-ai" data-qid="${esc(q.id)}" data-my="${my == null ? "" : my}">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M15 5.5A2.5 2.5 0 0 0 12.5 3H5a2 2 0 0 0-2 2v7.5A2.5 2.5 0 0 0 5.5 15"/></svg>
+        <span class="albl">AI한테 추가 설명 질문하기 (복사)</span>
+      </button>`;
+}
+/* ① 정답 원리(correct_why) ② 문항별 도해(visual) ③ 보기별 오답 이유(wrong_why) ④ 암기 팁(tip) ⑤ 참고 메모(note) */
+function deepExplainHTML(q) {
+  const e = explOf(q);
+  if (!e) return "";
+  const vis = e.visual && e.visual.file ? e.visual : null;
+  const fig = vis ? `<figure class="dx-figwrap">
+      <button class="dx-fig" type="button" data-act="dx-zoom" data-src="${esc(vis.file)}" data-alt="${esc(vis.alt || "")}" data-title="${esc((q.round ? q.round + "회 " : "") + q.no + "번 심화 도해")}" aria-label="${esc(vis.alt || "도해 크게 보기")}">
+        <img src="${esc(vis.file)}" alt="${esc(vis.alt || "")}" loading="lazy">
+        <span class="zoomhint">🔍 눌러서 크게 보기</span>
+      </button>
+      ${vis.alt ? `<figcaption class="dx-cap">${esc(vis.alt)}</figcaption>` : ""}
+    </figure>` : "";
+  const ww = e.wrong_why || {};
+  const wrong = [1, 2, 3, 4].filter(k => k !== q.ans && ww[String(k)]).map(k =>
+    `<div class="dx-w"><span class="dx-bub" aria-hidden="true">${CIRC[k - 1]}</span><span class="dx-wt">${esc(ww[String(k)])}</span></div>`).join("");
+  const tip = e.tip ? `<div class="dx-tip"><span class="dx-tipk">💡 암기 팁</span><span class="dx-tipt">${esc(e.tip)}</span></div>` : "";
+  const note = e.note ? `<p class="dx-note"><span class="dx-notek">참고</span>${esc(e.note)}</p>` : "";
+  return `<section class="dx" data-dx="${esc(q.id)}">
+    <div class="dx-head"><span class="dx-k">📘 심화 해설</span><span class="dx-ans">정답 ${CIRC[q.ans - 1]}</span></div>
+    <div class="dx-sub">정답 원리 — 왜 이 답일까</div>
+    <p class="dx-why">${esc(e.correct_why)}</p>
+    ${fig}
+    ${wrong ? `<div class="dx-wrong"><div class="dx-sub">보기별 오답 이유</div>${wrong}</div>` : ""}
+    ${tip}
+    ${note}
+  </section>`;
+}
+/* ⑥ 접힌 학습실 핵심 요약 · 기출 원본 해설 ⑦ AI 질문 복사 */
+function dxTailHTML(q, my, opt) {
+  opt = opt || {};
+  const st = studyForQuestion(q);
+  const study = st ? rvStudyHTML(q, { links: !!opt.links }) : "";
+  const expTxt = q.exp ? esc(q.exp) : "이 문항은 아직 해설이 없습니다. 아래 버튼으로 AI에게 원리를 물어보세요.";
+  const expInner = opt.expClass === "exp"
+    ? `<div class="exp"><span class="k">해설 · 원리</span>${expTxt}</div>`
+    : `<div class="sol-exp">${expTxt}</div>`;
+  const mini = MINI_APP ? `<a class="aibtn alt" href="prompt:용접기능장 CBT ${q.round}회 ${q.no}번 문제 해설을 더 쉽게 설명해 줘">피클 채팅으로 바로 물어보기</a>
+        <details class="askraw"><summary>질문 원문 보기 (길게 눌러 복사)</summary><pre>${esc(aiAskText(q, my))}</pre></details>` : "";
+  return `${study ? `<details class="dx-more"${opt.studyId ? ` id="${opt.studyId}"` : ""}>
+      <summary>📖 학습실 핵심 요약 보기 · ${esc(st.t)}</summary>
+      <div class="dx-more-body">${study}</div>
+    </details>` : ""}
+    <details class="dx-more"${opt.expId ? ` id="${opt.expId}"` : ""}${opt.expOpen ? " open" : ""}>
+      <summary>📜 기출 원본 해설 보기</summary>
+      <div class="dx-more-body">${expInner}</div>
+    </details>
+    ${aiBtnHTML(q, my)}${mini}`;
+}
+
 /* ── 문제 풀이 중 정답·해설 바로 보기 — 답안·채점에는 손대지 않는다 ── */
 function solHTML(q) {
   const my = exam ? exam.ans[exam.i] : null;
@@ -1512,7 +1606,6 @@ function solHTML(q) {
   const ansTxt = lblOf(q, q.ans - 1);
   const mine = my == null ? "" : `<span class="my ${my === q.ans ? "ok" : "ng"}">내 선택 ${CIRC[my - 1]} · ${my === q.ans ? "정답" : "오답"}</span>`;
   const res = my == null ? "" : `<div class="solres ${my === q.ans ? "ok" : "ng"}">${my === q.ans ? "✅ 정답이에요" : `❌ 오답이에요 — 정답은 ${CIRC[q.ans - 1]}번`}</div>`;
-  const body = q.exp ? esc(q.exp) : "이 문항은 아직 해설이 없습니다. 아래 버튼으로 AI에게 원리를 물어보세요.";
   return `<div class="solarea" id="solArea">
     <button class="solbtn${shown ? " on" : ""}" type="button" data-act="exam-exp" aria-expanded="${shown}" aria-controls="solBody">
       <span class="ic" aria-hidden="true">📖</span><span class="lbl">${shown ? "정답·해설 숨기기" : "정답·해설 보기"}</span><span class="arw" aria-hidden="true">▼</span>
@@ -1520,11 +1613,8 @@ function solHTML(q) {
     <div class="solbody" id="solBody"${shown ? "" : " hidden"}>
       ${res}
       <div class="sol-ans"><span class="k">정답</span><span class="v">${esc(ansTxt)}</span>${mine}</div>
-      <div class="sol-exp">${body}</div>
-      <button class="aibtn" type="button" data-act="ask-ai" data-qid="${esc(q.id)}" data-my="${my == null ? "" : my}">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M15 5.5A2.5 2.5 0 0 0 12.5 3H5a2 2 0 0 0-2 2v7.5A2.5 2.5 0 0 0 5.5 15"/></svg>
-        <span class="albl">AI한테 추가 설명 질문하기 (복사)</span>
-      </button>
+      ${deepExplainHTML(q)}
+      ${dxTailHTML(q, my, { links: false })}
     </div>
     <button class="autotog${examAuto ? " on" : ""}" type="button" data-act="exam-auto" aria-pressed="${examAuto}"><span class="sw" aria-hidden="true"></span><span>선택하면 바로 정답·해설</span></button>
   </div>`;
@@ -1639,6 +1729,13 @@ function renderLayers() {
         <div class="zoom-hint">손가락으로 밀어 좌우로 볼 수 있어요 · ✕ 또는 뒤로가기로 닫기</div>
       </div>`;
     }
+  }
+  if (dxZoom) {
+    html += `<div class="zoomveil dxzoom" role="dialog" aria-label="심화 도해 크게 보기">
+      <div class="zoom-bar"><b>${esc(dxZoom.title || "심화 도해")}</b><button class="zoom-close" type="button" data-act="dx-zoom-close" aria-label="확대 닫기">✕</button></div>
+      <div class="zoom-stage"><img src="${esc(dxZoom.src)}" alt="${esc(dxZoom.alt || "")}"></div>
+      <div class="zoom-hint">손가락으로 밀어 좌우로 볼 수 있어요 · ✕ 또는 뒤로가기로 닫기</div>
+    </div>`;
   }
   if (modal) {
     html += `<div class="modal-veil"><div class="modal">
@@ -1773,21 +1870,13 @@ function optRowHTML(c, k, my, ans) {
 function qcHTML(it, mode) {
   const q = it.q;
   const opts = q.choices.map((c, k) => optRowHTML(c, k, it.my, q.ans)).join("");
-  const expBody = q.exp
-    ? `<div class="exp"><span class="k">해설 · 원리</span>${esc(q.exp)}</div>`
-    : `<div class="exp none">이 문항은 아직 해설이 없습니다. 아래 버튼으로 AI에게 원리를 물어보세요.</div>`;
   const panel = `<div class="expwrap">
       <button class="expbtn" type="button" data-act="exp-toggle" aria-expanded="false" aria-controls="exp-${esc(q.id)}">
         <span class="lbl">해설 보기</span><span class="arw" aria-hidden="true">▼</span>
       </button>
       <div class="expbody" id="exp-${esc(q.id)}" hidden>
-        ${expBody}
-        <button class="aibtn" type="button" data-act="ask-ai" data-qid="${esc(q.id)}" data-my="${it.my == null ? "" : it.my}">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M15 5.5A2.5 2.5 0 0 0 12.5 3H5a2 2 0 0 0-2 2v7.5A2.5 2.5 0 0 0 5.5 15"/></svg>
-          <span class="albl">AI한테 추가 설명 질문하기 (복사)</span>
-        </button>
-        ${MINI_APP ? `<a class="aibtn alt" href="prompt:용접기능장 CBT ${q.round}회 ${q.no}번 문제 해설을 더 쉽게 설명해 줘">피클 채팅으로 바로 물어보기</a>
-        <details class="askraw"><summary>질문 원문 보기 (길게 눌러 복사)</summary><pre>${esc(aiAskText(q, it.my))}</pre></details>` : ""}
+        ${deepExplainHTML(q)}
+        ${dxTailHTML(q, it.my, { links: false, expClass: "exp" })}
       </div>
     </div>`;
   return `<article class="qcard">
@@ -1817,7 +1906,7 @@ function reviewHTML() {
   <p class="hint">문항마다 <b>해설 보기</b>를 눌러 원리를 확인하고, 막히면 <b>AI한테 추가 설명 질문하기</b>로 복사해 물어보세요.</p>
   <button class="rvgo small" type="button" data-act="round-review" data-round="${v.round}">
     <span class="ic" aria-hidden="true">📖</span>
-    <span class="tx"><b>이 회차 틀린 것만 복습하기 (${v.items.length}문항)</b><span>보기를 고르면 학습실 핵심 정리 + 그림으로 이해하기가 바로 열립니다</span></span>
+    <span class="tx"><b>이 회차 틀린 것만 복습하기 (${v.items.length}문항)</b><span>보기를 고르면 문항별 심화 해설 + 도해가 바로 열립니다</span></span>
     <span class="go" aria-hidden="true">›</span>
   </button>
   ${v.items.map(it => qcHTML(it, "wrong")).join("")}
@@ -1870,7 +1959,7 @@ function resultHTML() {
   const rvCta = wrongItems.length
     ? `<button class="rvgo" type="button" data-act="review-start">
         <span class="ic" aria-hidden="true">📖</span>
-        <span class="tx"><b>틀린 문제만 복습하기 (${wrongItems.length}문항)</b><span>${unansN ? `오답 ${wrongItems.length - unansN} · 미응답 ${unansN} · ` : ""}틀린 것만 다시 풀며 학습실 핵심 정리 + 그림으로 이해하기로 바로 정리</span></span>
+        <span class="tx"><b>틀린 문제만 복습하기 (${wrongItems.length}문항)</b><span>${unansN ? `오답 ${wrongItems.length - unansN} · 미응답 ${unansN} · ` : ""}틀린 것만 다시 풀며 문항별 심화 해설 + 도해로 바로 정리</span></span>
         <span class="go" aria-hidden="true">›</span>
       </button>`
     : `<div class="rvnone" id="rvNone">만점! 복습할 오답이 없어요 🎉</div>`;
@@ -1888,7 +1977,7 @@ function resultHTML() {
   <p class="foot">합격 기준은 100점 만점에 평균 60점 이상이며, 과목별 40% 미만이면 과락입니다. 이 화면의 합격 표시는 총점 60점 기준입니다.</p>`;
 }
 
-/* ─────────────────────────  v1.0.7 복습 모드 (틀린 문제만 다시 풀기 + 학습실·그림 바로 보기)  ───────────────────────── */
+/* ─────────────────────────  v1.0.7 복습 모드 (틀린 문제만 다시 풀기) · v1.0.8 심화 해설·도해 우선 표시  ───────────────────────── */
 function sortQids(ids) {
   return ids.map(id => BY_ID.get(id)).filter(Boolean)
     .sort((a, b) => (a.round - b.round) || (a.no - b.no)).map(q => q.id);
@@ -1946,9 +2035,10 @@ function studyForQuestion(q) {
   for (const r of R.a) { if (r[0].test(label)) return STUDY_BY_ID[r[1]] || null; }
   return null;
 }
-function rvStudyHTML(q) {
+function rvStudyHTML(q, opts) {
   const st = studyForQuestion(q);
   if (!st) return "";
+  const showLinks = !opts || opts.links !== false;
   const mi = MAT_OF_TOPIC[st.id] != null ? MAT_OF_TOPIC[st.id] : null;
   const mt = mi != null ? (MT.topics || [])[mi] : null;
   const why = st.why || [];
@@ -1973,29 +2063,17 @@ function rvStudyHTML(q) {
     ${pts ? `<div class="rvpts">${pts}</div>` : ""}
     ${fbox}
     ${traps ? `<ul class="traps">${traps}</ul>` : ""}
-    <div class="rvdevlinks">
+    ${showLinks ? `<div class="rvdevlinks">
       <button class="mat-more" type="button" data-act="rv-study" data-topic="${esc(st.id)}">📖 이 주제를 학습실에서 전체 보기 ›</button>
       ${mt ? `<button class="mat-more" type="button" data-act="rv-mat" data-i="${mi}">🖼️ 그림 전체 보기 ›</button>` : ""}
-    </div>
+    </div>` : ""}
   </section>`;
 }
 function rvFeedbackHTML(q, my) {
   const ok = my === q.ans;
   const res = `<div class="solres ${ok ? "ok" : "ng"}">${ok ? "✅ 정답이에요" : `❌ 오답이에요 — 정답은 ${CIRC[q.ans - 1]}번`}</div>`;
   const st = studyForQuestion(q);
-  const study = rvStudyHTML(q);
-  const expBody = q.exp ? esc(q.exp) : "이 문항은 아직 해설이 없습니다. 아래 버튼으로 AI에게 원리를 물어보세요.";
-  const expHtml = `<details class="rvexp" id="rvExp"${st ? "" : " open"}>
-    <summary>${st ? "원본 해설 보기" : "원본 해설 보기 (학습실 연결이 없는 문항이라 기출 해설을 바로 보여 드려요)"}</summary>
-    <div class="rvexp-body">
-      <div class="sol-exp">${expBody}</div>
-      <button class="aibtn" type="button" data-act="ask-ai" data-qid="${esc(q.id)}" data-my="${my == null ? "" : my}">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M15 5.5A2.5 2.5 0 0 0 12.5 3H5a2 2 0 0 0-2 2v7.5A2.5 2.5 0 0 0 5.5 15"/></svg>
-        <span class="albl">AI한테 추가 설명 질문하기 (복사)</span>
-      </button>
-    </div>
-  </details>`;
-  return `<div class="rvfb" id="rvFb">${res}${study || `<p class="rvnomatch">이 문항은 연결된 학습실 주제가 없어 기출 해설을 바로 보여 드려요.</p>`}${expHtml}</div>`;
+  return `<div class="rvfb" id="rvFb">${res}${deepExplainHTML(q)}${dxTailHTML(q, my, { links: true, expId: "rvExp", studyId: "rvStudyBox", expOpen: !st })}</div>`;
 }
 function rvCardHTML(q, my) {
   const revealed = my != null;
@@ -2021,7 +2099,7 @@ function rvCardHTML(q, my) {
   <p class="qtext"><span class="qn mono">${String(q.no).padStart(2, "0")}</span>${esc(q.q)}</p>
   ${q.fig ? `<div class="qfig"><img src="${esc(q.fig)}" alt="문제 그림"></div>` : ""}
   <div class="opts" id="rvOpts">${opts}</div>
-  ${revealed ? rvFeedbackHTML(q, my) : `<p class="rvwait">보기를 고르면 정오답과 함께 <b>학습실 핵심 정리 + 그림으로 이해하기</b>가 바로 열립니다. 기출 원본 해설은 맨 아래에 접힌 채로 있어요.</p>`}`;
+  ${revealed ? rvFeedbackHTML(q, my) : `<p class="rvwait">보기를 고르면 정오답과 함께 <b>이 문항의 심화 해설 + 문항별 도해</b>가 바로 열립니다. 학습실 핵심 요약과 기출 원본 해설은 아래에 접혀 있어요.</p>`}`;
 }
 function rvHTML() {
   if (!rve) return homeHTML();
@@ -2034,7 +2112,7 @@ function rvHTML() {
     <button class="iconbtn" data-act="rv-exit" aria-label="복습 나가기">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
     </button>
-    <div class="exam-title"><b>${esc(rve.title)} · 틀린 문제 복습</b><span>보기를 고르면 학습실 정리와 그림이 바로 열려요 · 자동 저장됨</span></div>
+    <div class="exam-title"><b>${esc(rve.title)} · 틀린 문제 복습</b><span>보기를 고르면 심화 해설과 도해가 바로 열려요 · 자동 저장됨</span></div>
     <span class="rvflag">복습</span>
   </div>
   <div class="exam-status">
@@ -2243,7 +2321,7 @@ function weaknessCardHTML() {
     <p class="weak-lead">최근에 푼 회차 기록에서 자주 틀리는 토픽과 문항을 모았어요. 토픽을 누르면 그 토픽에서 틀린 문항만 복습합니다.</p>
     <button class="rvgo weak-main" type="button" data-act="weak-main">
       <span class="ic" aria-hidden="true">🎯</span>
-      <span class="tx"><b>자주 틀리는 문제 집중 복습 (${s.pick.length}문항)</b><span>2회 이상 틀린 문항 + 오답률 높은 토픽 문항을 모은 추천 · 답을 고르면 학습실·그림이 바로 열려요</span></span>
+      <span class="tx"><b>자주 틀리는 문제 집중 복습 (${s.pick.length}문항)</b><span>2회 이상 틀린 문항 + 오답률 높은 토픽 문항을 모은 추천 · 답을 고르면 심화 해설·도해가 바로 열려요</span></span>
       <span class="go" aria-hidden="true">›</span>
     </button>
     <div class="weak-list">${rows}</div>
@@ -2252,6 +2330,7 @@ function weaknessCardHTML() {
 
 /* ─────────────────────────  ROUTER  ───────────────────────── */
 function render() {
+  dxZoom = null;
   app.classList.toggle("no-bottom", view !== "exam" && view !== "rv");
   if (view === "home") app.innerHTML = homeHTML();
   else if (view === "rounds") app.innerHTML = roundsHTML();
@@ -2531,6 +2610,11 @@ function act(a, el) {
     }
     case "mat-zoom": matZoom = Number(el.dataset.i); renderLayers(); break;
     case "mat-zoom-close": matZoom = -1; renderLayers(); break;
+    case "dx-zoom":
+      dxZoom = { src: el.dataset.src, alt: el.dataset.alt || "", title: el.dataset.title || "심화 도해" };
+      renderLayers();
+      break;
+    case "dx-zoom-close": dxZoom = null; renderLayers(); break;
     case "mat-topic": {
       const t = studyTopic(el.dataset.topic);
       if (!t) break;
@@ -2673,6 +2757,7 @@ function notifyNativeHome() {
 window.cbtBack = function () {
   if (modal) { closeModal(); return true; }
   if (sheetOpen) { sheetOpen = false; renderLayers(); return true; }
+  if (dxZoom) { dxZoom = null; renderLayers(); return true; }
   if (matZoom >= 0) { matZoom = -1; renderLayers(); return true; }
   if (exam && exam.paused) { exam.paused = false; saveSession(); renderLayers(); return true; }
   if (view === "exam") { askLeave(); return true; }

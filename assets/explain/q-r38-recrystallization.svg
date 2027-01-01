@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 740" width="960" height="740">
+<rect x="0.0" y="0.0" width="960.0" height="740.0" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="480.0" y="44.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">재결정 온도 — 가공의 경계이자 풀리는 순서</text>
+<text x="480.0" y="76.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#6b7280" text-anchor="middle" font-weight="normal">38-22 열간·냉간가공의 기준(정답 ①) · 38-31 가열 시 변화 순서(정답 ①)</text>
+<line x1="40.0" y1="96.0" x2="920.0" y2="96.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<rect x="30.0" y="110.0" width="443.0" height="216.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="251.5" y="142.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="18" fill="#2563eb" text-anchor="middle" font-weight="bold">38-22 가공의 경계 = 재결정 온도</text>
+<line x1="44.0" y1="160.0" x2="459.0" y2="160.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="185.2" y="176.0" width="132.5" height="24.0" rx="12" fill="#2563eb" stroke="none" stroke-width="0"/>
+<text x="251.5" y="193.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">정답 ① 재결정 온도</text>
+<text x="251.5" y="224.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#2563eb" text-anchor="middle" font-weight="bold">재결정 온도 이상 → 열간가공</text>
+<text x="251.5" y="254.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#2563eb" text-anchor="middle" font-weight="bold">재결정 온도 이하 → 냉간가공</text>
+<rect x="487.0" y="110.0" width="443.0" height="216.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="708.5" y="142.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="18" fill="#475569" text-anchor="middle" font-weight="bold">왜 이 온도인가</text>
+<line x1="501.0" y1="160.0" x2="916.0" y2="160.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="708.5" y="182.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">이상: 변형된 결정이 새로 자라</text>
+<text x="708.5" y="212.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">→ 가공경화가 그대로 풀린다</text>
+<text x="708.5" y="242.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">이하: 가공경화가 남는다</text>
+<text x="480.0" y="350.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="17" fill="#dc2626" text-anchor="middle" font-weight="bold">38-31 가열 시 변화 순서 — 정답 ①</text>
+<rect x="30.0" y="370.0" width="210.0" height="100.0" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="135.0" y="408.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15.5" fill="#dc2626" text-anchor="middle" font-weight="bold">① 내부응력의 제거</text>
+<text x="135.0" y="438.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#5b6472" text-anchor="middle" font-weight="normal">뭉친 힘이 먼저 풀린다</text>
+<line x1="242.0" y1="420.0" x2="258.0" y2="420.0" stroke="#475569" stroke-width="2.5" stroke-linecap="round"/>
+<polygon points="258.0,420.0 250.9,423.8 250.9,416.2" fill="#475569" stroke="none"/>
+<rect x="260.0" y="370.0" width="210.0" height="100.0" rx="12" fill="#eff6ff" stroke="#93c5fd" stroke-width="2"/>
+<text x="365.0" y="408.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15.5" fill="#2563eb" text-anchor="middle" font-weight="bold">② 연화 (회복)</text>
+<text x="365.0" y="438.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#5b6472" text-anchor="middle" font-weight="normal">말랑해진다</text>
+<line x1="472.0" y1="420.0" x2="488.0" y2="420.0" stroke="#475569" stroke-width="2.5" stroke-linecap="round"/>
+<polygon points="488.0,420.0 480.9,423.8 480.9,416.2" fill="#475569" stroke="none"/>
+<rect x="490.0" y="370.0" width="210.0" height="100.0" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="595.0" y="408.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15.5" fill="#dc2626" text-anchor="middle" font-weight="bold">③ 재결정</text>
+<text x="595.0" y="438.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#5b6472" text-anchor="middle" font-weight="normal">새 결정이 자란다</text>
+<line x1="702.0" y1="420.0" x2="718.0" y2="420.0" stroke="#475569" stroke-width="2.5" stroke-linecap="round"/>
+<polygon points="718.0,420.0 710.9,423.8 710.9,416.2" fill="#475569" stroke="none"/>
+<rect x="720.0" y="370.0" width="210.0" height="100.0" rx="12" fill="#eff6ff" stroke="#93c5fd" stroke-width="2"/>
+<text x="825.0" y="408.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15.5" fill="#2563eb" text-anchor="middle" font-weight="bold">④ 결정입자의 성장</text>
+<text x="825.0" y="438.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#5b6472" text-anchor="middle" font-weight="normal">입자가 커져 강도↓</text>
+<rect x="30.0" y="494.0" width="900.0" height="70.0" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="522.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">온도가 더 올라가면 결정입자가 커져 강도는 다시 떨어진다</text>
+<text x="480.0" y="550.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#5b6472" text-anchor="middle" font-weight="normal">재결정 온도 기준: 열간가공(이상) / 냉간가공(이하)</text>
+<rect x="32.0" y="608.0" width="896.0" height="54.0" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="480.0" y="640.2" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#7f1d1d" text-anchor="middle" font-weight="bold">38-22 정답 ① 재결정 온도 / 38-31 정답 ① 내부응력 제거 → 연화 → 재결정 → 결정입자 성장</text>
+<rect x="32.0" y="666.0" width="896.0" height="60.0" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="702.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#334155" text-anchor="middle" font-weight="bold">가공의 경계 = 재결정 온도 / 가열 순서 = 내부응력 제거 → 연화 → 재결정 → 결정입자 성장</text>
+</svg>

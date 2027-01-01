@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" width="960" height="700">
+<rect x="0.0" y="0.0" width="960.0" height="700.0" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="480.0" y="44.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">용접 결함과 원인 — 짝이 맞는 것과 바뀐 것</text>
+<text x="480.0" y="76.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#6b7280" text-anchor="middle" font-weight="normal">변형=과열 / 기공=습기 / 슬래그 혼입=층간 제거 불완전 / 용입부족=수소 과다? (✗)</text>
+<line x1="40.0" y1="96.0" x2="920.0" y2="96.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<rect x="30.0" y="112.0" width="442.0" height="196.0" rx="14" fill="#f0fdf4" stroke="#86efac" stroke-width="2"/>
+<text x="251.0" y="144.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="20" fill="#15803d" text-anchor="middle" font-weight="bold">변형</text>
+<text x="251.0" y="172.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#6b7280" text-anchor="middle" font-weight="normal">원인: 용접부의 과열  ✓</text>
+<line x1="44.0" y1="188.0" x2="458.0" y2="188.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="251.0" y="210.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">입열 과다 → 수축·변형이 커진다</text>
+<rect x="488.0" y="112.0" width="442.0" height="196.0" rx="14" fill="#f0fdf4" stroke="#86efac" stroke-width="2"/>
+<text x="709.0" y="144.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="20" fill="#15803d" text-anchor="middle" font-weight="bold">기공</text>
+<text x="709.0" y="172.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#6b7280" text-anchor="middle" font-weight="normal">원인: 용접봉의 습기  ✓</text>
+<line x1="502.0" y1="188.0" x2="916.0" y2="188.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="709.0" y="210.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">수분 → 수소 → 기공이 생긴다</text>
+<rect x="30.0" y="326.0" width="442.0" height="196.0" rx="14" fill="#f0fdf4" stroke="#86efac" stroke-width="2"/>
+<text x="251.0" y="358.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="20" fill="#15803d" text-anchor="middle" font-weight="bold">슬래그 혼입</text>
+<text x="251.0" y="386.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#6b7280" text-anchor="middle" font-weight="normal">원인: 전층 슬래그 제거 불완전  ✓</text>
+<line x1="44.0" y1="402.0" x2="458.0" y2="402.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="251.0" y="424.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">층과 층 사이에 슬래그가 남는다</text>
+<rect x="488.0" y="326.0" width="442.0" height="196.0" rx="14" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="709.0" y="358.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="20" fill="#dc2626" text-anchor="middle" font-weight="bold">용입부족</text>
+<text x="709.0" y="386.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#6b7280" text-anchor="middle" font-weight="normal">원인: 수소 용해량 과다  ✗</text>
+<line x1="502.0" y1="402.0" x2="916.0" y2="402.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="679.1" y="418.0" width="59.7" height="24.0" rx="12" fill="#dc2626" stroke="none" stroke-width="0"/>
+<text x="709.0" y="435.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">정답 ④</text>
+<text x="709.0" y="466.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">수소 과다 → 기공·균열의 원인</text>
+<text x="709.0" y="492.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#dc2626" text-anchor="middle" font-weight="bold">용입부족 = 전류 부족·속도 과다·홈 불량·아크 길게</text>
+<rect x="32.0" y="568.0" width="896.0" height="54.0" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="480.0" y="600.2" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#7f1d1d" text-anchor="middle" font-weight="bold">정답 ④ 용입부족—수소 용해량 과다 — 수소 과다는 기공·균열의 원인이지 용입부족이 아니다</text>
+<rect x="32.0" y="626.0" width="896.0" height="60.0" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="662.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#334155" text-anchor="middle" font-weight="bold">변형=과열 · 기공=습기 · 슬래그 혼입=층간 제거 불완전 / 용입부족=전류↓·속도↑·홈 불량·아크 길게</text>
+</svg>

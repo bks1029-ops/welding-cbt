@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" width="960" height="700">
+<rect x="0.0" y="0.0" width="960.0" height="700.0" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="480.0" y="44.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">PERT/CPM 주공정 — 가장 긴 경로가 전체 공기를 정한다</text>
+<text x="480.0" y="76.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#6b7280" text-anchor="middle" font-weight="normal">화살표 옆 숫자는 활동시간 — 시작 ①에서 끝 ④까지 각 경로의 합을 비교</text>
+<line x1="40.0" y1="96.0" x2="920.0" y2="96.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<line x1="144.0" y1="260.0" x2="356.0" y2="260.0" stroke="#475569" stroke-width="3" stroke-linecap="round"/>
+<polygon points="356.0,260.0 347.2,264.7 347.2,255.3" fill="#475569" stroke="none"/>
+<line x1="144.0" y1="248.0" x2="356.0" y2="160.0" stroke="#475569" stroke-width="3" stroke-linecap="round"/>
+<polygon points="356.0,160.0 349.6,167.7 346.0,159.0" fill="#475569" stroke="none"/>
+<line x1="380.0" y1="236.0" x2="380.0" y2="180.0" stroke="#475569" stroke-width="3" stroke-linecap="round"/>
+<polygon points="380.0,180.0 384.7,188.8 375.3,188.8" fill="#475569" stroke="none"/>
+<line x1="404.0" y1="260.0" x2="616.0" y2="260.0" stroke="#475569" stroke-width="3" stroke-linecap="round"/>
+<polygon points="616.0,260.0 607.2,264.7 607.2,255.3" fill="#475569" stroke="none"/>
+<text x="220.0" y="190.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="18" fill="#475569" text-anchor="middle" font-weight="bold">5</text>
+<text x="510.0" y="286.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="18" fill="#475569" text-anchor="middle" font-weight="bold">8</text>
+<line x1="120.0" y1="284.0" x2="120.0" y2="400.0" stroke="#475569" stroke-width="3" stroke-linecap="round"/>
+<line x1="120.0" y1="400.0" x2="628.0" y2="400.0" stroke="#475569" stroke-width="3" stroke-linecap="round"/>
+<line x1="640.0" y1="400.0" x2="640.0" y2="286.0" stroke="#475569" stroke-width="3" stroke-linecap="round"/>
+<polygon points="640.0,286.0 644.7,294.8 635.3,294.8" fill="#475569" stroke="none"/>
+<text x="380.0" y="426.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="18" fill="#475569" text-anchor="middle" font-weight="bold">5</text>
+<line x1="144.0" y1="260.0" x2="356.0" y2="260.0" stroke="#dc2626" stroke-width="5" stroke-linecap="round"/>
+<polygon points="356.0,260.0 344.5,266.1 344.5,253.9" fill="#dc2626" stroke="none"/>
+<line x1="380.0" y1="236.0" x2="380.0" y2="180.0" stroke="#dc2626" stroke-width="5" stroke-linecap="round"/>
+<polygon points="380.0,180.0 386.1,191.5 373.9,191.5" fill="#dc2626" stroke="none"/>
+<line x1="400.0" y1="160.0" x2="616.0" y2="246.0" stroke="#dc2626" stroke-width="5" stroke-linecap="round"/>
+<polygon points="616.0,246.0 603.1,247.4 607.6,236.1" fill="#dc2626" stroke="none"/>
+<text x="250.0" y="242.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="18" fill="#dc2626" text-anchor="middle" font-weight="bold">3</text>
+<text x="406.0" y="216.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="18" fill="#dc2626" text-anchor="middle" font-weight="bold">7</text>
+<text x="520.0" y="190.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="18" fill="#dc2626" text-anchor="middle" font-weight="bold">2</text>
+<circle cx="120.0" cy="260.0" r="24.0" fill="#ffffff" stroke="#dc2626" stroke-width="3"/>
+<text x="120.0" y="268.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="20" fill="#1f2937" text-anchor="middle" font-weight="bold">1</text>
+<circle cx="380.0" cy="260.0" r="24.0" fill="#ffffff" stroke="#dc2626" stroke-width="3"/>
+<text x="380.0" y="268.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="20" fill="#1f2937" text-anchor="middle" font-weight="bold">2</text>
+<circle cx="380.0" cy="150.0" r="24.0" fill="#ffffff" stroke="#dc2626" stroke-width="3"/>
+<text x="380.0" y="158.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="20" fill="#1f2937" text-anchor="middle" font-weight="bold">3</text>
+<circle cx="640.0" cy="260.0" r="24.0" fill="#ffffff" stroke="#dc2626" stroke-width="3"/>
+<text x="640.0" y="268.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="20" fill="#1f2937" text-anchor="middle" font-weight="bold">4</text>
+<rect x="60.0" y="452.0" width="840.0" height="108.0" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="90.0" y="480.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#2563eb" text-anchor="start" font-weight="bold">경로별 활동시간 합</text>
+<text x="90.0" y="512.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#475569" text-anchor="start" font-weight="normal">①-④ = 5</text>
+<text x="90.0" y="540.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#475569" text-anchor="start" font-weight="normal">①-③-④ = 5+2 = 7</text>
+<text x="470.0" y="512.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#475569" text-anchor="start" font-weight="normal">①-②-④ = 3+8 = 11</text>
+<text x="470.0" y="540.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#dc2626" text-anchor="start" font-weight="bold">①-②-③-④ = 3+7+2 = 12 ★ 주공정 (정답 ②)</text>
+<rect x="32.0" y="568.0" width="896.0" height="54.0" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="480.0" y="600.2" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#7f1d1d" text-anchor="middle" font-weight="bold">정답 ② ①-②-③-④ — 합 12로 가장 길다 (①-②-④=11, ①-③-④=7, ①-④=5)</text>
+<rect x="32.0" y="626.0" width="896.0" height="60.0" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="662.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#334155" text-anchor="middle" font-weight="bold">주공정 = 시작→끝 경로 중 활동시간 합이 가장 긴 길 / ①-②-③-④ = 3+7+2 = 12</text>
+</svg>

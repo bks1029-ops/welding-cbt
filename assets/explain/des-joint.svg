@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+<rect width="1200" height="760" fill="#f7f9fc"/>
+<text x="60" y="72" font-size="40" font-weight="bold" fill="#1f2937" style="font-family:'Noto Sans CJK KR',sans-serif">이음과 강도 — 힘은 '목'과 '단면'이 받는다</text>
+<text x="60" y="112" font-size="24" fill="#5b6472" style="font-family:'Noto Sans CJK KR',sans-serif">홈 형상은 두께로, 강도는 단면적으로</text>
+<rect x="60" y="150" width="460" height="330" rx="16" fill="#fff" stroke="#cbd5e1" stroke-width="2"/>
+<text x="290" y="196" font-size="26" fill="#1f2937" text-anchor="middle" font-weight="bold" style="font-family:'Noto Sans CJK KR',sans-serif">필릿 이음 — 목두께가 받는다</text>
+<rect x="150" y="250" width="60" height="180" fill="#cbd5e1"/>
+<rect x="210" y="370" width="240" height="60" fill="#cbd5e1"/>
+<polygon points="210,370 210,270 310,370" fill="#ea580c"/>
+<line x1="210" y1="370" x2="260" y2="320" stroke="#fff" stroke-width="5" stroke-dasharray="8 6"/>
+<text x="395" y="300" font-size="23" fill="#5b6472" text-anchor="middle"  style="font-family:'Noto Sans CJK KR',sans-serif">다리 길이</text>
+<text x="395" y="332" font-size="23" fill="#dc2626" text-anchor="middle" font-weight="bold" style="font-family:'Noto Sans CJK KR',sans-serif">목두께 =</text>
+<text x="395" y="364" font-size="26" fill="#dc2626" text-anchor="middle" font-weight="bold" style="font-family:'Noto Sans CJK KR',sans-serif">0.707 × 다리</text>
+<text x="290" y="462" font-size="23" fill="#5b6472" text-anchor="middle"  style="font-family:'Noto Sans CJK KR',sans-serif">강도 = 응력 × 목두께 × 길이</text>
+<rect x="560" y="150" width="580" height="330" rx="16" fill="#fff" stroke="#cbd5e1" stroke-width="2"/>
+<text x="850" y="196" font-size="26" fill="#1f2937" text-anchor="middle" font-weight="bold" style="font-family:'Noto Sans CJK KR',sans-serif">홈 형상 — 판 두께로 고른다 (mm)</text>
+<text x="640" y="240" font-size="23" fill="#1f2937" text-anchor="end" font-weight="bold" style="font-family:'Noto Sans CJK KR',sans-serif">I형</text>
+<rect x="690" y="218" width="42" height="28" rx="6" fill="#0d9488"/>
+<text x="746.0" y="240" font-size="22" fill="#5b6472" text-anchor="start"  style="font-family:'Noto Sans CJK KR',sans-serif">6 이하</text>
+<text x="640" y="288" font-size="23" fill="#1f2937" text-anchor="end" font-weight="bold" style="font-family:'Noto Sans CJK KR',sans-serif">V형</text>
+<rect x="732" y="266" width="91" height="28" rx="6" fill="#2563eb"/>
+<text x="837.0" y="288" font-size="22" fill="#5b6472" text-anchor="start"  style="font-family:'Noto Sans CJK KR',sans-serif">6~19</text>
+<text x="640" y="336" font-size="23" fill="#1f2937" text-anchor="end" font-weight="bold" style="font-family:'Noto Sans CJK KR',sans-serif">반V형</text>
+<rect x="753" y="314" width="35" height="28" rx="6" fill="#7c3aed"/>
+<text x="802.0" y="336" font-size="22" fill="#5b6472" text-anchor="start"  style="font-family:'Noto Sans CJK KR',sans-serif">9~14</text>
+<text x="640" y="384" font-size="23" fill="#1f2937" text-anchor="end" font-weight="bold" style="font-family:'Noto Sans CJK KR',sans-serif">X형</text>
+<rect x="816" y="362" width="70" height="28" rx="6" fill="#ea580c"/>
+<text x="900.0" y="384" font-size="22" fill="#5b6472" text-anchor="start"  style="font-family:'Noto Sans CJK KR',sans-serif">18~28</text>
+<text x="640" y="432" font-size="23" fill="#1f2937" text-anchor="end" font-weight="bold" style="font-family:'Noto Sans CJK KR',sans-serif">U형</text>
+<rect x="802" y="410" width="238" height="28" rx="6" fill="#dc2626"/>
+<text x="1054.0" y="432" font-size="22" fill="#5b6472" text-anchor="start"  style="font-family:'Noto Sans CJK KR',sans-serif">16~50</text>
+<text x="850" y="462" font-size="23" fill="#ea580c" text-anchor="middle" font-weight="bold" style="font-family:'Noto Sans CJK KR',sans-serif">19mm 알루미늄 양면 TIG → X형</text>
+<rect x="60" y="516" width="1080" height="150" rx="16" fill="#eff6ff" stroke="#93c5fd" stroke-width="2"/>
+<text x="600" y="562" font-size="28" fill="#2563eb" text-anchor="middle" font-weight="bold" style="font-family:'Noto Sans CJK KR',sans-serif">이음효율(%) = 용접시험편 인장강도 ÷ 모재 인장강도 × 100</text>
+<text x="600" y="606" font-size="24" fill="#1f2937" text-anchor="middle"  style="font-family:'Noto Sans CJK KR',sans-serif">예: 300 ÷ 450 × 100 = 66.7%   (분자는 시험편! 뒤집으면 150%)</text>
+<text x="600" y="646" font-size="22" fill="#5b6472" text-anchor="middle"  style="font-family:'Noto Sans CJK KR',sans-serif">맞대기 = 두께 × 길이 · 필릿 = 목두께 × 길이 · 안전율 = 기준강도 ÷ 허용응력</text>
+<text x="60" y="716" font-size="22" fill="#5b6472" text-anchor="start"  style="font-family:'Noto Sans CJK KR',sans-serif">함정: 목두께에 다리 길이를 그대로 넣지 말 것 — 0.707을 곱한다</text>
+</svg>

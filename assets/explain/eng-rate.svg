@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600">
+<rect x="0" y="0" width="960" height="600" fill="#ffffff"/>
+<text x="480.0" y="44" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">허용사용률 — 10분 중 몇 분 일하나</text>
+<text x="480.0" y="78" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="17" fill="#6b7280" text-anchor="middle">발열은 전류의 제곱(I²R) · 전류를 낮추면 사용률은 제곱으로 늘어난다</text>
+<line x1="40" y1="96" x2="920" y2="96" stroke="#cbd5e1" stroke-width="2"/>
+<text x="60" y="140" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="20" fill="#1f2937" text-anchor="start" font-weight="bold">정격사용률 40% = 10분 사이클</text>
+<rect x="60" y="158" width="80" height="64" rx="8" fill="#ea580c" stroke="#cbd5e1" stroke-width="2"/>
+<text x="100" y="198" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="bold">1분</text>
+<rect x="144" y="158" width="80" height="64" rx="8" fill="#ea580c" stroke="#cbd5e1" stroke-width="2"/>
+<text x="184" y="198" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="bold">2분</text>
+<rect x="228" y="158" width="80" height="64" rx="8" fill="#ea580c" stroke="#cbd5e1" stroke-width="2"/>
+<text x="268" y="198" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="bold">3분</text>
+<rect x="312" y="158" width="80" height="64" rx="8" fill="#ea580c" stroke="#cbd5e1" stroke-width="2"/>
+<text x="352" y="198" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="bold">4분</text>
+<rect x="396" y="158" width="80" height="64" rx="8" fill="#e5e7eb" stroke="#cbd5e1" stroke-width="2"/>
+<text x="436" y="198" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="17" fill="#6b7280" text-anchor="middle" font-weight="bold">5분</text>
+<rect x="480" y="158" width="80" height="64" rx="8" fill="#e5e7eb" stroke="#cbd5e1" stroke-width="2"/>
+<text x="520" y="198" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="17" fill="#6b7280" text-anchor="middle" font-weight="bold">6분</text>
+<rect x="564" y="158" width="80" height="64" rx="8" fill="#e5e7eb" stroke="#cbd5e1" stroke-width="2"/>
+<text x="604" y="198" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="17" fill="#6b7280" text-anchor="middle" font-weight="bold">7분</text>
+<rect x="648" y="158" width="80" height="64" rx="8" fill="#e5e7eb" stroke="#cbd5e1" stroke-width="2"/>
+<text x="688" y="198" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="17" fill="#6b7280" text-anchor="middle" font-weight="bold">8분</text>
+<rect x="732" y="158" width="80" height="64" rx="8" fill="#e5e7eb" stroke="#cbd5e1" stroke-width="2"/>
+<text x="772" y="198" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="17" fill="#6b7280" text-anchor="middle" font-weight="bold">9분</text>
+<rect x="816" y="158" width="80" height="64" rx="8" fill="#e5e7eb" stroke="#cbd5e1" stroke-width="2"/>
+<text x="856" y="198" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="17" fill="#6b7280" text-anchor="middle" font-weight="bold">10분</text>
+<text x="228" y="252" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="19" fill="#ea580c" text-anchor="middle" font-weight="bold">용접 4분</text>
+<text x="648" y="252" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="19" fill="#6b7280" text-anchor="middle" font-weight="bold">휴식 6분 (식히는 시간)</text>
+<rect x="60" y="282" width="840" height="86" rx="14" fill="#fef3c7" stroke="#f59e0b" stroke-width="2"/>
+<text x="480" y="318" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="24" fill="#1f2937" text-anchor="middle" font-weight="bold">허용사용률(%) = 정격사용률 × (정격전류 ÷ 실제전류)²</text>
+<text x="480" y="350" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="18" fill="#dc2626" text-anchor="middle" font-weight="bold">기준은 하루 8시간이 아니라 10분!</text>
+<rect x="60" y="392" width="400" height="150" rx="14" fill="#f3f6fb" stroke="#2563eb" stroke-width="2"/>
+<text x="260" y="428" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="20" fill="#2563eb" text-anchor="middle" font-weight="bold">예: 정격 250A · 40%</text>
+<text x="260" y="466" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="18" fill="#1f2937" text-anchor="middle">200A로 쓰면 발열 (200/250)² = 0.64배</text>
+<text x="260" y="502" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="24" fill="#1f2937" text-anchor="middle" font-weight="bold">40 × (250÷200)² = 62.5%</text>
+<rect x="500" y="392" width="400" height="150" rx="14" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<text x="700" y="428" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="20" fill="#dc2626" text-anchor="middle" font-weight="bold">함정</text>
+<text x="700" y="466" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="19" fill="#1f2937" text-anchor="middle" font-weight="bold">제곱을 빼먹으면 50% ← 오답</text>
+<text x="700" y="502" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="18" fill="#1f2937" text-anchor="middle">전류를 높이면 사용률은 줄어든다</text>
+<text x="480" y="578" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="17" fill="#6b7280" text-anchor="middle">비유: 1톤 트럭에 500kg만 실으면 더 자주 왕복해도 된다 — 짐(전류)을 덜 실은 것</text>
+</svg>

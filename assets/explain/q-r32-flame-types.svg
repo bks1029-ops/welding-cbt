@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" width="960" height="700">
+<rect x="0.0" y="0.0" width="960.0" height="700.0" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="480.0" y="44.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">산소-아세틸렌 불꽃 3형제 — 페더가 있으면 탄화불꽃</text>
+<text x="480.0" y="76.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#6b7280" text-anchor="middle" font-weight="normal">O2 : C2H2 비와 불꽃 모양으로 가른다 — 표준 · 산화 · 탄화</text>
+<line x1="40.0" y1="96.0" x2="920.0" y2="96.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<rect x="34.0" y="112.0" width="280.0" height="480.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="174.0" y="146.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="21" fill="#2563eb" text-anchor="middle" font-weight="bold">표준불꽃</text>
+<text x="174.0" y="170.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#6b7280" text-anchor="middle" font-weight="normal">O2 : C2H2 = 1 : 1</text>
+<line x1="50.0" y1="182.0" x2="298.0" y2="182.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="163.0" y="352.0" width="22.0" height="26.0" rx="3" fill="#64748b" stroke="#334155" stroke-width="1.5"/>
+<text x="174.0" y="398.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12" fill="#6b7280" text-anchor="middle" font-weight="normal">토치</text>
+<ellipse cx="174.0" cy="272.0" rx="52.0" ry="82.0" fill="#dbeafe" stroke="#60a5fa" stroke-width="2"/>
+<polygon points="174.0,216.0 159.0,354.0 189.0,354.0" fill="#ffffff" stroke="#94a3b8" stroke-width="2" stroke-linejoin="round"/>
+<text x="174.0" y="312.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="bold">백심</text>
+<text x="174.0" y="436.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="bold">백심·속불꽃·겉불꽃 3부분</text>
+<text x="174.0" y="478.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#5b6472" text-anchor="middle" font-weight="normal">일반 용접의 기준 불꽃</text>
+<rect x="340.0" y="112.0" width="280.0" height="480.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="146.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="21" fill="#2563eb" text-anchor="middle" font-weight="bold">산화불꽃</text>
+<text x="480.0" y="170.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#6b7280" text-anchor="middle" font-weight="normal">산소 과잉 (1.15~1.2 : 1)</text>
+<line x1="356.0" y1="182.0" x2="604.0" y2="182.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="469.0" y="352.0" width="22.0" height="26.0" rx="3" fill="#64748b" stroke="#334155" stroke-width="1.5"/>
+<text x="480.0" y="398.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12" fill="#6b7280" text-anchor="middle" font-weight="normal">토치</text>
+<ellipse cx="480.0" cy="278.0" rx="40.0" ry="74.0" fill="#dbeafe" stroke="#60a5fa" stroke-width="2"/>
+<polygon points="480.0,226.0 469.0,354.0 491.0,354.0" fill="#ffffff" stroke="#94a3b8" stroke-width="2" stroke-linejoin="round"/>
+<text x="480.0" y="312.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#334155" text-anchor="middle" font-weight="bold">백심</text>
+<text x="480.0" y="204.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#2563eb" text-anchor="middle" font-weight="bold">작고 뾰족</text>
+<text x="480.0" y="436.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="bold">산소가 많아 백심이 작고 뾰족</text>
+<text x="480.0" y="478.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#5b6472" text-anchor="middle" font-weight="normal">황동·청동 등 구리합금 용접</text>
+<rect x="646.0" y="112.0" width="280.0" height="480.0" rx="14" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+<text x="786.0" y="146.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="21" fill="#dc2626" text-anchor="middle" font-weight="bold">탄화불꽃</text>
+<text x="786.0" y="170.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#6b7280" text-anchor="middle" font-weight="normal">아세틸렌 과잉</text>
+<line x1="662.0" y1="182.0" x2="910.0" y2="182.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="775.0" y="352.0" width="22.0" height="26.0" rx="3" fill="#64748b" stroke="#334155" stroke-width="1.5"/>
+<text x="786.0" y="398.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12" fill="#6b7280" text-anchor="middle" font-weight="normal">토치</text>
+<ellipse cx="786.0" cy="272.0" rx="52.0" ry="82.0" fill="#dbeafe" stroke="#60a5fa" stroke-width="2"/>
+<polygon points="786.0,204.0 760.0,354.0 812.0,354.0" fill="#fef08a" stroke="#eab308" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="786.0,228.0 773.0,354.0 799.0,354.0" fill="#ffffff" stroke="#94a3b8" stroke-width="2" stroke-linejoin="round"/>
+<text x="846.0" y="250.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#b45309" text-anchor="start" font-weight="bold">페더</text>
+<text x="846.0" y="268.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12" fill="#b45309" text-anchor="start" font-weight="normal">(제3의 불꽃)</text>
+<rect x="756.1" y="408.0" width="59.7" height="26.0" rx="13" fill="#dc2626" stroke="none" stroke-width="0"/>
+<text x="786.0" y="427.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">정답 ④</text>
+<text x="786.0" y="462.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="bold">백심 밖에 밝은 페더가 나타남</text>
+<text x="786.0" y="500.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#7f1d1d" text-anchor="middle" font-weight="normal">침탄작용 — 주철·스텔라이트, 알루미늄</text>
+<text x="786.0" y="520.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#7f1d1d" text-anchor="middle" font-weight="normal">산화막 제거</text>
+<rect x="32.0" y="626.0" width="896.0" height="60.0" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="662.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#334155" text-anchor="middle" font-weight="bold">백심 밖 밝은 깃털(아세틸렌 페더) = 탄화불꽃 — 산소 과잉은 산화불꽃 (36-08·37-22)</text>
+</svg>

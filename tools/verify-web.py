@@ -297,7 +297,7 @@ def main():
         page.goto(BASE + 'download.html', wait_until='load')
         page.wait_for_timeout(300)
         href = page.get_attribute('#apkBtn', 'href')
-        check('APK 링크 경로', href.endswith('downloads/welding-cbt-v1.0.7.apk'), href)
+        check('APK 링크 경로', href.endswith('downloads/welding-cbt-v1.0.8.apk'), href)
         apk_url = href if href.startswith('http') else BASE + href.lstrip('./')
         resp = page.request.get(apk_url)
         check('APK 200 OK', resp.status == 200, str(resp.status))

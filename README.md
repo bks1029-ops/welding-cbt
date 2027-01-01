@@ -11,9 +11,9 @@
 | 저장소 | `bks1029-ops/welding-cbt` (public, `main` → GitHub Pages) |
 | 앱 이름 | **용접기능장 CBT** |
 | 패키지(applicationId) | `com.bks892.weldingcbt` |
-| 버전 | versionCode `8` · versionName `1.0.7` |
+| 버전 | versionCode `9` · versionName `1.0.8` |
 | SDK | minSdk 24 · targetSdk 36 · compileSdk 36 |
-| APK | `downloads/welding-cbt-v1.0.7.apk` (8.36MB · SHA-256 `5711e1140930d54d658413adaac7943c0fe4902009bb478d606e79d9ea173bc2`) |
+| APK | `downloads/welding-cbt-v1.0.8.apk` (14.62MB · SHA-256 `8b837af750a5c33f23ee636a7ae76f5eacdfd786f72bc13d8d202d8fe967970e`) |
 | 진입 화면 | `https://appassets.androidplatform.net/assets/www/index.html` (WebViewAssetLoader) |
 
 ## 파일
@@ -24,12 +24,16 @@
 | `data.js` | `questions.json` + 그림 137장(base64) — `pack.py`가 만든다 |
 | `study.js` | 학습실 30주제 원고(원리·함정·기출 ID·빈도) — `tools/build_study.py`가 `questions.json`과 대조해 만든다 |
 | `materials.js` | 그림으로 이해하기 · 전 30토픽 — 도해 29장 요약 + 함정 OX 퀴즈 96문제(정답·해설). `tools/build_materials.py`가 ai-collab-hub 정리본 MD에서 만든다 |
+| `explanations.js` | **전체 1,853문항 심화 해설** — id → `{correct_why, wrong_why{보기번호}, tip, note?, visual{file,alt}?}`. `tools/build_explanations.py`가 ai-collab-hub `all-1853-v1.json`(커밋 e907807)에서 만든다 |
+| `assets/explain/*.svg` | **문항별 심화 도해 781장**(벡터 SVG 4.12MB) — 해설이 실제 참조하는 도해만 추출. 원본 PNG 변환본 47.6MB보다 11배 가볍고 확대해도 선명 |
 | `assets/materials/*.png` | 개념 도해 29장 — 기존 용접재료 5장(2778px) + 신규 24장(2000px · 256색 팔레트 PNG) |
 | `tools/study_topics.py` | 학습실 30주제 원고(편집용) |
 | `tools/build_study.py` | 원고 검증(문항 ID·빈도) → `study.js` 생성 |
 | `tools/verify-study.py` | 학습실 검증 — 홈 진입·필터·상세·기출 정답·이해 완료·뒤로가기·콘솔·가로 넘침 (`--live` 가능) |
 | `tools/verify-v105.py` | v1.0.5 검증 — 그림 5주제·OX 24·문제 풀이 중 정답·해설·오타 수정·기존 흐름 회귀 (`--live` 가능) |
 | `tools/build_materials.py` | 그림으로 이해하기 데이터 생성 — ai-collab-hub 정리본 MD 3개 → `materials.js`(30토픽·OX 96) + 도해 SVG 24장 → PNG 렌더(`--render`) |
+| `tools/build_explanations.py` | 심화 해설·도해 번들 생성 — `all-1853-v1.json` 검증(1,853 ID·정답·wrong_why 3개) → `explanations.js` + `assets/explain/*.svg` |
+| `tools/verify-v108.py` | v1.0.8 검증 — 1,853/1,853 심화 해설 로드·깨진 도해 0 · 대표 문항(31-01·31-05·75-48·66-36·59-41·53-30·67-51·none 78-02) · 시험·복습·오답 노트·결과 화면 심화 카드·확대 모달·회귀 (`--live` 가능) |
 | `tools/verify-v106.py` | v1.0.6 회귀 검증 — 30토픽 29장 로드·챕터 필터·학습실 30주제 바로가기·OX 96문제·즉시 정오답 피드백(기본 ON)·오답 노트·회귀 (`--live` 가능) |
 | `tools/verify-v107.py` | v1.0.7 검증 — 75-48 표준 기호·볼록 오타·용접 두께 6.4mm·하단 v1.0.7·복습 모드(학습실·그림 즉시 표시·원본 해설 접힘·남은 오답 다시 복습)·자동 저장 이어서 풀기 (`--live` 가능) |
 | `questions.json` | 문항 원본(편집용). 회차를 추가하면 `pack.py`로 `data.js` 재생성 |
@@ -47,6 +51,13 @@
 | `downloads/` | 배포한 APK 보관 |
 
 ## 웹/앱 공통 동작
+
+* **📘 전 문항 심화 해설 + 문항별 도해(v1.0.8)**: 31회차 1,853문항 전부에 `explanations.js`의 이해용 심화 해설이 붙는다.
+  카드 구성은 ① **정답 원리**(`correct_why` — 왜 이 답인가) ② **문항별 도해**(`visual.file`, 있으면; 탭하면 확대 모달, `alt` 캡션) ③ **보기별 오답 이유**(`wrong_why` — 정답을 뺀 ①~④ 3개) ④ **암기 팁**(`tip`) ⑤ **원문 참고 메모**(`note`, 있을 때만).
+  기존 **학습실 핵심 요약**과 **기출 원본 해설**(`exp`)은 카드 아래 `details`로 접혀 있고, **AI 질문 복사** 버튼은 그대로 있다.
+  도해가 있는 1,602문항(고유 도해 781장, 벡터 SVG), 없는 `none` 유형 251문항은 도해 없이 원리·오답 이유·팁만 표시한다.
+  이 카드는 **일반 시험**(`[정답·해설 보기]` 펼침 / `선택하면 바로 정답·해설` ON), **틀린 문제만 복습하기**(보기를 고르면 가장 먼저), **약점 집중 복습**, 결과·오답 노트의 **[해설 보기]**에서 모두 같은 모양으로 열린다.
+  확대 모달은 `dxZoom`(✕·뒤로가기로 닫힘) — 도해는 1200px 폭으로 보여 주고 좌우로 밀어 본다.
 
 * **📖 틀린 문제만 복습하기(v1.0.7)**: 회차 시험을 최종 제출한 결과 화면의 주 버튼 **틀린 문제만 복습하기 (N문항)**(오답+미응답)으로 들어간다.
   틀린 문항만 순서대로 다시 풀고(`1 / N` · `복습` 배지), 보기를 고르면 정·오답 배지와 함께 **학습실 핵심 정리 + 그림으로 이해하기 도해**가 바로 열린다(도해를 누르면 크게 보기).

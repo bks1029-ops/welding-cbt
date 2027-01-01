@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="660" viewBox="0 0 960 660">
+<rect x="0" y="0" width="960" height="660" fill="#ffffff"/>
+<text x="480.0" y="44" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">가스용접 · 절단 — 녹이는 게 아니라 태워서 자른다</text>
+<text x="480.0" y="78" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="17" fill="#6b7280" text-anchor="middle">표준불꽃 O2:C2H2 = 1:1 · 백심 약 3,000℃</text>
+<line x1="40" y1="96" x2="920" y2="96" stroke="#cbd5e1" stroke-width="2"/>
+<rect x="60" y="120" width="400" height="260" rx="14" fill="#f3f6fb" stroke="#ea580c" stroke-width="2"/>
+<polygon points="110,250 360,195 360,305" fill="#fde68a" stroke="#ea580c" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="110,250 270,222 270,278" fill="#ffffff" stroke="#2563eb" stroke-width="2" stroke-linejoin="round"/>
+<text x="230" y="257" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">백심</text>
+<text x="318" y="244" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="15" fill="#ea580c" text-anchor="middle" font-weight="bold">겉불꽃</text>
+<text x="260" y="340" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">백심 약 3,000℃ · 전체 3,100~3,400℃</text>
+<text x="260" y="368" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="15" fill="#6b7280" text-anchor="middle">산소 많으면 산화불꽃 · 아세틸렌 많으면 탄화불꽃</text>
+<rect x="500" y="120" width="400" height="260" rx="14" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+<text x="700" y="158" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="19" fill="#16a34a" text-anchor="middle" font-weight="bold">가스절단 두 조건 (부등호 주의)</text>
+<text x="700" y="208" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="20" fill="#1f2937" text-anchor="middle" font-weight="bold">모재 착화온도  &lt;  모재 융점</text>
+<text x="700" y="240" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="15" fill="#6b7280" text-anchor="middle">먼저 불붙어야 탄다</text>
+<text x="700" y="292" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="20" fill="#1f2937" text-anchor="middle" font-weight="bold">산화물 융점  &lt;  모재 융점</text>
+<text x="700" y="324" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="15" fill="#6b7280" text-anchor="middle">재가 먼저 녹아 날아가야 한다</text>
+<rect x="60" y="404" width="840" height="96" rx="14" fill="#f3f6fb" stroke="#2563eb" stroke-width="2"/>
+<text x="480" y="442" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="19" fill="#1f2937" text-anchor="middle" font-weight="bold">표준 드래그 = 판 두께 ÷ 5   (12.7mm → 약 2.5mm · 25.4mm → 약 5.1mm)</text>
+<text x="480" y="476" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="17" fill="#6b7280" text-anchor="middle">절단팁: 동심형(프랑스식)=곡선 유리 · 이심형(독일식)=직선 유리</text>
+<rect x="60" y="524" width="840" height="110" rx="14" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+<text x="480" y="560" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="16" fill="#dc2626" text-anchor="middle" font-weight="bold">아세틸렌은 1.5kg/cm² 이상 압축하면 분해폭발 → 아세톤에 녹여 병에 넣는다 (눕히면 위험)</text>
+<text x="480" y="592" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="16" fill="#1f2937" text-anchor="middle">역화 = 불꽃이 토치 안으로 역류 (산소 부족은 역화가 아니라 불꽃 꺼짐)</text>
+<text x="480" y="620" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">아세틸렌 1kg = 905L · 카바이드 1kg = 348L (뒤집어 낸다)</text>
+</svg>

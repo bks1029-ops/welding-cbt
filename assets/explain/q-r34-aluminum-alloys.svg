@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" width="960" height="700">
+<rect x="0.0" y="0.0" width="960.0" height="700.0" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="480.0" y="44.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">알루미늄 합금 — 내식성 합금 vs 초듀랄루민</text>
+<text x="480.0" y="76.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#6b7280" text-anchor="middle" font-weight="normal">하이드로날리움 · 알민 · 알드리 = 내식성 / 초듀랄루민 = 고강도·내식성↓ (정답 ④)</text>
+<line x1="40.0" y1="96.0" x2="920.0" y2="96.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<rect x="30.0" y="112.0" width="290.7" height="252.0" rx="14" fill="#f0fdf4" stroke="#86efac" stroke-width="2"/>
+<text x="175.3" y="144.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="17" fill="#15803d" text-anchor="middle" font-weight="bold">하이드로날리움</text>
+<text x="175.3" y="172.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="normal">Hydronalium</text>
+<line x1="44.0" y1="188.0" x2="306.7" y2="188.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="175.3" y="210.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#15803d" text-anchor="middle" font-weight="bold">Al-Mg계 알루미늄 합금</text>
+<text x="175.3" y="234.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="normal">내식성 좋은 합금</text>
+<text x="175.3" y="258.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#5b6472" text-anchor="middle" font-weight="normal">바닷물·부식 환경에 견딤</text>
+<rect x="334.7" y="112.0" width="290.7" height="252.0" rx="14" fill="#f0fdf4" stroke="#86efac" stroke-width="2"/>
+<text x="480.0" y="144.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="17" fill="#15803d" text-anchor="middle" font-weight="bold">알민</text>
+<text x="480.0" y="172.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="normal">Almin</text>
+<line x1="348.7" y1="188.0" x2="611.3" y2="188.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="480.0" y="210.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#15803d" text-anchor="middle" font-weight="bold">내식성 알루미늄 합금</text>
+<text x="480.0" y="234.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="normal">부식 방지용</text>
+<rect x="639.3" y="112.0" width="290.7" height="252.0" rx="14" fill="#f0fdf4" stroke="#86efac" stroke-width="2"/>
+<text x="784.7" y="144.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="17" fill="#15803d" text-anchor="middle" font-weight="bold">알드리</text>
+<text x="784.7" y="172.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="normal">Aldrey</text>
+<line x1="653.3" y1="188.0" x2="916.0" y2="188.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="784.7" y="210.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#15803d" text-anchor="middle" font-weight="bold">내식성 알루미늄 합금</text>
+<text x="784.7" y="234.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#5b6472" text-anchor="middle" font-weight="normal">전선 등에 쓰임</text>
+<rect x="30.0" y="380.0" width="900.0" height="170.0" rx="14" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="480.0" y="414.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="19" fill="#dc2626" text-anchor="middle" font-weight="bold">초듀랄루민 (Super duralumin) — 정답 ④</text>
+<text x="480.0" y="446.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">구리·아연·마그네슘을 넣어 강도를 크게 높인 합금 — 항공기 등 고강도 용도</text>
+<text x="480.0" y="476.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">강도↑ 대신 내식성은 떨어져 부식 방지용으로 쓰지 않는다</text>
+<rect x="350.6" y="496.0" width="258.9" height="26.0" rx="13" fill="#dc2626" stroke="none" stroke-width="0"/>
+<text x="480.0" y="515.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#ffffff" text-anchor="middle" font-weight="bold">내식성 알루미늄 합금이 아님 → 정답 ④</text>
+<rect x="32.0" y="568.0" width="896.0" height="54.0" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="480.0" y="600.2" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#7f1d1d" text-anchor="middle" font-weight="bold">정답 ④ 초듀랄루민 — 고강도 합금이지만 내식성이 떨어지는 알루미늄 합금이다</text>
+<rect x="32.0" y="626.0" width="896.0" height="60.0" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="662.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#334155" text-anchor="middle" font-weight="bold">내식성 Al 합금 = 하이드로날리움 · 알민 · 알드리 / 초듀랄루민은 고강도·내식성↓</text>
+</svg>

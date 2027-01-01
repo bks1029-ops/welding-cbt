@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" width="960" height="700">
+<rect x="0.0" y="0.0" width="960.0" height="700.0" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="480.0" y="44.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">피닝법 — 구면 해머로 연속 가볍게 두드려 소성변형</text>
+<text x="480.0" y="76.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#6b7280" text-anchor="middle" font-weight="normal">표면이 밀려 늘어나며 인장 잔류응력 완화 — 정답 ③</text>
+<line x1="40.0" y1="96.0" x2="920.0" y2="96.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<rect x="30.0" y="112.0" width="430.0" height="424.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="245.0" y="146.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="18" fill="#2563eb" text-anchor="middle" font-weight="bold">피닝법 단면</text>
+<line x1="44.0" y1="160.0" x2="446.0" y2="160.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="70.0" y="330.0" width="350.0" height="90.0" rx="4" fill="#e5e7eb" stroke="#475569" stroke-width="2"/>
+<ellipse cx="245.0" cy="330.0" rx="120.0" ry="26.0" fill="#93c5fd" stroke="#2563eb" stroke-width="2"/>
+<text x="245.0" y="452.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#475569" text-anchor="middle" font-weight="bold">용접부 표면</text>
+<rect x="215.0" y="190.0" width="60.0" height="70.0" rx="4" fill="#475569" stroke="none" stroke-width="0"/>
+<circle cx="245.0" cy="268.0" r="24.0" fill="#94a3b8" stroke="#475569" stroke-width="2"/>
+<text x="285.0" y="220.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">구면(둥근) 해머</text>
+<line x1="245.0" y1="292.0" x2="245.0" y2="312.0" stroke="#dc2626" stroke-width="3" stroke-linecap="round"/>
+<polygon points="245.0,312.0 240.8,304.1 249.2,304.1" fill="#dc2626" stroke="none"/>
+<text x="245.0" y="178.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#dc2626" text-anchor="middle" font-weight="bold">연속 · 가볍게 타격</text>
+<line x1="120.0" y1="330.0" x2="70.0" y2="330.0" stroke="#15803d" stroke-width="3" stroke-linecap="round"/>
+<polygon points="70.0,330.0 77.9,325.8 77.9,334.2" fill="#15803d" stroke="none"/>
+<line x1="370.0" y1="330.0" x2="420.0" y2="330.0" stroke="#15803d" stroke-width="3" stroke-linecap="round"/>
+<polygon points="420.0,330.0 412.1,334.2 412.1,325.8" fill="#15803d" stroke="none"/>
+<text x="70.0" y="390.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#15803d" text-anchor="start" font-weight="bold">표면이 밀려 늘어나</text>
+<rect x="476.0" y="112.0" width="454.0" height="196.0" rx="14" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="703.0" y="144.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="18" fill="#dc2626" text-anchor="middle" font-weight="bold">피닝법 ✓ 정답 ③</text>
+<text x="703.0" y="172.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="normal">소성변형으로 응력 완화</text>
+<line x1="490.0" y1="188.0" x2="916.0" y2="188.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="703.0" y="210.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">구면 모양의 특수 해머로</text>
+<text x="703.0" y="234.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">연속 · 가볍게 타격</text>
+<text x="703.0" y="258.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">표면 소성변형 → 인장 잔류응력↓</text>
+<rect x="476.0" y="322.0" width="454.0" height="214.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="703.0" y="354.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="18" fill="#2563eb" text-anchor="middle" font-weight="bold">다른 보기와의 차이 ✗</text>
+<text x="703.0" y="382.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="normal">열을 쓰는 방법과 구분</text>
+<line x1="490.0" y1="398.0" x2="916.0" y2="398.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="703.0" y="420.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">국부풀림법 — 용접부 주변만 가열</text>
+<text x="703.0" y="444.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">노내풀림법 — 가열로 가열 후 서랭</text>
+<text x="703.0" y="468.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">태핑법 — 이 방법의 교재 명칭 아님</text>
+<text x="703.0" y="492.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">→ 해머 타격은 피닝법뿐</text>
+<rect x="32.0" y="568.0" width="896.0" height="54.0" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="480.0" y="600.2" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#7f1d1d" text-anchor="middle" font-weight="bold">정답 ③ 피닝법 — 구면 특수 해머로 연속 가볍게 때려 소성변형·인장 잔류응력 완화</text>
+<rect x="32.0" y="626.0" width="896.0" height="60.0" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="662.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#334155" text-anchor="middle" font-weight="bold">피닝법 = 구면 해머 · 연속 가벼운 타격 · 표면 소성변형 → 인장 잔류응력 완화</text>
+</svg>

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" width="960" height="700">
+<rect x="0.0" y="0.0" width="960.0" height="700.0" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="480.0" y="44.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">KSB 0052 용접부 모양 — V·X·K·U·J·H, S는 없다</text>
+<text x="480.0" y="76.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#6b7280" text-anchor="middle" font-weight="normal">홈 이름은 판을 깎는 모양에서 나온다</text>
+<line x1="40.0" y1="96.0" x2="920.0" y2="96.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<rect x="30.0" y="114.0" width="140.0" height="190.0" rx="12" fill="#eff6ff" stroke="#93c5fd" stroke-width="2"/>
+<text x="100.0" y="144.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="19" fill="#2563eb" text-anchor="middle" font-weight="bold">V형</text>
+<line x1="60.0" y1="164.0" x2="100.0" y2="226.0" stroke="#1f2937" stroke-width="3" stroke-linecap="round"/>
+<line x1="140.0" y1="164.0" x2="100.0" y2="226.0" stroke="#1f2937" stroke-width="3" stroke-linecap="round"/>
+<text x="100.0" y="276.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="normal">한쪽에서 V자</text>
+<rect x="178.0" y="114.0" width="140.0" height="190.0" rx="12" fill="#eff6ff" stroke="#93c5fd" stroke-width="2"/>
+<text x="248.0" y="144.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="19" fill="#2563eb" text-anchor="middle" font-weight="bold">X형</text>
+<line x1="206.0" y1="160.0" x2="248.0" y2="196.0" stroke="#1f2937" stroke-width="3" stroke-linecap="round"/>
+<line x1="290.0" y1="160.0" x2="248.0" y2="196.0" stroke="#1f2937" stroke-width="3" stroke-linecap="round"/>
+<line x1="206.0" y1="234.0" x2="248.0" y2="198.0" stroke="#1f2937" stroke-width="3" stroke-linecap="round"/>
+<line x1="290.0" y1="234.0" x2="248.0" y2="198.0" stroke="#1f2937" stroke-width="3" stroke-linecap="round"/>
+<text x="248.0" y="276.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="normal">양쪽에서 반씩</text>
+<rect x="326.0" y="114.0" width="140.0" height="190.0" rx="12" fill="#eff6ff" stroke="#93c5fd" stroke-width="2"/>
+<text x="396.0" y="144.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="19" fill="#2563eb" text-anchor="middle" font-weight="bold">K형</text>
+<line x1="370.0" y1="160.0" x2="370.0" y2="234.0" stroke="#1f2937" stroke-width="3" stroke-linecap="round"/>
+<line x1="370.0" y1="197.0" x2="440.0" y2="164.0" stroke="#1f2937" stroke-width="3" stroke-linecap="round"/>
+<line x1="370.0" y1="197.0" x2="440.0" y2="230.0" stroke="#1f2937" stroke-width="3" stroke-linecap="round"/>
+<text x="396.0" y="276.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="normal">T 이음 양쪽 홈</text>
+<rect x="474.0" y="114.0" width="140.0" height="190.0" rx="12" fill="#eff6ff" stroke="#93c5fd" stroke-width="2"/>
+<text x="544.0" y="144.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="19" fill="#2563eb" text-anchor="middle" font-weight="bold">U형</text>
+<path d="M 508 164 L 508 208 Q 544.0 244 580 208 L 580 164" fill="none" stroke="#1f2937" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="544.0" y="276.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="normal">바닥 둥근 홈</text>
+<rect x="622.0" y="114.0" width="140.0" height="190.0" rx="12" fill="#eff6ff" stroke="#93c5fd" stroke-width="2"/>
+<text x="692.0" y="144.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="19" fill="#2563eb" text-anchor="middle" font-weight="bold">J형</text>
+<line x1="662.0" y1="164.0" x2="662.0" y2="210.0" stroke="#1f2937" stroke-width="3" stroke-linecap="round"/>
+<path d="M 662 210 Q 662 236 692.0 236 Q 726 236 726 164" fill="none" stroke="#1f2937" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="692.0" y="276.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="normal">한쪽만 U처럼</text>
+<rect x="770.0" y="114.0" width="140.0" height="190.0" rx="12" fill="#eff6ff" stroke="#93c5fd" stroke-width="2"/>
+<text x="840.0" y="144.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="19" fill="#2563eb" text-anchor="middle" font-weight="bold">H형</text>
+<path d="M 804 162 L 804 184 Q 804 198 840.0 198" fill="none" stroke="#1f2937" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 876 162 L 876 184 Q 876 198 840.0 198" fill="none" stroke="#1f2937" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 804 234 L 804 212 Q 804 198 840.0 198" fill="none" stroke="#1f2937" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 876 234 L 876 212 Q 876 198 840.0 198" fill="none" stroke="#1f2937" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="840.0" y="276.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="normal">양면 J 홈</text>
+<rect x="30.0" y="322.0" width="900.0" height="224.0" rx="14" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="480.0" y="362.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="20" fill="#dc2626" text-anchor="middle" font-weight="bold">정답 ① S형 — KSB 0052에 없는 이름</text>
+<text x="480.0" y="400.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15.5" fill="#1f2937" text-anchor="middle" font-weight="normal">규격의 용접부(홈) 모양: V형 · X형 · K형 · U형 · J형 · H형</text>
+<text x="480.0" y="432.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#5b6472" text-anchor="middle" font-weight="normal">이름은 판을 깎는 방식(한쪽 · 양쪽 · 두 판)에 따라 붙는다</text>
+<text x="480.0" y="464.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#5b6472" text-anchor="middle" font-weight="normal">‘S형’은 발음만 그럴듯하게 만든 함정 — 45-44 쌍둥이</text>
+<text x="480.0" y="496.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="bold">V·X·K·U·J·H 여섯 가지만 기억하면 S형에 속지 않는다</text>
+<rect x="32.0" y="568.0" width="896.0" height="54.0" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="480.0" y="600.2" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#7f1d1d" text-anchor="middle" font-weight="bold">정답 ① S형 — KSB 0052 용접부 모양에 S형은 없다 (V·X·K·U·J·H)</text>
+<rect x="32.0" y="626.0" width="896.0" height="60.0" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="662.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#334155" text-anchor="middle" font-weight="bold">KSB 0052 홈 모양 = V · X · K · U · J · H — S형은 없다 (45-44)</text>
+</svg>

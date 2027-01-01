@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" width="960" height="700">
+<rect x="0.0" y="0.0" width="960.0" height="700.0" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="480.0" y="44.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">벌즈아이(Bull's eye) 조직 — 구상흑연주철의 눈 모양 조직</text>
+<text x="480.0" y="76.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#6b7280" text-anchor="middle" font-weight="normal">구상흑연 주위를 페라이트가 고리처럼 둘러싸 황소 눈처럼 보인다</text>
+<line x1="40.0" y1="96.0" x2="920.0" y2="96.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<rect x="30.0" y="112.0" width="430.0" height="424.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="245.0" y="146.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="18" fill="#2563eb" text-anchor="middle" font-weight="bold">벌즈아이 조직 단면</text>
+<line x1="44.0" y1="160.0" x2="446.0" y2="160.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="70.0" y="190.0" width="350.0" height="250.0" rx="6" fill="#e2e8f0" stroke="#475569" stroke-width="2"/>
+<circle cx="245.0" cy="315.0" r="108.0" fill="#ffffff" stroke="#475569" stroke-width="2"/>
+<circle cx="245.0" cy="315.0" r="54.0" fill="#111827" stroke="none" stroke-width="2"/>
+<text x="245.0" y="321.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">구상흑연</text>
+<text x="245.0" y="228.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#475569" text-anchor="middle" font-weight="bold">페라이트 고리</text>
+<line x1="245.0" y1="238.0" x2="245.0" y2="258.0" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<polygon points="245.0,258.0 241.2,250.9 248.8,250.9" fill="#475569" stroke="none"/>
+<text x="125.0" y="432.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#475569" text-anchor="middle" font-weight="bold">기지 조직</text>
+<text x="245.0" y="400.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">황소 눈 모양</text>
+<text x="245.0" y="500.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#dc2626" text-anchor="middle" font-weight="bold">벌즈아이 조직 = 구상흑연주철</text>
+<rect x="476.0" y="112.0" width="454.0" height="424.0" rx="14" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="703.0" y="144.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="18" fill="#dc2626" text-anchor="middle" font-weight="bold">정답 ① 구상흑연주철</text>
+<text x="703.0" y="172.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="normal">흑연화가 충분히 진행되었을 때</text>
+<line x1="490.0" y1="188.0" x2="916.0" y2="188.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="632.2" y="204.0" width="141.6" height="24.0" rx="12" fill="#dc2626" stroke="none" stroke-width="0"/>
+<text x="703.0" y="221.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">정답 ① 구상흑연주철</text>
+<text x="703.0" y="252.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">둥근 구상흑연 + 페라이트 고리</text>
+<text x="703.0" y="278.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">→ 황소 눈처럼 보인다</text>
+<text x="703.0" y="304.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">강도와 연성을 함께 얻는다</text>
+<text x="703.0" y="330.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">가단주철 — 덩어리 흑연 → 없음</text>
+<text x="703.0" y="356.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">회주철 — 편상 흑연 → 없음</text>
+<text x="703.0" y="382.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#5b6472" text-anchor="middle" font-weight="normal">칠드주철 — 표면 백선화 → 없음</text>
+<rect x="32.0" y="568.0" width="896.0" height="54.0" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="480.0" y="600.2" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#7f1d1d" text-anchor="middle" font-weight="bold">정답 ① 구상흑연주철 — 구상흑연 주위를 페라이트가 고리처럼 둘러싼 벌즈아이 조직</text>
+<rect x="32.0" y="626.0" width="896.0" height="60.0" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="662.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#334155" text-anchor="middle" font-weight="bold">벌즈아이 조직 = 구상흑연 주위를 페라이트 고리가 둘러싼 모양 → 구상흑연주철</text>
+</svg>

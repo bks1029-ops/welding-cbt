@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" width="960" height="700">
+<rect x="0.0" y="0.0" width="960.0" height="700.0" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="480.0" y="44.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">언더컷 — 전류 과대 + 용접속도 과대 때 생긴다</text>
+<text x="480.0" y="76.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#6b7280" text-anchor="middle" font-weight="normal">비드 양옆 모재가 파이고 용착금속으로 채워지지 않은 홈</text>
+<line x1="40.0" y1="96.0" x2="920.0" y2="96.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<rect x="30.0" y="108.0" width="440.0" height="260.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="250.0" y="138.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#475569" text-anchor="middle" font-weight="bold">비드 단면 — 양옆 모재가 파였다</text>
+<rect x="60.0" y="300.0" width="380.0" height="42.0" rx="3" fill="#e5e7eb" stroke="#475569" stroke-width="1.5"/>
+<polygon points="150.0,300.0 178.0,248.0 322.0,248.0 350.0,300.0" fill="#c2410c" stroke="#c2410c" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="150.0,300.0 150.0,282.0 128.0,300.0" fill="#ffffff" stroke="#dc2626" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="350.0,300.0 350.0,282.0 372.0,300.0" fill="#ffffff" stroke="#dc2626" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="108.0" y="250.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">언더컷</text>
+<text x="392.0" y="250.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">언더컷</text>
+<line x1="110.0" y1="264.0" x2="140.0" y2="290.0" stroke="#dc2626" stroke-width="2.5" stroke-linecap="round"/>
+<polygon points="140.0,290.0 132.2,288.2 137.1,282.5" fill="#dc2626" stroke="none"/>
+<line x1="390.0" y1="264.0" x2="360.0" y2="290.0" stroke="#dc2626" stroke-width="2.5" stroke-linecap="round"/>
+<polygon points="360.0,290.0 362.9,282.5 367.8,288.2" fill="#dc2626" stroke="none"/>
+<text x="250.0" y="356.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="normal">전류↑ (모재 과다 용융) · 속도↑ (못 채움)</text>
+<rect x="486.0" y="108.0" width="444.0" height="260.0" rx="14" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="708.0" y="140.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="19" fill="#dc2626" text-anchor="middle" font-weight="bold">생기기 쉬운 조건 — 정답 ④</text>
+<line x1="500.0" y1="158.0" x2="916.0" y2="158.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="612.5" y="174.0" width="191.0" height="24.0" rx="12" fill="#dc2626" stroke="none" stroke-width="0"/>
+<text x="708.0" y="191.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">정답 ④ 빠른 속도 + 많은 전류</text>
+<text x="708.0" y="222.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#dc2626" text-anchor="middle" font-weight="bold">전류가 많다</text>
+<text x="708.0" y="252.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#dc2626" text-anchor="middle" font-weight="bold">용접속도가 빠르다</text>
+<text x="708.0" y="282.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">녹은 자리를 용착금속이 못 채운다</text>
+<rect x="30.0" y="386.0" width="290.7" height="164.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="175.3" y="418.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="17" fill="#475569" text-anchor="middle" font-weight="bold">전류 적음</text>
+<line x1="44.0" y1="436.0" x2="306.7" y2="436.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="175.3" y="458.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="normal">모재가 덜 녹아 용입부족</text>
+<rect x="334.7" y="386.0" width="290.7" height="164.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="418.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="17" fill="#475569" text-anchor="middle" font-weight="bold">속도 느림</text>
+<line x1="348.7" y1="436.0" x2="611.3" y2="436.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="480.0" y="458.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="normal">비드가 두꺼워진다</text>
+<rect x="639.3" y="386.0" width="290.7" height="164.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="784.7" y="418.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="17" fill="#475569" text-anchor="middle" font-weight="bold">아크전압 낮음</text>
+<line x1="653.3" y1="436.0" x2="916.0" y2="436.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="784.7" y="458.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="normal">비드가 좁아진다</text>
+<rect x="32.0" y="568.0" width="896.0" height="54.0" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="480.0" y="600.2" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#7f1d1d" text-anchor="middle" font-weight="bold">정답 ④ 용접속도가 빠르고 전류가 많을 때 — 모재가 녹은 자리를 못 채운다</text>
+<rect x="32.0" y="626.0" width="896.0" height="60.0" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="662.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#334155" text-anchor="middle" font-weight="bold">언더컷 = 전류 과대 + 용접속도 과대(빠름) → 모재 파진 자리를 못 채움</text>
+</svg>

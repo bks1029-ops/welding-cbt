@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" width="960" height="700">
+<rect x="0.0" y="0.0" width="960.0" height="700.0" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="480.0" y="44.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">관리도 패턴 — 점이 순차적으로 상승·하강하면 경향(trend)</text>
+<text x="480.0" y="76.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#6b7280" text-anchor="middle" font-weight="normal">경향은 원인이 한 방향으로 계속 작용하는 신호 — 연(run)·주기(cycle)·산포와 구분</text>
+<line x1="40.0" y1="96.0" x2="920.0" y2="96.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<rect x="150.0" y="110.0" width="660.0" height="246.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<line x1="190.0" y1="330.0" x2="780.0" y2="330.0" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<line x1="190.0" y1="330.0" x2="190.0" y2="132.0" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<text x="480.0" y="140.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">점이 차례로 상승 → 경향(trend) — 정답 ③</text>
+<line x1="220.0" y1="310.0" x2="300.0" y2="296.0" stroke="#2563eb" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="300.0" y1="296.0" x2="380.0" y2="276.0" stroke="#2563eb" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="380.0" y1="276.0" x2="460.0" y2="262.0" stroke="#2563eb" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="460.0" y1="262.0" x2="540.0" y2="232.0" stroke="#2563eb" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="540.0" y1="232.0" x2="620.0" y2="224.0" stroke="#2563eb" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="620.0" y1="224.0" x2="700.0" y2="194.0" stroke="#2563eb" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="220.0" cy="310.0" r="5.5" fill="#2563eb" stroke="none" stroke-width="2"/>
+<circle cx="300.0" cy="296.0" r="5.5" fill="#2563eb" stroke="none" stroke-width="2"/>
+<circle cx="380.0" cy="276.0" r="5.5" fill="#2563eb" stroke="none" stroke-width="2"/>
+<circle cx="460.0" cy="262.0" r="5.5" fill="#2563eb" stroke="none" stroke-width="2"/>
+<circle cx="540.0" cy="232.0" r="5.5" fill="#2563eb" stroke="none" stroke-width="2"/>
+<circle cx="620.0" cy="224.0" r="5.5" fill="#2563eb" stroke="none" stroke-width="2"/>
+<circle cx="700.0" cy="194.0" r="5.5" fill="#2563eb" stroke="none" stroke-width="2"/>
+<line x1="700.0" y1="194.0" x2="756.0" y2="170.0" stroke="#dc2626" stroke-width="3" stroke-linecap="round"/>
+<polygon points="756.0,170.0 748.5,179.4 744.0,169.0" fill="#dc2626" stroke="none"/>
+<text x="770.0" y="250.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#dc2626" text-anchor="middle" font-weight="bold">추세선</text>
+<rect x="30.0" y="370.0" width="443.0" height="172.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="251.5" y="402.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="18" fill="#2563eb" text-anchor="middle" font-weight="bold">경향(trend) ✓</text>
+<line x1="44.0" y1="420.0" x2="459.0" y2="420.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="221.7" y="436.0" width="59.7" height="24.0" rx="12" fill="#2563eb" stroke="none" stroke-width="0"/>
+<text x="251.5" y="453.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">정답 ③</text>
+<text x="251.5" y="484.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#2563eb" text-anchor="middle" font-weight="bold">점이 계속 올라가거나 내려간다</text>
+<text x="251.5" y="508.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="normal">공구 마모·온도 상승처럼 한 방향 원인</text>
+<text x="251.5" y="532.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#15803d" text-anchor="middle" font-weight="bold">→ 경향(trend)</text>
+<rect x="487.0" y="370.0" width="443.0" height="172.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="708.5" y="402.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="18" fill="#475569" text-anchor="middle" font-weight="bold">다른 패턴</text>
+<line x1="501.0" y1="420.0" x2="916.0" y2="420.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="644.2" y="436.0" width="128.6" height="24.0" rx="12" fill="#475569" stroke="none" stroke-width="0"/>
+<text x="708.5" y="453.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">연 · 주기 · 산포</text>
+<text x="708.5" y="484.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="normal">연(run) — 같은 쪽에 이어진 점의 묶음</text>
+<text x="708.5" y="508.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="normal">주기(cycle) — 오르내림이 되풀이</text>
+<text x="708.5" y="532.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="normal">산포 — 점들이 퍼져 있는 넓이</text>
+<rect x="32.0" y="568.0" width="896.0" height="54.0" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="480.0" y="600.2" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#7f1d1d" text-anchor="middle" font-weight="bold">정답 ③ 경향(trend) — 관리도에서 점이 순차적으로 상승하거나 하강하는 모양이다</text>
+<rect x="32.0" y="626.0" width="896.0" height="60.0" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="662.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#334155" text-anchor="middle" font-weight="bold">관리도 패턴 — 경향 trend = 점이 계속 상승·하강 / 연=같은 쪽 연속 · 주기=반복 · 산포=퍼짐</text>
+</svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 740" width="960" height="740">
+<rect x="0.0" y="0.0" width="960.0" height="740.0" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="480.0" y="44.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">피복 배합제 — 역할마다 재료가 다르다</text>
+<text x="480.0" y="76.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#6b7280" text-anchor="middle" font-weight="normal">아크 안정제는 아크를 이어 주는 성분 — 규산소다·규산칼륨·산화티타늄·석회석</text>
+<line x1="40.0" y1="96.0" x2="920.0" y2="96.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<rect x="34.0" y="112.0" width="280.0" height="170.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="174.0" y="146.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="19" fill="#2563eb" text-anchor="middle" font-weight="bold">고착제</text>
+<text x="174.0" y="170.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="normal">심선에 피복제를 붙임</text>
+<line x1="50.0" y1="182.0" x2="298.0" y2="182.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="174.0" y="208.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="normal">규산나트륨(물유리)</text>
+<text x="174.0" y="230.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="normal">규산칼륨 · 아교 · 젤라틴</text>
+<rect x="340.0" y="112.0" width="280.0" height="170.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="146.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="19" fill="#2563eb" text-anchor="middle" font-weight="bold">탈산제</text>
+<text x="480.0" y="170.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="normal">산화물을 탈산·정련</text>
+<line x1="356.0" y1="182.0" x2="604.0" y2="182.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="480.0" y="208.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="normal">망간(Mn) · 알루미늄</text>
+<text x="480.0" y="230.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="normal">페로망간 · 페로실리콘</text>
+<rect x="646.0" y="112.0" width="280.0" height="170.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="786.0" y="146.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="19" fill="#2563eb" text-anchor="middle" font-weight="bold">가스발생제</text>
+<text x="786.0" y="170.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="normal">공기를 밀어 내 산화·질화 방지</text>
+<line x1="662.0" y1="182.0" x2="910.0" y2="182.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="786.0" y="208.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="normal">셀룰로오스 · 녹말 · 아교</text>
+<text x="786.0" y="230.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="normal">탄산마그네슘 · 석회석</text>
+<rect x="34.0" y="296.0" width="280.0" height="170.0" rx="14" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+<text x="174.0" y="330.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="19" fill="#2563eb" text-anchor="middle" font-weight="bold">아크안정제</text>
+<text x="174.0" y="354.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="normal">아크를 안정시켜 끊김·스패터 감소</text>
+<line x1="50.0" y1="366.0" x2="298.0" y2="366.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="174.0" y="392.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#2563eb" text-anchor="middle" font-weight="bold">규산소다(Na2SiO2) · 규산칼륨</text>
+<text x="174.0" y="414.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#2563eb" text-anchor="middle" font-weight="bold">산화티타늄 · 석회석</text>
+<rect x="234.0" y="284.0" width="59.7" height="26.0" rx="13" fill="#dc2626" stroke="none" stroke-width="0"/>
+<text x="263.9" y="303.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">정답 ③</text>
+<rect x="340.0" y="296.0" width="280.0" height="170.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="330.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="19" fill="#2563eb" text-anchor="middle" font-weight="bold">슬래그 생성제</text>
+<text x="480.0" y="354.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="normal">낮은 융점의 가벼운 슬래그</text>
+<line x1="356.0" y1="366.0" x2="604.0" y2="366.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="480.0" y="392.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="normal">석회석 · 규사 · 산화철</text>
+<text x="480.0" y="414.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="normal">일미나이트 · 이산화망간</text>
+<rect x="646.0" y="296.0" width="280.0" height="170.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="786.0" y="330.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="19" fill="#2563eb" text-anchor="middle" font-weight="bold">합금첨가제</text>
+<text x="786.0" y="354.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="normal">용접부 성질 개선</text>
+<line x1="662.0" y1="366.0" x2="910.0" y2="366.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="786.0" y="392.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="normal">페로망간 · 페로실리콘</text>
+<text x="786.0" y="414.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="normal">니켈 · 몰리브덴 · 구리</text>
+<rect x="34.0" y="490.0" width="892.0" height="76.0" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="480.0" y="518.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15.5" fill="#dc2626" text-anchor="middle" font-weight="bold">함정 — 탄산마그네슘은 가스발생제, 젤라틴은 고착제, 망간은 탈산제</text>
+<text x="480.0" y="546.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#7f1d1d" text-anchor="middle" font-weight="normal">셋 다 아크 안정제가 아니다 — 규산소다(규산나트륨)가 아크 안정제</text>
+<rect x="32.0" y="666.0" width="896.0" height="60.0" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="702.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#334155" text-anchor="middle" font-weight="bold">아크 안정제 = 규산소다·규산칼륨·산화티타늄·석회석 (66-08·38-44·72-06)</text>
+</svg>

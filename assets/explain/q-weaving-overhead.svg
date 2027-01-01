@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" width="960" height="640">
+<rect width="960" height="640" fill="#ffffff"/>
+<text x="480" y="44" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">위보기 자세 운봉법 — 용융지를 작게 유지한다</text>
+<text x="480" y="76" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="17" fill="#6b7280" text-anchor="middle" font-weight="normal">위보기(OH · Overhead)는 중력이 용융지를 아래로 당긴다 · 삼각형 운봉은 쓰지 않는다</text>
+<line x1="40" y1="96" x2="920" y2="96" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<rect x="34" y="112" width="266" height="358" rx="14" fill="#eef4ff" stroke="#b9cdf5" stroke-width="2"/>
+<text x="167.0" y="146" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="20" fill="#2563eb" text-anchor="middle" font-weight="bold">위보기(OH · Overhead)</text>
+<rect x="62" y="170" width="210" height="22" rx="2" fill="#cbd5e1" stroke="#475569" stroke-width="2"/>
+<text x="262" y="164" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#5b6472" text-anchor="end" font-weight="normal">모재</text>
+<ellipse cx="152" cy="194" rx="36" ry="9" fill="#fb923c" stroke="#ea580c" stroke-width="2"/>
+<circle cx="152" cy="214" r="12" fill="#fde68a" stroke="#d97706" stroke-width="2"/>
+<circle cx="152" cy="238" r="6" fill="#f59e0b" stroke="#ea580c" stroke-width="1.5"/>
+<circle cx="152" cy="256" r="4.5" fill="#f59e0b" stroke="#ea580c" stroke-width="1.5"/>
+<circle cx="152" cy="270" r="3.5" fill="#f59e0b" stroke="#ea580c" stroke-width="1.5"/>
+<line x1="102" y1="332" x2="128" y2="254" stroke="#0d9488" stroke-width="14" stroke-linecap="round"/>
+<line x1="128" y1="254" x2="144" y2="220" stroke="#115e59" stroke-width="6" stroke-linecap="round"/>
+<line x1="144" y1="220" x2="150" y2="206" stroke="#115e59" stroke-width="3" stroke-linecap="round"/>
+<line x1="226" y1="206" x2="226" y2="286" stroke="#dc2626" stroke-width="4" stroke-linecap="round"/>
+<polygon points="226.0,286.0 220.5,276.0 231.5,276.0" fill="#dc2626" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<text x="226" y="310" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#dc2626" text-anchor="middle" font-weight="bold">중력</text>
+<text x="52" y="356" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#1f2937" text-anchor="start" font-weight="normal">• 모재가 머리 위 → 중력이</text>
+<text x="52" y="382" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#1f2937" text-anchor="start" font-weight="normal">  용융지를 아래로 당김</text>
+<text x="52" y="412" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#dc2626" text-anchor="start" font-weight="bold">• 용융지가 커지면 용락!</text>
+<text x="52" y="442" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#5b6472" text-anchor="start" font-weight="normal">→ 그래서 용융지를 작게</text>
+<rect x="316" y="112" width="297" height="172" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<rect x="627" y="112" width="297" height="172" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<rect x="316" y="298" width="297" height="172" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<rect x="627" y="298" width="297" height="172" rx="14" fill="#fef2f2" stroke="#f87171" stroke-width="2.5"/>
+<text x="332" y="144" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="20" fill="#1f2937" text-anchor="start" font-weight="bold">① 백 스텝</text>
+<rect x="521" y="124" width="78" height="26" rx="13" fill="#dcfce7" stroke="#86efac" stroke-width="1.5"/>
+<text x="560.0" y="142" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#15803d" text-anchor="middle" font-weight="bold">씀 ✓</text>
+<polyline points="350.0,216.0 384.0,180.0 366.0,216.0 406.0,216.0 440.0,180.0 422.0,216.0 462.0,216.0 496.0,180.0 478.0,216.0 518.0,216.0 552.0,180.0 534.0,216.0" fill="none" stroke="#0e7c7b" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="464.5" y="260" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">앞으로 → 살짝 뒤로 반복 · 용융지 작게</text>
+<text x="643" y="144" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="20" fill="#1f2937" text-anchor="start" font-weight="bold">② 직선형</text>
+<rect x="832" y="124" width="78" height="26" rx="13" fill="#dcfce7" stroke="#86efac" stroke-width="1.5"/>
+<text x="871.0" y="142" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#15803d" text-anchor="middle" font-weight="bold">씀 ✓</text>
+<line x1="661" y1="200" x2="867" y2="200" stroke="#0e7c7b" stroke-width="4" stroke-linecap="round"/>
+<line x1="863" y1="200" x2="883" y2="200" stroke="#0e7c7b" stroke-width="4" stroke-linecap="round"/>
+<polygon points="883.0,200.0 873.0,205.5 873.0,194.5" fill="#0e7c7b" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<ellipse cx="709" cy="200" rx="14" ry="20" fill="#ccfbf1" stroke="none" stroke-width="2"/>
+<text x="775.5" y="260" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">곧게 직진 · 용융지를 가장 작게</text>
+<text x="332" y="330" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="20" fill="#1f2937" text-anchor="start" font-weight="bold">③ 부채꼴 모양</text>
+<rect x="521" y="310" width="78" height="26" rx="13" fill="#dcfce7" stroke="#86efac" stroke-width="1.5"/>
+<text x="560.0" y="328" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#15803d" text-anchor="middle" font-weight="bold">씀 ✓</text>
+<polygon points="464.0,410.0 413.3,391.5 415.9,385.5 419.2,379.8 423.2,374.6 427.9,369.9 433.0,365.8 438.6,362.3 444.6,359.6 450.9,357.6 457.4,356.4 464.0,356.0 470.6,356.4 477.1,357.6 483.4,359.6 489.4,362.3 495.0,365.8 500.1,369.9 504.8,374.6 508.8,379.8 512.1,385.5 514.7,391.5" fill="#ccfbf1" stroke="#0e7c7b" stroke-width="3" stroke-linejoin="round"/>
+<line x1="464" y1="410" x2="413.25659847756094" y2="391.5309122604139" stroke="#0e7c7b" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="464" y1="410" x2="427.86694725662164" y2="369.8701794242207" stroke="#0e7c7b" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="464" y1="410" x2="450.9362176376179" y2="357.6040307810962" stroke="#0e7c7b" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="464" y1="410" x2="477.063782362382" y2="357.6040307810962" stroke="#0e7c7b" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="464" y1="410" x2="500.13305274337836" y2="369.87017942422074" stroke="#0e7c7b" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="464" y1="410" x2="514.7434015224391" y2="391.5309122604139" stroke="#0e7c7b" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="464" cy="410" r="4" fill="#0e7c7b" stroke="none" stroke-width="2"/>
+<text x="464.5" y="446" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">부채 펴듯 짧게 오가며 비드 폭 확보</text>
+<text x="643" y="330" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="20" fill="#b91c1c" text-anchor="start" font-weight="bold">④ 삼각형</text>
+<rect x="832" y="310" width="78" height="26" rx="13" fill="#fee2e2" stroke="#fca5a5" stroke-width="1.5"/>
+<text x="871.0" y="328" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#b91c1c" text-anchor="middle" font-weight="bold">안 씀 ✗</text>
+<ellipse cx="775.5" cy="388" rx="104" ry="24" fill="#fee2e2" stroke="none" stroke-width="2"/>
+<polyline points="657.0,356.0 687.0,406.0 717.0,356.0 747.0,406.0 777.0,356.0 807.0,406.0 837.0,356.0 867.0,406.0" fill="none" stroke="#dc2626" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="775.5" y="438" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#b91c1c" text-anchor="middle" font-weight="bold">정답 — 위보기엔 쓰지 않음</text>
+<text x="775.5" y="458" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#7f1d1d" text-anchor="middle" font-weight="normal">크게 벌려 용융지↑ → 용락 위험</text>
+<rect x="34" y="486" width="892" height="118" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480" y="520" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="18" fill="#1f2937" text-anchor="middle" font-weight="bold">위보기에서 쓰는 운봉: 직선형 · 부채꼴 모양 · 백 스텝 → 핵심은 ‘용융지를 작게’</text>
+<text x="480" y="552" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#5b6472" text-anchor="middle" font-weight="normal">삼각형 운봉은 아래보기에서 비드 폭을 넓히거나 용입을 고르게 할 때 쓰는 방법이다.</text>
+<text x="480" y="584" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#6b7280" text-anchor="middle" font-weight="normal">참고: 운봉폭은 심선 지름의 2~3배(75-07·72-05·64-05) · 위보기 자세 기호 OH(64-15)</text>
+</svg>

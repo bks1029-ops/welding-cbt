@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" width="960" height="700">
+<rect x="0.0" y="0.0" width="960.0" height="700.0" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="480.0" y="44.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">탄소량에 따른 강의 조직 — 공석강(0.8%C)은 펄라이트</text>
+<text x="480.0" y="76.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#6b7280" text-anchor="middle" font-weight="normal">아공석 = 페라이트+펄라이트 / 공석 = 펄라이트 / 과공석 = 펄라이트+시멘타이트</text>
+<line x1="40.0" y1="96.0" x2="920.0" y2="96.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<text x="480.0" y="116.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#1f2937" text-anchor="middle" font-weight="bold">탄소량(%C)에 따른 상온 조직</text>
+<rect x="110.0" y="158.0" width="493.3" height="50.0" rx="4" fill="#bfdbfe" stroke="#2563eb" stroke-width="2"/>
+<rect x="603.3" y="158.0" width="246.7" height="50.0" rx="4" fill="#fecaca" stroke="#dc2626" stroke-width="2"/>
+<line x1="603.3" y1="150.0" x2="603.3" y2="216.0" stroke="#dc2626" stroke-width="3" stroke-linecap="round"/>
+<text x="356.7" y="190.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">아공석강</text>
+<text x="726.7" y="190.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">과공석강</text>
+<text x="603.3" y="146.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">0.8% — 공석</text>
+<text x="115.0" y="230.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="normal">0%</text>
+<text x="845.0" y="230.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="normal">1.2%</text>
+<rect x="30.0" y="250.0" width="290.7" height="224.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="175.3" y="282.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="19" fill="#2563eb" text-anchor="middle" font-weight="bold">아공석강</text>
+<text x="175.3" y="310.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="normal">0.8%보다 적다</text>
+<line x1="44.0" y1="326.0" x2="306.7" y2="326.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="175.3" y="348.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">페라이트 + 펄라이트</text>
+<text x="175.3" y="374.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">연한 페라이트가 섞여</text>
+<text x="175.3" y="400.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">강도·연성 균형</text>
+<rect x="334.7" y="250.0" width="290.7" height="224.0" rx="14" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="480.0" y="282.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="19" fill="#dc2626" text-anchor="middle" font-weight="bold">공석강</text>
+<text x="480.0" y="310.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="normal">탄소 0.8%</text>
+<line x1="348.7" y1="326.0" x2="611.3" y2="326.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="422.2" y="342.0" width="115.6" height="24.0" rx="12" fill="#dc2626" stroke="none" stroke-width="0"/>
+<text x="480.0" y="359.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">정답 ① 펄라이트</text>
+<text x="480.0" y="390.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">펄라이트 하나로 이루어짐 ★</text>
+<text x="480.0" y="416.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">페라이트+시멘타이트 층상</text>
+<text x="480.0" y="442.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">얇은 층이 번갈아 쌓임</text>
+<rect x="639.3" y="250.0" width="290.7" height="224.0" rx="14" fill="#fffbeb" stroke="#fcd34d" stroke-width="2"/>
+<text x="784.7" y="282.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="19" fill="#b45309" text-anchor="middle" font-weight="bold">과공석강</text>
+<text x="784.7" y="310.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="normal">0.8%보다 많다</text>
+<line x1="653.3" y1="326.0" x2="916.0" y2="326.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="784.7" y="348.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#b45309" text-anchor="middle" font-weight="bold">펄라이트 + 시멘타이트</text>
+<text x="784.7" y="374.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">단단한 시멘타이트가 늘어</text>
+<text x="784.7" y="400.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">경도↑ 연성↓</text>
+<rect x="30.0" y="490.0" width="900.0" height="50.0" rx="10" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="480.0" y="522.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#334155" text-anchor="middle" font-weight="bold">솔바이트 · 트루스타이트 = 담금질·뜨임 때 생기는 미세 조직 / 마르텐사이트 = 급랭 조직</text>
+<rect x="32.0" y="568.0" width="896.0" height="54.0" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="480.0" y="600.2" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#7f1d1d" text-anchor="middle" font-weight="bold">정답 ① 펄라이트 — 공석강(0.8%C)은 페라이트와 시멘타이트가 층상으로 번갈아 있는 펄라이트 조직</text>
+<rect x="32.0" y="626.0" width="896.0" height="60.0" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="662.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#334155" text-anchor="middle" font-weight="bold">공석강(0.8%C) = 펄라이트 / 아공석 = 페라이트+펄라이트 / 과공석 = 펄라이트+시멘타이트</text>
+</svg>

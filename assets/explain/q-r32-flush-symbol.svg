@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" width="960" height="700">
+<rect x="0.0" y="0.0" width="960.0" height="700.0" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="480.0" y="44.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">평평(flush) 보조기호 — 연마해서 평비드로</text>
+<text x="480.0" y="76.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#6b7280" text-anchor="middle" font-weight="normal">기준선 아래 화살표 쪽(B면) 필릿 + 평평(flush) 보조기호</text>
+<line x1="40.0" y1="96.0" x2="920.0" y2="96.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<rect x="34.0" y="112.0" width="470.0" height="480.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="269.0" y="146.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="21" fill="#2563eb" text-anchor="middle" font-weight="bold">기호 읽기</text>
+<text x="269.0" y="170.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#6b7280" text-anchor="middle" font-weight="normal">화살표는 B쪽, 기호는 기준선 아래</text>
+<line x1="50.0" y1="182.0" x2="488.0" y2="182.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="70.0" y="420.0" width="380.0" height="50.0" rx="3" fill="#cbd5e1" stroke="#64748b" stroke-width="2"/>
+<rect x="220.0" y="250.0" width="46.0" height="170.0" rx="3" fill="#cbd5e1" stroke="#64748b" stroke-width="2"/>
+<polygon points="266.0,420.0 266.0,386.0 298.0,420.0" fill="#fdba74" stroke="#ea580c" stroke-width="2" stroke-linejoin="round"/>
+<text x="196.0" y="402.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="22" fill="#1f2937" text-anchor="middle" font-weight="bold">A</text>
+<text x="318.0" y="402.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="22" fill="#1f2937" text-anchor="middle" font-weight="bold">B</text>
+<line x1="368.0" y1="286.0" x2="480.0" y2="286.0" stroke="#1f2937" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="368.0" y1="286.0" x2="300.0" y2="412.0" stroke="#1f2937" stroke-width="2.5" stroke-linecap="round"/>
+<polygon points="300.0,412.0 300.1,401.0 309.2,405.9" fill="#1f2937" stroke="none"/>
+<polygon points="384.0,288.0 384.0,330.0 426.0,288.0" fill="none" stroke="#1f2937" stroke-width="2.5" stroke-linejoin="round"/>
+<line x1="378.0" y1="298.0" x2="434.0" y2="298.0" stroke="#dc2626" stroke-width="4" stroke-linecap="round"/>
+<text x="486.0" y="274.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#5b6472" text-anchor="end" font-weight="normal">기준선</text>
+<text x="486.0" y="350.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#dc2626" text-anchor="end" font-weight="bold">평평(flush)</text>
+<text x="486.0" y="390.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#1f2937" text-anchor="end" font-weight="normal">필릿 기호</text>
+<text x="269.0" y="492.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">화살표 쪽 B면에 필릿 용접 지시</text>
+<text x="269.0" y="520.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#dc2626" text-anchor="middle" font-weight="bold">평평(flush) = 비드 윗면을 모재와 같게 연마</text>
+<text x="269.0" y="546.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#dc2626" text-anchor="middle" font-weight="bold">→ 비드를 연마하여 평비드로 한다 (정답 ④)</text>
+<text x="269.0" y="572.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#5b6472" text-anchor="middle" font-weight="normal">A쪽은 화살표가 닿지 않아 용접 지시가 아니다</text>
+<rect x="518.0" y="112.0" width="408.0" height="480.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="722.0" y="146.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="21" fill="#2563eb" text-anchor="middle" font-weight="bold">무엇을 지시하나</text>
+<text x="722.0" y="170.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#6b7280" text-anchor="middle" font-weight="normal">기호 세 요소를 읽는다</text>
+<line x1="534.0" y1="182.0" x2="910.0" y2="182.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="536.0" y="196.0" width="372.0" height="150.0" rx="10" fill="#f0fdf4" stroke="#86efac" stroke-width="2"/>
+<text x="552.0" y="224.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="start" font-weight="normal">○ 화살표 → B쪽 (A쪽 아님)</text>
+<text x="552.0" y="252.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="start" font-weight="normal">○ 기준선 아래 = 화살표 쪽 면</text>
+<text x="552.0" y="280.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="start" font-weight="normal">○ 필릿 기호 = 필릿 용접</text>
+<text x="552.0" y="308.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#15803d" text-anchor="start" font-weight="bold">○ 평평(flush) = 연마한 평비드</text>
+<rect x="536.0" y="360.0" width="372.0" height="120.0" rx="10" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="552.0" y="388.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#dc2626" text-anchor="start" font-weight="bold">함정</text>
+<text x="552.0" y="412.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#7f1d1d" text-anchor="start" font-weight="normal">× A쪽을 용접 — 화살표는 B쪽</text>
+<text x="552.0" y="436.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#7f1d1d" text-anchor="start" font-weight="normal">× 연마하지 않는다 — 평평과 반대</text>
+<text x="552.0" y="460.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#7f1d1d" text-anchor="start" font-weight="normal">× 목두께 6mm — 치수 숫자 없음</text>
+<text x="718.0" y="512.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#5b6472" text-anchor="middle" font-weight="normal">평평(flush) 보조기호는 용접 후 비드 윗면을 모재 표면과 같게</text>
+<text x="718.0" y="532.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#5b6472" text-anchor="middle" font-weight="normal">연마하라는 뜻</text>
+<text x="718.0" y="560.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#dc2626" text-anchor="middle" font-weight="bold">정답 ④ — 비드를 연마하여 평비드로 한다</text>
+<rect x="32.0" y="626.0" width="896.0" height="60.0" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="662.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#334155" text-anchor="middle" font-weight="bold">평평(flush) 보조기호 = 용접 후 연마하여 평비드로 (32-38)</text>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" width="960" height="700">
+<rect x="0.0" y="0.0" width="960.0" height="700.0" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="480.0" y="44.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">용착효율 — 실제로 남는 용가재는 몇 %인가</text>
+<text x="480.0" y="76.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#6b7280" text-anchor="middle" font-weight="normal">용착효율 = 용착금속 무게 ÷ 녹아 없어진 용가재 무게 × 100</text>
+<line x1="40.0" y1="96.0" x2="920.0" y2="96.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<line x1="240.0" y1="160.0" x2="240.0" y2="470.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<line x1="860.0" y1="160.0" x2="860.0" y2="470.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<line x1="240.0" y1="160.0" x2="240.0" y2="470.0" stroke="#e2e8f0" stroke-width="1" stroke-linecap="round"/>
+<text x="240.0" y="492.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="normal">0%</text>
+<line x1="395.0" y1="160.0" x2="395.0" y2="470.0" stroke="#e2e8f0" stroke-width="1" stroke-linecap="round"/>
+<text x="395.0" y="492.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="normal">25%</text>
+<line x1="550.0" y1="160.0" x2="550.0" y2="470.0" stroke="#e2e8f0" stroke-width="1" stroke-linecap="round"/>
+<text x="550.0" y="492.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="normal">50%</text>
+<line x1="705.0" y1="160.0" x2="705.0" y2="470.0" stroke="#e2e8f0" stroke-width="1" stroke-linecap="round"/>
+<text x="705.0" y="492.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="normal">75%</text>
+<line x1="860.0" y1="160.0" x2="860.0" y2="470.0" stroke="#e2e8f0" stroke-width="1" stroke-linecap="round"/>
+<text x="860.0" y="492.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="normal">100%</text>
+<text x="40.0" y="213.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#dc2626" text-anchor="start" font-weight="bold">피복아크 용접</text>
+<rect x="240.0" y="187.0" width="403.0" height="38.0" rx="8" fill="#dc2626" stroke="none" stroke-width="0"/>
+<text x="655.0" y="213.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#dc2626" text-anchor="start" font-weight="bold">60~70%</text>
+<rect x="40.0" y="221.0" width="117.8" height="22.0" rx="13" fill="#dc2626" stroke="none" stroke-width="0"/>
+<text x="98.9" y="236.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#ffffff" text-anchor="middle" font-weight="bold">정답 ④ 가장 낮음</text>
+<text x="40.0" y="283.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#1f2937" text-anchor="start" font-weight="normal">FCAW</text>
+<rect x="240.0" y="257.0" width="558.0" height="38.0" rx="8" fill="#2563eb" stroke="none" stroke-width="0"/>
+<text x="810.0" y="283.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#475569" text-anchor="start" font-weight="bold">90% 안팎</text>
+<text x="40.0" y="353.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#1f2937" text-anchor="start" font-weight="normal">MIG</text>
+<rect x="240.0" y="327.0" width="558.0" height="38.0" rx="8" fill="#2563eb" stroke="none" stroke-width="0"/>
+<text x="810.0" y="353.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#475569" text-anchor="start" font-weight="bold">90% 안팎</text>
+<text x="40.0" y="423.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#1f2937" text-anchor="start" font-weight="normal">SAW</text>
+<rect x="240.0" y="397.0" width="589.0" height="38.0" rx="8" fill="#2563eb" stroke="none" stroke-width="0"/>
+<text x="841.0" y="423.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#475569" text-anchor="start" font-weight="bold">90% 안팎</text>
+<rect x="40.0" y="512.0" width="880.0" height="42.0" rx="10" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="480.0" y="539.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#334155" text-anchor="middle" font-weight="bold">피복아크는 봉의 30~40%가 피복 + 스패터·슬래그·가스 손실 → SAW·MIG·FCAW는 와이어 대부분이 용착금속</text>
+<rect x="32.0" y="566.0" width="896.0" height="48.0" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="480.0" y="595.2" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#7f1d1d" text-anchor="middle" font-weight="bold">용착효율이 가장 낮은 것 = ④ 피복전기(피복아크) 용접 (60~70%)</text>
+<rect x="32.0" y="626.0" width="896.0" height="60.0" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="662.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#334155" text-anchor="middle" font-weight="bold">용착효율: 피복아크 60~70%(최저) / SAW·MIG·FCAW 90% 안팎 (78-13·69-01·51-11)</text>
+</svg>

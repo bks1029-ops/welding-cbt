@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" width="960" height="700">
+<rect x="0.0" y="0.0" width="960.0" height="700.0" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="480.0" y="44.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">서브머지드 아크용접(SAW) — 플럭스 속에 아크를 묻는다</text>
+<text x="480.0" y="76.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#6b7280" text-anchor="middle" font-weight="normal">입상 용제(플럭스)를 깔고 그 속에 와이어를 꽂아 자동으로 용접</text>
+<line x1="40.0" y1="96.0" x2="920.0" y2="96.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<rect x="34.0" y="112.0" width="460.0" height="480.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="264.0" y="146.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="21" fill="#2563eb" text-anchor="middle" font-weight="bold">SAW 단면</text>
+<text x="264.0" y="170.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#6b7280" text-anchor="middle" font-weight="normal">잠호용접 — 아크가 보이지 않는다</text>
+<line x1="50.0" y1="182.0" x2="478.0" y2="182.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="60.0" y="480.0" width="408.0" height="56.0" rx="3" fill="#cbd5e1" stroke="#64748b" stroke-width="2"/>
+<path d="M 60 480 Q 120 392 264 388 Q 408 392 468 480 Z" fill="#e2e8f0" stroke="#94a3b8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="110.0" cy="452.0" r="3.0" fill="#94a3b8" stroke="none" stroke-width="2"/>
+<circle cx="150.0" cy="428.0" r="3.0" fill="#94a3b8" stroke="none" stroke-width="2"/>
+<circle cx="196.0" cy="410.0" r="3.0" fill="#94a3b8" stroke="none" stroke-width="2"/>
+<circle cx="330.0" cy="414.0" r="3.0" fill="#94a3b8" stroke="none" stroke-width="2"/>
+<circle cx="382.0" cy="438.0" r="3.0" fill="#94a3b8" stroke="none" stroke-width="2"/>
+<circle cx="420.0" cy="460.0" r="3.0" fill="#94a3b8" stroke="none" stroke-width="2"/>
+<circle cx="250.0" cy="430.0" r="3.0" fill="#94a3b8" stroke="none" stroke-width="2"/>
+<circle cx="300.0" cy="452.0" r="3.0" fill="#94a3b8" stroke="none" stroke-width="2"/>
+<line x1="264.0" y1="300.0" x2="264.0" y2="446.0" stroke="#334155" stroke-width="5" stroke-linecap="round"/>
+<circle cx="264.0" cy="462.0" r="16.0" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+<ellipse cx="264.0" cy="481.0" rx="78.0" ry="13.0" fill="#fb923c" stroke="#ea580c" stroke-width="2"/>
+<text x="282.0" y="318.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#475569" text-anchor="start" font-weight="bold">와이어(전극)</text>
+<text x="96.0" y="446.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#b45309" text-anchor="start" font-weight="bold">입상 플럭스</text>
+<text x="300.0" y="466.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#b45309" text-anchor="start" font-weight="bold">아크(가려져 안 보임)</text>
+<text x="264.0" y="556.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="bold">굵은 와이어에 수백 A → 깊은 용입 · 빠른 속도</text>
+<text x="264.0" y="578.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#5b6472" text-anchor="middle" font-weight="normal">플럭스가 아크·자외선을 가리고 슬래그가 용융지를 덮는다</text>
+<rect x="510.0" y="112.0" width="416.0" height="146.0" rx="14" fill="#f0fdf4" stroke="#86efac" stroke-width="2"/>
+<text x="718.0" y="146.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="19" fill="#15803d" text-anchor="middle" font-weight="bold">장점</text>
+<line x1="526.0" y1="182.0" x2="910.0" y2="182.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="530.0" y="198.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="start" font-weight="normal">○ 용접속도 빠르고 능률이 높다</text>
+<text x="530.0" y="220.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="start" font-weight="normal">○ 기량 차가 적고 이음 신뢰도 높음</text>
+<text x="530.0" y="242.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="start" font-weight="normal">○ 대전류 → 용입 깊고 후판에 유리</text>
+<rect x="510.0" y="270.0" width="416.0" height="146.0" rx="14" fill="#fffbeb" stroke="#fcd34d" stroke-width="2"/>
+<text x="718.0" y="304.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="19" fill="#b45309" text-anchor="middle" font-weight="bold">단점</text>
+<line x1="526.0" y1="340.0" x2="910.0" y2="340.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="530.0" y="330.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="start" font-weight="normal">○ 아크가 보이지 않아 적부를 보며</text>
+<text x="530.0" y="352.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="start" font-weight="normal">   용접할 수 없다</text>
+<text x="530.0" y="374.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#5b6472" text-anchor="start" font-weight="normal">○ 자외선 차단은 플럭스가 해 준다</text>
+<rect x="510.0" y="428.0" width="416.0" height="164.0" rx="14" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="718.0" y="462.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="19" fill="#dc2626" text-anchor="middle" font-weight="bold">틀린 설명 함정</text>
+<line x1="526.0" y1="498.0" x2="910.0" y2="498.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="718.0" y="486.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#dc2626" text-anchor="middle" font-weight="bold">× “와이어에 많은 전류를 흘려 줄 수 없고 용입이 얕다”</text>
+<text x="718.0" y="542.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#7f1d1d" text-anchor="middle" font-weight="normal">→ 정반대다. 대전류·깊은 용입이 SAW의 장점 (정답 ④)</text>
+<text x="718.0" y="572.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#5b6472" text-anchor="middle" font-weight="normal">와이어 지름 굵고 전류 수백 A — 용입 깊음</text>
+<rect x="32.0" y="626.0" width="896.0" height="60.0" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="662.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#334155" text-anchor="middle" font-weight="bold">SAW = 플럭스 속 아크(잠호), 대전류·깊은 용입·고능률, 아크가 안 보임 (32-15·32-16)</text>
+</svg>

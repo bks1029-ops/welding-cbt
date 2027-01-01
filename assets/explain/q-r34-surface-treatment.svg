@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" width="960" height="700">
+<rect x="0.0" y="0.0" width="960.0" height="700.0" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="480.0" y="44.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">표면처리 vs 표면경화 — 겉을 덮느냐, 단단하게 바꾸느냐</text>
+<text x="480.0" y="76.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#6b7280" text-anchor="middle" font-weight="normal">도장 · 전기도금 · 금속 용사 = 표면처리 / 시안화법 = 표면경화 열처리(정답 ④)</text>
+<line x1="40.0" y1="96.0" x2="920.0" y2="96.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<rect x="30.0" y="112.0" width="290.7" height="214.0" rx="14" fill="#f0fdf4" stroke="#86efac" stroke-width="2"/>
+<text x="175.3" y="144.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="18" fill="#15803d" text-anchor="middle" font-weight="bold">도장</text>
+<text x="175.3" y="172.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="normal">painting</text>
+<line x1="44.0" y1="188.0" x2="306.7" y2="188.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="175.3" y="210.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">도료로 표면을 덮음</text>
+<text x="175.3" y="235.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">녹·부식 방지</text>
+<text x="175.3" y="260.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#5b6472" text-anchor="middle" font-weight="normal">미관을 살림</text>
+<rect x="334.7" y="112.0" width="290.7" height="214.0" rx="14" fill="#f0fdf4" stroke="#86efac" stroke-width="2"/>
+<text x="480.0" y="144.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="18" fill="#15803d" text-anchor="middle" font-weight="bold">전기도금</text>
+<text x="480.0" y="172.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="normal">electroplating</text>
+<line x1="348.7" y1="188.0" x2="611.3" y2="188.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="480.0" y="210.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">금속을 얇게 입힘</text>
+<text x="480.0" y="235.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">표면 보호·미관</text>
+<text x="480.0" y="260.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#5b6472" text-anchor="middle" font-weight="normal">내식성 향상</text>
+<rect x="639.3" y="112.0" width="290.7" height="214.0" rx="14" fill="#f0fdf4" stroke="#86efac" stroke-width="2"/>
+<text x="784.7" y="144.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="18" fill="#15803d" text-anchor="middle" font-weight="bold">금속 용사</text>
+<text x="784.7" y="172.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="normal">metal spraying</text>
+<line x1="653.3" y1="188.0" x2="916.0" y2="188.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="784.7" y="210.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">녹인 금속을 뿌려 코팅</text>
+<text x="784.7" y="235.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">표면 보호</text>
+<text x="784.7" y="260.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#5b6472" text-anchor="middle" font-weight="normal">마모·부식 방지</text>
+<rect x="30.0" y="344.0" width="900.0" height="206.0" rx="14" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="480.0" y="380.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="20" fill="#dc2626" text-anchor="middle" font-weight="bold">시안화법 (cyaniding) — 정답 ④</text>
+<text x="480.0" y="412.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="normal">시안화물이 든 용융염에서 강 표면에 탄소(C)와 질소(N)를 침투시켜 단단하게 만든다</text>
+<text x="480.0" y="444.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="normal">표면을 덮어 보호하는 표면처리가 아니라, 표면을 단단하게 바꾸는 표면경화 열처리다</text>
+<text x="480.0" y="476.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#5b6472" text-anchor="middle" font-weight="bold">표면경화 계열: 시안화법 · 침탄법 · 질화법 · 고주파 유도경화</text>
+<rect x="301.9" y="498.0" width="356.1" height="26.0" rx="13" fill="#dc2626" stroke="none" stroke-width="0"/>
+<text x="480.0" y="517.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#ffffff" text-anchor="middle" font-weight="bold">표면처리(도장·전기도금·금속용사)가 아님 → 정답 ④</text>
+<rect x="32.0" y="568.0" width="896.0" height="54.0" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="480.0" y="600.2" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#7f1d1d" text-anchor="middle" font-weight="bold">정답 ④ 시안화법 — 강 표면에 탄소·질소를 침투시켜 단단하게 하는 표면경화 열처리</text>
+<rect x="32.0" y="626.0" width="896.0" height="60.0" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="662.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#334155" text-anchor="middle" font-weight="bold">표면처리 = 도장 · 전기도금 · 금속용사 / 시안화법은 표면경화 열처리(탄소·질소 침투)</text>
+</svg>

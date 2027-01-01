@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" width="960" height="700">
+<rect x="0.0" y="0.0" width="960.0" height="700.0" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="480.0" y="44.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">패턴팅(Patenting) — 강선을 인발하기 전에 조직을 고른다</text>
+<text x="480.0" y="76.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#6b7280" text-anchor="middle" font-weight="normal">탄소 0.25% 이상 강선 · 900~1,000℃ 가열 → 380~550℃ 연욕에서 항온변태</text>
+<line x1="40.0" y1="96.0" x2="920.0" y2="96.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<rect x="36.0" y="118.0" width="270.0" height="138.0" rx="14" fill="#eff6ff" stroke="#93c5fd" stroke-width="2"/>
+<text x="171.0" y="152.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="17" fill="#2563eb" text-anchor="middle" font-weight="bold">① 가열 900~1,000℃</text>
+<line x1="52.0" y1="166.0" x2="290.0" y2="166.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="171.0" y="200.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">오스테나이트 조직</text>
+<text x="171.0" y="232.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#5b6472" text-anchor="middle" font-weight="normal">강선 전체를 균일하게</text>
+<rect x="345.0" y="118.0" width="270.0" height="138.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="152.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="17" fill="#475569" text-anchor="middle" font-weight="bold">② 연욕(납욕) 380~550℃</text>
+<line x1="361.0" y1="166.0" x2="599.0" y2="166.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="480.0" y="200.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">항온변태 유도</text>
+<text x="480.0" y="232.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#5b6472" text-anchor="middle" font-weight="normal">소르바이트·미세 펄라이트</text>
+<rect x="654.0" y="118.0" width="270.0" height="138.0" rx="14" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="789.0" y="152.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="17" fill="#dc2626" text-anchor="middle" font-weight="bold">③ 인발 준비 — 정답 ③</text>
+<line x1="670.0" y1="166.0" x2="908.0" y2="166.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="789.0" y="200.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">강도 ↑ · 연성 확보</text>
+<text x="789.0" y="232.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#5b6472" text-anchor="middle" font-weight="normal">미세한 펄라이트 조직</text>
+<line x1="306.0" y1="187.0" x2="341.0" y2="187.0" stroke="#475569" stroke-width="3" stroke-linecap="round"/>
+<polygon points="341.0,187.0 331.3,192.2 331.3,181.8" fill="#475569" stroke="none"/>
+<line x1="615.0" y1="187.0" x2="650.0" y2="187.0" stroke="#475569" stroke-width="3" stroke-linecap="round"/>
+<polygon points="650.0,187.0 640.3,192.2 640.3,181.8" fill="#475569" stroke="none"/>
+<rect x="30.0" y="274.0" width="443.0" height="260.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="251.5" y="306.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="19" fill="#2563eb" text-anchor="middle" font-weight="bold">패턴팅의 조건</text>
+<line x1="44.0" y1="324.0" x2="459.0" y2="324.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="251.5" y="346.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#2563eb" text-anchor="middle" font-weight="bold">탄소 0.25% 이상의 강선</text>
+<text x="251.5" y="376.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#2563eb" text-anchor="middle" font-weight="bold">인발가공 전에 실시</text>
+<text x="251.5" y="406.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">900~1,000℃ 가열 → 380~550℃</text>
+<text x="251.5" y="436.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">항온변태 → 미세 펄라이트</text>
+<text x="251.5" y="466.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#15803d" text-anchor="middle" font-weight="bold">→ 냉간 인발이 견디게 한다</text>
+<rect x="487.0" y="274.0" width="443.0" height="260.0" rx="14" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="708.5" y="306.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="19" fill="#dc2626" text-anchor="middle" font-weight="bold">다른 열처리와 구분 ✗</text>
+<line x1="501.0" y1="324.0" x2="916.0" y2="324.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="657.2" y="340.0" width="102.6" height="24.0" rx="12" fill="#dc2626" stroke="none" stroke-width="0"/>
+<text x="708.5" y="357.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">정답 ③ 패턴팅</text>
+<text x="708.5" y="388.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">① 어닐링 — 풀림(연화·응력 제거)</text>
+<text x="708.5" y="418.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">② 담금질 — 급랭으로 경화</text>
+<text x="708.5" y="448.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">④ 템퍼링 — 뜨임(인성 회복)</text>
+<text x="708.5" y="478.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#dc2626" text-anchor="middle" font-weight="bold">→ 인발 전 조직 조정은 패턴팅</text>
+<rect x="32.0" y="568.0" width="896.0" height="54.0" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="480.0" y="600.2" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#7f1d1d" text-anchor="middle" font-weight="bold">정답 ③ 패턴팅 — 900~1,000℃ 가열 후 380~550℃ 항온변태로 미세 펄라이트 조직을 만든다</text>
+<rect x="32.0" y="626.0" width="896.0" height="60.0" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="662.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#334155" text-anchor="middle" font-weight="bold">패턴팅 = 탄소 0.25% 이상 강선 · 900~1,000℃ → 380~550℃ 연욕 항온변태 → 미세 펄라이트(인발 전)</text>
+</svg>

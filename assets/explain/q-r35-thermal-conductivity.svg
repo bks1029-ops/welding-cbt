@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" width="960" height="700">
+<rect x="0.0" y="0.0" width="960.0" height="700.0" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="480.0" y="44.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">금속의 열전도율 — 스테인리스강이 가장 작다</text>
+<text x="480.0" y="76.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#6b7280" text-anchor="middle" font-weight="normal">열전도율이 작으면 열이 퍼지지 않아 국부 과열·변형이 생기기 쉽다</text>
+<line x1="40.0" y1="96.0" x2="920.0" y2="96.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<line x1="240.0" y1="160.0" x2="240.0" y2="470.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<line x1="860.0" y1="160.0" x2="860.0" y2="470.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<line x1="240.0" y1="160.0" x2="240.0" y2="470.0" stroke="#e2e8f0" stroke-width="1" stroke-linecap="round"/>
+<text x="240.0" y="492.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="normal">0</text>
+<line x1="387.6" y1="160.0" x2="387.6" y2="470.0" stroke="#e2e8f0" stroke-width="1" stroke-linecap="round"/>
+<text x="387.6" y="492.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="normal">100</text>
+<line x1="535.2" y1="160.0" x2="535.2" y2="470.0" stroke="#e2e8f0" stroke-width="1" stroke-linecap="round"/>
+<text x="535.2" y="492.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="normal">200</text>
+<line x1="682.9" y1="160.0" x2="682.9" y2="470.0" stroke="#e2e8f0" stroke-width="1" stroke-linecap="round"/>
+<text x="682.9" y="492.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="normal">300</text>
+<line x1="830.5" y1="160.0" x2="830.5" y2="470.0" stroke="#e2e8f0" stroke-width="1" stroke-linecap="round"/>
+<text x="830.5" y="492.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="normal">400</text>
+<text x="550.0" y="516.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#5b6472" text-anchor="middle" font-weight="normal">대표값(대략, W/m·K) — 상대 비교용</text>
+<text x="40.0" y="213.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#1f2937" text-anchor="start" font-weight="normal">구리</text>
+<rect x="240.0" y="187.0" width="590.5" height="38.0" rx="8" fill="#2563eb" stroke="none" stroke-width="0"/>
+<text x="842.5" y="213.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#475569" text-anchor="start" font-weight="bold">~400</text>
+<text x="40.0" y="283.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#1f2937" text-anchor="start" font-weight="normal">알루미늄</text>
+<rect x="240.0" y="257.0" width="354.3" height="38.0" rx="8" fill="#2563eb" stroke="none" stroke-width="0"/>
+<text x="606.3" y="283.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#475569" text-anchor="start" font-weight="bold">~240</text>
+<text x="40.0" y="353.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#1f2937" text-anchor="start" font-weight="normal">연강</text>
+<rect x="240.0" y="327.0" width="73.8" height="38.0" rx="8" fill="#2563eb" stroke="none" stroke-width="0"/>
+<text x="325.8" y="353.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#475569" text-anchor="start" font-weight="bold">~50</text>
+<text x="40.0" y="423.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#dc2626" text-anchor="start" font-weight="bold">스테인리스강</text>
+<rect x="240.0" y="397.0" width="24.0" height="38.0" rx="8" fill="#dc2626" stroke="none" stroke-width="0"/>
+<text x="276.0" y="423.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#dc2626" text-anchor="start" font-weight="bold">~16</text>
+<rect x="40.0" y="431.0" width="117.8" height="22.0" rx="13" fill="#dc2626" stroke="none" stroke-width="0"/>
+<text x="98.9" y="446.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#ffffff" text-anchor="middle" font-weight="bold">정답 ③ 가장 작음</text>
+<rect x="40.0" y="548.0" width="880.0" height="0.1" rx="0" fill="none" stroke="none" stroke-width="2"/>
+<rect x="32.0" y="568.0" width="896.0" height="54.0" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="480.0" y="600.2" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#7f1d1d" text-anchor="middle" font-weight="bold">정답 ③ 스테인리스강 — 크롬·니켈이 열 전달을 방해해 철강 중에서도 가장 작다</text>
+<rect x="32.0" y="626.0" width="896.0" height="60.0" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="662.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#334155" text-anchor="middle" font-weight="bold">열전도율: 구리 &gt; 알루미늄 &gt; 연강 &gt; 스테인리스강(최소) — STS는 국부 과열·변형 주의</text>
+</svg>

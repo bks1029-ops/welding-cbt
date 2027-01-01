@@ -22,8 +22,8 @@ android {
         applicationId = "com.bks892.weldingcbt"
         minSdk = 24
         targetSdk = 36
-        versionCode = 8
-        versionName = "1.0.7"
+        versionCode = 9
+        versionName = "1.0.8"
     }
 
     signingConfigs {
@@ -68,8 +68,9 @@ android {
 val webRootDir = rootProject.file("..")
 val syncWebAssets = tasks.register<Sync>("syncWebAssets") {
     from(webRootDir) {
-        include("index.html", "data.js", "study.js", "materials.js", "favicon.svg", "manifest.webmanifest")
+        include("index.html", "data.js", "study.js", "materials.js", "explanations.js", "favicon.svg", "manifest.webmanifest")
         include("assets/materials/**")
+        include("assets/explain/**")
         include("icon-180.png", "icon-192.png", "icon-512.png")
         exclude("**/*.map", "**/.DS_Store")
     }

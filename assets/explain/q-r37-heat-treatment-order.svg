@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" width="960" height="700">
+<rect x="0.0" y="0.0" width="960.0" height="700.0" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="480.0" y="44.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">열처리 온도 순서 — 노멀라이징 &gt; 저온풀림 &gt; 저온뜨임</text>
+<text x="480.0" y="76.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#6b7280" text-anchor="middle" font-weight="normal">노멀라이징 약 900℃ · 저온풀림 약 700℃ · 저온뜨임 150~200℃ (정답 ①)</text>
+<line x1="40.0" y1="96.0" x2="920.0" y2="96.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<rect x="32.0" y="118.0" width="896.0" height="128.0" rx="14" fill="#eff6ff" stroke="#93c5fd" stroke-width="2"/>
+<text x="48.0" y="166.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="21" fill="#2563eb" text-anchor="start" font-weight="bold">노멀라이징</text>
+<text x="48.0" y="194.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#5b6472" text-anchor="start" font-weight="normal">Normalizing</text>
+<rect x="250.0" y="148.0" width="650.0" height="44.0" rx="8" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="250.0" y="148.0" width="585.0" height="44.0" rx="8" fill="#2563eb" stroke="none" stroke-width="0"/>
+<text x="845.0" y="178.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="18" fill="#2563eb" text-anchor="start" font-weight="bold">약 900℃</text>
+<text x="250.0" y="218.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="start" font-weight="normal">A3+30~50℃로 가열 후 공랭 — 조직 미세화·표준화</text>
+<rect x="32.0" y="258.0" width="896.0" height="128.0" rx="14" fill="#f0fdfa" stroke="#5eead4" stroke-width="2"/>
+<text x="48.0" y="306.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="21" fill="#0f766e" text-anchor="start" font-weight="bold">저온풀림</text>
+<text x="48.0" y="334.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#5b6472" text-anchor="start" font-weight="normal">저온 어닐링</text>
+<rect x="250.0" y="288.0" width="650.0" height="44.0" rx="8" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="250.0" y="288.0" width="455.0" height="44.0" rx="8" fill="#0f766e" stroke="none" stroke-width="0"/>
+<text x="715.0" y="318.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="18" fill="#0f766e" text-anchor="start" font-weight="bold">약 700℃</text>
+<text x="250.0" y="358.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="start" font-weight="normal">A1 이하 — 응력 제거·구상화 등 저온풀림</text>
+<rect x="32.0" y="398.0" width="896.0" height="128.0" rx="14" fill="#fffbeb" stroke="#fcd34d" stroke-width="2"/>
+<text x="48.0" y="446.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="21" fill="#b45309" text-anchor="start" font-weight="bold">저온뜨임</text>
+<text x="48.0" y="474.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#5b6472" text-anchor="start" font-weight="normal">Tempering</text>
+<rect x="250.0" y="428.0" width="650.0" height="44.0" rx="8" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>
+<rect x="250.0" y="428.0" width="113.8" height="44.0" rx="8" fill="#b45309" stroke="none" stroke-width="0"/>
+<text x="373.8" y="458.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="18" fill="#b45309" text-anchor="start" font-weight="bold">150~200℃</text>
+<text x="250.0" y="498.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="start" font-weight="normal">담금질 뒤 가열해 인성·취성을 회복</text>
+<rect x="32.0" y="568.0" width="896.0" height="54.0" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="480.0" y="600.2" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#7f1d1d" text-anchor="middle" font-weight="bold">정답 ① 노멀라이징(약 900℃) → 저온풀림(약 700℃) → 저온뜨임(150~200℃) 순으로 높다</text>
+<rect x="32.0" y="626.0" width="896.0" height="60.0" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="662.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#334155" text-anchor="middle" font-weight="bold">열처리 온도 높은 순 = 노멀라이징 &gt; 저온풀림 &gt; 저온뜨임</text>
+</svg>

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" width="960" height="700">
+<rect x="0.0" y="0.0" width="960.0" height="700.0" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="480.0" y="44.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">용접금속 조직 — 열이 빠지는 반대쪽으로 자란 주상결정</text>
+<text x="480.0" y="76.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#6b7280" text-anchor="middle" font-weight="normal">모재로 열이 빠져나가는 방향의 반대로 결정이 길게 자란다</text>
+<line x1="40.0" y1="96.0" x2="920.0" y2="96.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<rect x="30.0" y="108.0" width="470.0" height="444.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="265.0" y="138.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#475569" text-anchor="middle" font-weight="bold">열은 모재로 빠져나간다 → 결정은 반대로 자란다</text>
+<rect x="56.0" y="170.0" width="120.0" height="250.0" rx="4" fill="#e5e7eb" stroke="#475569" stroke-width="2"/>
+<rect x="176.0" y="170.0" width="150.0" height="250.0" rx="4" fill="#fef3c7" stroke="#fcd34d" stroke-width="2"/>
+<rect x="326.0" y="170.0" width="120.0" height="250.0" rx="4" fill="#e5e7eb" stroke="#475569" stroke-width="2"/>
+<line x1="178.0" y1="186.0" x2="248.0" y2="166.0" stroke="#b45309" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="324.0" y1="186.0" x2="254.0" y2="166.0" stroke="#b45309" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="178.0" y1="216.0" x2="248.0" y2="196.0" stroke="#b45309" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="324.0" y1="216.0" x2="254.0" y2="196.0" stroke="#b45309" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="178.0" y1="246.0" x2="248.0" y2="226.0" stroke="#b45309" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="324.0" y1="246.0" x2="254.0" y2="226.0" stroke="#b45309" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="178.0" y1="276.0" x2="248.0" y2="256.0" stroke="#b45309" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="324.0" y1="276.0" x2="254.0" y2="256.0" stroke="#b45309" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="178.0" y1="306.0" x2="248.0" y2="286.0" stroke="#b45309" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="324.0" y1="306.0" x2="254.0" y2="286.0" stroke="#b45309" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="178.0" y1="336.0" x2="248.0" y2="316.0" stroke="#b45309" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="324.0" y1="336.0" x2="254.0" y2="316.0" stroke="#b45309" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="178.0" y1="366.0" x2="248.0" y2="346.0" stroke="#b45309" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="324.0" y1="366.0" x2="254.0" y2="346.0" stroke="#b45309" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="178.0" y1="396.0" x2="248.0" y2="376.0" stroke="#b45309" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="324.0" y1="396.0" x2="254.0" y2="376.0" stroke="#b45309" stroke-width="2.2" stroke-linecap="round"/>
+<text x="116.0" y="300.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#475569" text-anchor="middle" font-weight="bold">모재</text>
+<text x="386.0" y="300.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#475569" text-anchor="middle" font-weight="bold">모재</text>
+<line x1="390.0" y1="148.0" x2="440.0" y2="148.0" stroke="#475569" stroke-width="2.5" stroke-linecap="round"/>
+<polygon points="440.0,148.0 432.1,152.2 432.1,143.8" fill="#475569" stroke="none"/>
+<line x1="196.0" y1="148.0" x2="146.0" y2="148.0" stroke="#475569" stroke-width="2.5" stroke-linecap="round"/>
+<polygon points="146.0,148.0 153.9,143.8 153.9,152.2" fill="#475569" stroke="none"/>
+<text x="265.0" y="452.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#b45309" text-anchor="middle" font-weight="bold">용접금속 = 주상결정 (columnar)</text>
+<text x="265.0" y="482.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#5b6472" text-anchor="middle" font-weight="normal">모재 쪽에서 안쪽으로 길게 자란 결정</text>
+<text x="265.0" y="510.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#5b6472" text-anchor="middle" font-weight="normal">→ 방향성이 생겨 충격에 약하다</text>
+<rect x="516.0" y="108.0" width="414.0" height="214.0" rx="14" fill="#fffbeb" stroke="#fcd34d" stroke-width="2"/>
+<text x="723.0" y="140.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="18" fill="#b45309" text-anchor="middle" font-weight="bold">주상결정 ✓</text>
+<line x1="530.0" y1="158.0" x2="916.0" y2="158.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="723.0" y="180.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#b45309" text-anchor="middle" font-weight="bold">열이 빠지는 반대 방향으로 성장</text>
+<text x="723.0" y="210.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">모재 쪽에서 안쪽으로 길게</text>
+<text x="723.0" y="240.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">방향성 → 충격에 약함</text>
+<rect x="516.0" y="332.0" width="414.0" height="220.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="723.0" y="364.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="17" fill="#2563eb" text-anchor="middle" font-weight="bold">다른 조직 — 정답 ②·④·① 아님</text>
+<line x1="530.0" y1="382.0" x2="916.0" y2="382.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="723.0" y="404.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">등축정 = 주조의 둥근 결정</text>
+<text x="723.0" y="436.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">수지상정 = 주조 수지 모양</text>
+<text x="723.0" y="468.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">칠정 = 급냉한 표면의 가는 결정</text>
+<rect x="32.0" y="568.0" width="896.0" height="54.0" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="480.0" y="600.2" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#7f1d1d" text-anchor="middle" font-weight="bold">정답 ③ 주상결정 — 용접금속은 열이 빠지는 반대 방향으로 길게 자란다</text>
+<rect x="32.0" y="626.0" width="896.0" height="60.0" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="662.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#334155" text-anchor="middle" font-weight="bold">용접금속 = 열 흐름 반대 방향으로 길게 자란 주상결정 → 방향성·충격 취약</text>
+</svg>

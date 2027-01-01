@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+<rect width="1200" height="760" fill="#f7f9fc"/>
+<text x="60" y="72" font-size="40" font-weight="bold" fill="#1f2937" style="font-family:'Noto Sans CJK KR',sans-serif">잔류응력 — 억지로 잡아둔 힘을 어떻게 풀까</text>
+<text x="60" y="112" font-size="24" fill="#5b6472" style="font-family:'Noto Sans CJK KR',sans-serif">부호가 문제다: 인장은 나쁘고, 표면 압축은 유리하다</text>
+<rect x="60" y="150" width="520" height="170" rx="16" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="320" y="196" font-size="28" fill="#dc2626" text-anchor="middle" font-weight="bold" style="font-family:'Noto Sans CJK KR',sans-serif">인장 잔류응력 (나쁨)</text>
+<text x="320" y="242" font-size="24" fill="#1f2937" text-anchor="middle"  style="font-family:'Noto Sans CJK KR',sans-serif">구속된 채 수축 → 힘이 안에 남음</text>
+<text x="320" y="284" font-size="23" fill="#dc2626" text-anchor="middle"  style="font-family:'Noto Sans CJK KR',sans-serif">균열 · 피로에 나쁨 (구속은 응력을 키운다)</text>
+<rect x="620" y="150" width="520" height="170" rx="16" fill="#f0fdf4" stroke="#86efac" stroke-width="2"/>
+<text x="880" y="196" font-size="28" fill="#16a34a" text-anchor="middle" font-weight="bold" style="font-family:'Noto Sans CJK KR',sans-serif">압축 잔류응력 (유리)</text>
+<text x="880" y="242" font-size="24" fill="#1f2937" text-anchor="middle"  style="font-family:'Noto Sans CJK KR',sans-serif">숏피닝으로 표면에 압축을 심으면</text>
+<text x="880" y="284" font-size="23" fill="#16a34a" text-anchor="middle" font-weight="bold" style="font-family:'Noto Sans CJK KR',sans-serif">균열이 열리지 못해 피로에 유리</text>
+<rect x="60" y="356" width="520" height="240" rx="16" fill="#eff6ff" stroke="#93c5fd" stroke-width="2"/>
+<text x="320" y="402" font-size="27" fill="#2563eb" text-anchor="middle" font-weight="bold" style="font-family:'Noto Sans CJK KR',sans-serif">경감 — 입열을 줄이고 분산</text>
+<text x="320" y="452" font-size="24" fill="#1f2937" text-anchor="middle"  style="font-family:'Noto Sans CJK KR',sans-serif">용착량 ↓ · 후퇴법 · 피닝 · 예열</text>
+<text x="320" y="500" font-size="24" fill="#1f2937" text-anchor="middle"  style="font-family:'Noto Sans CJK KR',sans-serif">스킵법: 띄엄띄엄 나눠 용접</text>
+<text x="320" y="548" font-size="32" fill="#2563eb" text-anchor="middle" font-weight="bold" style="font-family:'Noto Sans CJK KR',sans-serif">1 → 4 → 2 → 5 → 3</text>
+<rect x="620" y="356" width="520" height="240" rx="16" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="2"/>
+<text x="880" y="402" font-size="27" fill="#7c3aed" text-anchor="middle" font-weight="bold" style="font-family:'Noto Sans CJK KR',sans-serif">제거 — 풀어 없앤다</text>
+<text x="880" y="452" font-size="25" fill="#1f2937" text-anchor="middle" font-weight="bold" style="font-family:'Noto Sans CJK KR',sans-serif">국부 풀림 · 노내 풀림</text>
+<text x="880" y="500" font-size="25" fill="#1f2937" text-anchor="middle" font-weight="bold" style="font-family:'Noto Sans CJK KR',sans-serif">기계적 응력완화 (진동)</text>
+<text x="880" y="556" font-size="24" fill="#dc2626" text-anchor="middle" font-weight="bold" style="font-family:'Noto Sans CJK KR',sans-serif">노멀라이징 · 직선수축법은 아님!</text>
+<text x="60" y="716" font-size="22" fill="#5b6472" text-anchor="start"  style="font-family:'Noto Sans CJK KR',sans-serif">비유: 고무줄을 늘여 붙여 놓으면 붙인 곳에 힘이 남는다</text>
+</svg>

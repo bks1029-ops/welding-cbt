@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" width="960" height="700">
+<rect x="0.0" y="0.0" width="960.0" height="700.0" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="480.0" y="44.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">일렉트로슬래그 용접의 용입 — 전압이 높으면 깊어진다</text>
+<text x="480.0" y="76.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#6b7280" text-anchor="middle" font-weight="normal">용융 슬래그의 저항발열로 모재를 녹인다(아크 아님) — 조건에 따라 용입이 달라진다</text>
+<line x1="40.0" y1="96.0" x2="920.0" y2="96.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<rect x="30.0" y="112.0" width="430.0" height="424.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="245.0" y="144.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="18" fill="#2563eb" text-anchor="middle" font-weight="bold">용접 단면</text>
+<line x1="44.0" y1="158.0" x2="446.0" y2="158.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="64.0" y="186.0" width="34.0" height="224.0" rx="3" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>
+<rect x="392.0" y="186.0" width="34.0" height="224.0" rx="3" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>
+<text x="81.0" y="436.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#0369a1" text-anchor="middle" font-weight="bold">수냉동판</text>
+<text x="409.0" y="436.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#0369a1" text-anchor="middle" font-weight="bold">수냉동판</text>
+<rect x="98.0" y="186.0" width="130.0" height="224.0" rx="3" fill="#e5e7eb" stroke="#475569" stroke-width="2"/>
+<rect x="262.0" y="186.0" width="130.0" height="224.0" rx="3" fill="#e5e7eb" stroke="#475569" stroke-width="2"/>
+<text x="155.0" y="436.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#475569" text-anchor="middle" font-weight="bold">모재</text>
+<text x="335.0" y="436.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#475569" text-anchor="middle" font-weight="bold">모재</text>
+<rect x="228.0" y="204.0" width="34.0" height="186.0" rx="4" fill="#fde68a" stroke="#b45309" stroke-width="2"/>
+<text x="245.0" y="436.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#b45309" text-anchor="middle" font-weight="bold">슬래그 욕조</text>
+<line x1="245.0" y1="168.0" x2="245.0" y2="300.0" stroke="#dc2626" stroke-width="3" stroke-linecap="round"/>
+<text x="256.0" y="182.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12" fill="#dc2626" text-anchor="start" font-weight="bold">와이어</text>
+<line x1="245.0" y1="260.0" x2="245.0" y2="410.0" stroke="#15803d" stroke-width="3" stroke-linecap="round"/>
+<polygon points="245.0,410.0 240.3,401.2 249.7,401.2" fill="#15803d" stroke="none"/>
+<text x="245.0" y="470.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#15803d" text-anchor="middle" font-weight="bold">전압 ↑ → 욕조 깊어짐 → 용입 깊어짐</text>
+<rect x="476.0" y="112.0" width="454.0" height="130.0" rx="14" fill="#f0fdf4" stroke="#86efac" stroke-width="2"/>
+<text x="703.0" y="144.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="17" fill="#15803d" text-anchor="middle" font-weight="bold">전압이 높으면</text>
+<text x="703.0" y="172.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="normal">정답 ③ — 용입 깊어짐</text>
+<line x1="490.0" y1="188.0" x2="916.0" y2="188.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="703.0" y="210.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="normal">슬래그 욕조가 깊어짐 → 모재 쪽 열 증가</text>
+<text x="703.0" y="232.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#15803d" text-anchor="middle" font-weight="bold">→ 용입이 깊어진다</text>
+<rect x="476.0" y="258.0" width="454.0" height="130.0" rx="14" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="703.0" y="290.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="17" fill="#dc2626" text-anchor="middle" font-weight="bold">용접속도가 빠르면</text>
+<text x="703.0" y="318.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="normal">✗ 용입 얕아짐</text>
+<line x1="490.0" y1="334.0" x2="916.0" y2="334.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="703.0" y="356.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="normal">열이 전달될 시간이 짧다</text>
+<text x="703.0" y="378.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">→ 용입이 얕아진다</text>
+<rect x="476.0" y="404.0" width="454.0" height="130.0" rx="14" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="703.0" y="436.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="17" fill="#dc2626" text-anchor="middle" font-weight="bold">전기전도성이 크면</text>
+<text x="703.0" y="464.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="normal">✗ 용입 얕아짐</text>
+<line x1="490.0" y1="480.0" x2="916.0" y2="480.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="703.0" y="502.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="normal">전류가 넓게 퍼진다</text>
+<text x="703.0" y="524.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#dc2626" text-anchor="middle" font-weight="bold">→ 용입이 깊어지지 않는다</text>
+<rect x="32.0" y="568.0" width="896.0" height="54.0" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="480.0" y="600.2" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#7f1d1d" text-anchor="middle" font-weight="bold">정답 ③ 용접 전압이 높으면 슬래그 욕조가 깊어져 용입이 깊어진다</text>
+<rect x="32.0" y="626.0" width="896.0" height="60.0" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="662.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#334155" text-anchor="middle" font-weight="bold">일렉트로슬래그 용입 = 전압↑ 깊음 / 속도↑ 얕음 / 전기전도성↑ 얕음 (eng-spec)</text>
+</svg>

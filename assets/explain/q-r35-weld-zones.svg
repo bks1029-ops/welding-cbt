@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" width="960" height="700">
+<rect x="0.0" y="0.0" width="960.0" height="700.0" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="480.0" y="44.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">용접부의 야금학적 2구역 — 용착금속부와 열영향부</text>
+<text x="480.0" y="76.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#6b7280" text-anchor="middle" font-weight="normal">녹아서 굳은 부분 / 녹지는 않았지만 열을 받아 조직이 변한 부분</text>
+<line x1="40.0" y1="96.0" x2="920.0" y2="96.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<rect x="40.0" y="122.0" width="880.0" height="300.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<rect x="90.0" y="226.0" width="780.0" height="110.0" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<rect x="340.0" y="226.0" width="80.0" height="110.0" rx="0" fill="#fde68a" stroke="#fcd34d" stroke-width="2"/>
+<rect x="540.0" y="226.0" width="80.0" height="110.0" rx="0" fill="#fde68a" stroke="#fcd34d" stroke-width="2"/>
+<polygon points="380.0,226.0 460.0,276.0 540.0,226.0 540.0,336.0 380.0,336.0" fill="#fca5a5" stroke="#b91c1c" stroke-width="2" stroke-linejoin="round"/>
+<text x="460.0" y="318.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#7f1d1d" text-anchor="middle" font-weight="bold">용착금속부</text>
+<text x="380.0" y="216.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#b45309" text-anchor="middle" font-weight="bold">열영향부</text>
+<text x="540.0" y="216.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#b45309" text-anchor="middle" font-weight="bold">열영향부</text>
+<text x="180.0" y="286.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">모재(원질부)</text>
+<text x="740.0" y="286.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">모재(원질부)</text>
+<text x="460.0" y="152.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#5b6472" text-anchor="middle" font-weight="normal">← 용접부 단면 →</text>
+<line x1="460.0" y1="160.0" x2="460.0" y2="168.0" stroke="#5b6472" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="40.0" y="438.0" width="430.0" height="100.0" rx="14" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="255.0" y="470.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="18" fill="#dc2626" text-anchor="middle" font-weight="bold">용착금속부</text>
+<line x1="54.0" y1="488.0" x2="456.0" y2="488.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="255.0" y="510.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">전극·와이어가 녹아 응고한 부분</text>
+<rect x="490.0" y="438.0" width="430.0" height="100.0" rx="14" fill="#fffbeb" stroke="#fcd34d" stroke-width="2"/>
+<text x="705.0" y="470.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="18" fill="#b45309" text-anchor="middle" font-weight="bold">열영향부(HAZ)</text>
+<line x1="504.0" y1="488.0" x2="906.0" y2="488.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="705.0" y="510.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">녹지는 않았지만 열을 받아 조직이 변한 부분</text>
+<rect x="32.0" y="568.0" width="896.0" height="54.0" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="480.0" y="600.2" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#7f1d1d" text-anchor="middle" font-weight="bold">정답 ④ 용착금속부와 열 영향부 — 용접부를 야금학적으로 나눈 두 구역</text>
+<rect x="32.0" y="626.0" width="896.0" height="60.0" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="662.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#334155" text-anchor="middle" font-weight="bold">용접부 = 용착금속부(녹은 부분) + 열영향부(녹지 않고 열만 받은 부분) / 원질부는 모재</text>
+</svg>

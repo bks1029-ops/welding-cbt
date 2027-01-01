@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" width="960" height="700">
+<rect x="0.0" y="0.0" width="960.0" height="700.0" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="480.0" y="44.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">천이온도 — 충격값이 뚝 떨어지는 경계</text>
+<text x="480.0" y="76.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#6b7280" text-anchor="middle" font-weight="normal">Transition Temperature · 이 아래에서는 취성 파괴가 일어나기 쉽다</text>
+<line x1="40.0" y1="96.0" x2="920.0" y2="96.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<rect x="34.0" y="112.0" width="580.0" height="480.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="324.0" y="146.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="21" fill="#2563eb" text-anchor="middle" font-weight="bold">충격값과 온도</text>
+<text x="324.0" y="170.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#6b7280" text-anchor="middle" font-weight="normal">온도가 낮아지면 충격값이 급격히 떨어진다</text>
+<line x1="50.0" y1="182.0" x2="598.0" y2="182.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="112.0" y="232.0" width="218.0" height="258.0" rx="0" fill="#fef2f2" stroke="none" stroke-width="0"/>
+<rect x="334.0" y="232.0" width="222.0" height="258.0" rx="0" fill="#f0fdf4" stroke="none" stroke-width="0"/>
+<text x="222.0" y="262.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#dc2626" text-anchor="middle" font-weight="bold">취성 영역 (저온)</text>
+<text x="462.0" y="300.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#15803d" text-anchor="middle" font-weight="bold">연성 영역 (고온)</text>
+<line x1="110.0" y1="232.0" x2="110.0" y2="490.0" stroke="#475569" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="110.0" y1="490.0" x2="556.0" y2="490.0" stroke="#475569" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M 118 468 Q 200 466 262 458 Q 306 446 334 396 Q 366 300 430 258 L 548 242" fill="none" stroke="#2563eb" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="334.0" y1="232.0" x2="334.0" y2="490.0" stroke="#dc2626" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="7 5"/>
+<text x="334.0" y="220.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#dc2626" text-anchor="middle" font-weight="bold">천이온도</text>
+<text x="118.0" y="250.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#5b6472" text-anchor="start" font-weight="normal">충격값 ↑</text>
+<text x="548.0" y="512.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#475569" text-anchor="middle" font-weight="bold">온도 →</text>
+<text x="118.0" y="268.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12" fill="#5b6472" text-anchor="start" font-weight="normal"></text>
+<text x="522.0" y="440.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#2563eb" text-anchor="middle" font-weight="bold">흡수 에너지</text>
+<rect x="632.0" y="112.0" width="294.0" height="480.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="779.0" y="146.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="21" fill="#2563eb" text-anchor="middle" font-weight="bold">천이온도</text>
+<text x="779.0" y="170.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#6b7280" text-anchor="middle" font-weight="normal">Transition Temperature</text>
+<line x1="648.0" y1="182.0" x2="910.0" y2="182.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="650.0" y="196.0" width="258.0" height="76.0" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="2"/>
+<text x="779.0" y="226.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="17" fill="#2563eb" text-anchor="middle" font-weight="bold">정답 ① 천이온도</text>
+<text x="779.0" y="254.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="normal">충격값이 급격히 떨어지는 온도</text>
+<text x="650.0" y="302.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#1f2937" text-anchor="start" font-weight="normal">○ 이 아래에서 취성 파괴</text>
+<text x="650.0" y="328.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#1f2937" text-anchor="start" font-weight="normal">○ 저온 구조물·탱크 설계 기준</text>
+<text x="650.0" y="354.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#1f2937" text-anchor="start" font-weight="normal">○ 충격시험으로 확인</text>
+<rect x="650.0" y="382.0" width="258.0" height="190.0" rx="10" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="666.0" y="410.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#dc2626" text-anchor="start" font-weight="bold">함정</text>
+<text x="666.0" y="436.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#7f1d1d" text-anchor="start" font-weight="normal">× 용융온도 = 녹는 온도</text>
+<text x="666.0" y="460.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#7f1d1d" text-anchor="start" font-weight="normal">× 변태온도 = A1~A4</text>
+<text x="666.0" y="484.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#7f1d1d" text-anchor="start" font-weight="normal">   철의 조직이 바뀌는 온도</text>
+<text x="666.0" y="508.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#7f1d1d" text-anchor="start" font-weight="normal">× 냉간온도 = 없는 용어</text>
+<rect x="32.0" y="626.0" width="896.0" height="60.0" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="662.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#334155" text-anchor="middle" font-weight="bold">천이온도 = 충격값 급락 경계 — 저온 설계 기준 (41-29)</text>
+</svg>

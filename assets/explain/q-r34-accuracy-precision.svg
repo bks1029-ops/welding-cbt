@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" width="960" height="700">
+<rect x="0.0" y="0.0" width="960.0" height="700.0" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="480.0" y="44.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">정확성 vs 정밀도 — 과녁으로 가르는 두 개념</text>
+<text x="480.0" y="76.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#6b7280" text-anchor="middle" font-weight="normal">정확성 = 평균값이 참값에 가까운 정도 / 정밀도 = 측정값끼리 모인 정도</text>
+<line x1="40.0" y1="96.0" x2="920.0" y2="96.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<rect x="30.0" y="112.0" width="442.0" height="310.0" rx="14" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="251.0" y="144.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="19" fill="#dc2626" text-anchor="middle" font-weight="bold">정확성 (Accuracy) — 정답 ②</text>
+<text x="251.0" y="168.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="normal">평균값이 참값에 가까운 정도</text>
+<line x1="44.0" y1="182.0" x2="458.0" y2="182.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<circle cx="170.0" cy="302.0" r="92.0" fill="#ffffff" stroke="#475569" stroke-width="2"/>
+<circle cx="170.0" cy="302.0" r="62.0" fill="#ffffff" stroke="#475569" stroke-width="2"/>
+<circle cx="170.0" cy="302.0" r="31.0" fill="#ffffff" stroke="#475569" stroke-width="2"/>
+<circle cx="170.0" cy="302.0" r="6.0" fill="#475569" stroke="none" stroke-width="2"/>
+<circle cx="170.0" cy="302.0" r="8.0" fill="#dc2626" stroke="none" stroke-width="2"/>
+<circle cx="190.0" cy="288.0" r="8.0" fill="#dc2626" stroke="none" stroke-width="2"/>
+<circle cx="152.0" cy="318.0" r="8.0" fill="#dc2626" stroke="none" stroke-width="2"/>
+<circle cx="184.0" cy="320.0" r="8.0" fill="#dc2626" stroke="none" stroke-width="2"/>
+<circle cx="154.0" cy="284.0" r="8.0" fill="#dc2626" stroke="none" stroke-width="2"/>
+<rect x="198.7" y="384.0" width="104.6" height="24.0" rx="13" fill="#dc2626" stroke="none" stroke-width="0"/>
+<text x="251.0" y="401.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">정답 ② 정확성</text>
+<rect x="488.0" y="112.0" width="442.0" height="310.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="709.0" y="144.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="19" fill="#2563eb" text-anchor="middle" font-weight="bold">정밀도 (Precision)</text>
+<text x="709.0" y="168.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#6b7280" text-anchor="middle" font-weight="normal">측정값끼리 얼마나 모여 있나</text>
+<line x1="502.0" y1="182.0" x2="916.0" y2="182.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<circle cx="628.0" cy="302.0" r="92.0" fill="#ffffff" stroke="#475569" stroke-width="2"/>
+<circle cx="628.0" cy="302.0" r="62.0" fill="#ffffff" stroke="#475569" stroke-width="2"/>
+<circle cx="628.0" cy="302.0" r="31.0" fill="#ffffff" stroke="#475569" stroke-width="2"/>
+<circle cx="628.0" cy="302.0" r="6.0" fill="#475569" stroke="none" stroke-width="2"/>
+<circle cx="674.0" cy="262.0" r="8.0" fill="#dc2626" stroke="none" stroke-width="2"/>
+<circle cx="686.0" cy="274.0" r="8.0" fill="#dc2626" stroke="none" stroke-width="2"/>
+<circle cx="668.0" cy="272.0" r="8.0" fill="#dc2626" stroke="none" stroke-width="2"/>
+<circle cx="690.0" cy="258.0" r="8.0" fill="#dc2626" stroke="none" stroke-width="2"/>
+<circle cx="678.0" cy="280.0" r="8.0" fill="#dc2626" stroke="none" stroke-width="2"/>
+<text x="709.0" y="410.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#5b6472" text-anchor="middle" font-weight="normal">참값에서 벗어나 있지만 값끼리 모임</text>
+<rect x="30.0" y="440.0" width="443.0" height="112.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="251.5" y="472.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#475569" text-anchor="middle" font-weight="bold">오차</text>
+<text x="251.5" y="500.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12" fill="#6b7280" text-anchor="middle" font-weight="normal">측정값과 참값의 차이</text>
+<line x1="44.0" y1="516.0" x2="459.0" y2="516.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="251.5" y="538.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="normal">측정값 − 참값</text>
+<rect x="487.0" y="440.0" width="443.0" height="112.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="708.5" y="472.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#475569" text-anchor="middle" font-weight="bold">신뢰성</text>
+<text x="708.5" y="500.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12" fill="#6b7280" text-anchor="middle" font-weight="normal">같은 조건에서 안정되게 기능</text>
+<line x1="501.0" y1="516.0" x2="916.0" y2="516.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="708.5" y="538.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="normal">오래·안정적으로 기능하는 성질</text>
+<rect x="32.0" y="568.0" width="896.0" height="54.0" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="480.0" y="600.2" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#7f1d1d" text-anchor="middle" font-weight="bold">정답 ② 정확성 — 무한히 측정한 분포의 평균값과 참값의 차이를 말한다</text>
+<rect x="32.0" y="626.0" width="896.0" height="60.0" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="662.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#334155" text-anchor="middle" font-weight="bold">정확성 = 평균값이 참값에 가까운 정도 / 정밀도 = 측정값끼리 모인 정도</text>
+</svg>

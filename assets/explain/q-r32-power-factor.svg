@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" width="960" height="700">
+<rect x="0.0" y="0.0" width="960.0" height="700.0" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="480.0" y="44.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">역률과 효율 — 전원입력에서 아크출력까지</text>
+<text x="480.0" y="76.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#6b7280" text-anchor="middle" font-weight="normal">역률 = 소비전력 ÷ 전원입력 × 100(%)  /  효율 = 아크출력 ÷ 소비전력 × 100(%)</text>
+<line x1="40.0" y1="96.0" x2="920.0" y2="96.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<rect x="34.0" y="112.0" width="430.0" height="480.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="249.0" y="146.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="21" fill="#2563eb" text-anchor="middle" font-weight="bold">전력의 흐름</text>
+<text x="249.0" y="170.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#6b7280" text-anchor="middle" font-weight="normal">전원에서 아크까지</text>
+<line x1="50.0" y1="182.0" x2="448.0" y2="182.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="64.0" y="196.0" width="370.0" height="66.0" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="2"/>
+<text x="249.0" y="224.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="17" fill="#2563eb" text-anchor="middle" font-weight="bold">전원입력 (피상전력)</text>
+<text x="249.0" y="248.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#5b6472" text-anchor="middle" font-weight="normal">무부하전압 × 전류</text>
+<line x1="249.0" y1="262.0" x2="249.0" y2="312.0" stroke="#475569" stroke-width="3" stroke-linecap="round"/>
+<polygon points="249.0,312.0 243.8,302.3 254.2,302.3" fill="#475569" stroke="none"/>
+<text x="264.0" y="280.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#5b6472" text-anchor="start" font-weight="normal">무효분 — 철심 자화에 쓰여</text>
+<text x="264.0" y="299.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#5b6472" text-anchor="start" font-weight="normal">실제 일은 하지 않음</text>
+<rect x="64.0" y="316.0" width="370.0" height="66.0" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="2"/>
+<text x="249.0" y="344.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="17" fill="#2563eb" text-anchor="middle" font-weight="bold">소비전력 (유효전력)</text>
+<text x="249.0" y="368.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#5b6472" text-anchor="middle" font-weight="normal">아크전력 + 내부손실</text>
+<line x1="150.0" y1="382.0" x2="150.0" y2="438.0" stroke="#15803d" stroke-width="3" stroke-linecap="round"/>
+<polygon points="150.0,438.0 144.8,428.3 155.2,428.3" fill="#15803d" stroke="none"/>
+<line x1="348.0" y1="382.0" x2="348.0" y2="438.0" stroke="#b45309" stroke-width="3" stroke-linecap="round"/>
+<polygon points="348.0,438.0 342.8,428.3 353.2,428.3" fill="#b45309" stroke="none"/>
+<rect x="64.0" y="442.0" width="176.0" height="90.0" rx="10" fill="#f0fdf4" stroke="#86efac" stroke-width="2"/>
+<text x="152.0" y="470.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#15803d" text-anchor="middle" font-weight="bold">아크출력</text>
+<text x="152.0" y="494.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#5b6472" text-anchor="middle" font-weight="normal">아크전압 × 전류</text>
+<text x="152.0" y="516.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#5b6472" text-anchor="middle" font-weight="normal">실제로 한 일</text>
+<rect x="258.0" y="442.0" width="176.0" height="90.0" rx="10" fill="#fffbeb" stroke="#fcd34d" stroke-width="2"/>
+<text x="346.0" y="470.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#b45309" text-anchor="middle" font-weight="bold">내부손실</text>
+<text x="346.0" y="494.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#5b6472" text-anchor="middle" font-weight="normal">등손 · 철손 등</text>
+<text x="346.0" y="516.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#5b6472" text-anchor="middle" font-weight="normal">열로 새는 몫</text>
+<rect x="478.0" y="112.0" width="448.0" height="480.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="702.0" y="146.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="21" fill="#2563eb" text-anchor="middle" font-weight="bold">역률 · 효율 · 함정</text>
+<text x="702.0" y="170.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#6b7280" text-anchor="middle" font-weight="normal">두 식의 분자·분모를 바꿔 낸다</text>
+<line x1="494.0" y1="182.0" x2="910.0" y2="182.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="496.0" y="196.0" width="412.0" height="82.0" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="2"/>
+<text x="702.0" y="228.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="18" fill="#2563eb" text-anchor="middle" font-weight="bold">역률 = (소비전력 ÷ 전원입력) × 100%</text>
+<text x="702.0" y="258.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">정답 ③ — 실제로 일한 몫의 비율</text>
+<rect x="496.0" y="290.0" width="412.0" height="82.0" rx="10" fill="#f0fdf4" stroke="#86efac" stroke-width="2"/>
+<text x="702.0" y="322.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="18" fill="#15803d" text-anchor="middle" font-weight="bold">효율 = (아크출력 ÷ 소비전력) × 100%</text>
+<text x="702.0" y="352.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">아크가 낸 일 ÷ 끌어다 쓴 전력</text>
+<rect x="496.0" y="384.0" width="412.0" height="128.0" rx="10" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="516.0" y="412.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#dc2626" text-anchor="start" font-weight="bold">함정</text>
+<text x="516.0" y="438.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#7f1d1d" text-anchor="start" font-weight="normal">× 아크출력 ÷ 소비전력 = 효율 (역률 아님)</text>
+<text x="516.0" y="464.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#7f1d1d" text-anchor="start" font-weight="normal">× 소비전력 ÷ 아크출력 = 뒤집은 꼴</text>
+<text x="516.0" y="490.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#7f1d1d" text-anchor="start" font-weight="normal">× 아크전압 ÷ 소비전력 = 단위부터 다름</text>
+<text x="702.0" y="538.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#5b6472" text-anchor="middle" font-weight="normal">역률이 낮으면 같은 아크 출력에 전원입력이 커져</text>
+<text x="702.0" y="559.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#5b6472" text-anchor="middle" font-weight="normal">전기료·시설비가 는다</text>
+<rect x="32.0" y="626.0" width="896.0" height="60.0" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="662.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#334155" text-anchor="middle" font-weight="bold">역률 = 소비전력 ÷ 전원입력 × 100%  —  분자·분모를 바꾼 함정 조심 (61-08·45-11)</text>
+</svg>

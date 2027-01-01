@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" width="960" height="700">
+<rect x="0.0" y="0.0" width="960.0" height="700.0" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="480.0" y="44.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">큰 하중·충격·저온의 이음 — 판 두께 전체가 이어지는 완전용입</text>
+<text x="480.0" y="76.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#6b7280" text-anchor="middle" font-weight="normal">양쪽에서 판 두께 전체를 녹여 붙이는 완전용입 이음(양면 X형·T형 홈 완전용입)이 알맞다</text>
+<line x1="40.0" y1="96.0" x2="920.0" y2="96.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<rect x="30.0" y="112.0" width="252.0" height="300.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="156.0" y="142.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="20" fill="#475569" text-anchor="middle" font-weight="bold">①</text>
+<rect x="58.0" y="162.0" width="88.0" height="128.0" rx="4" fill="#e2e8f0" stroke="#475569" stroke-width="2"/>
+<rect x="166.0" y="162.0" width="88.0" height="128.0" rx="4" fill="#e2e8f0" stroke="#475569" stroke-width="2"/>
+<polygon points="130.0,162.0 182.0,162.0 160.0,226.0 152.0,226.0" fill="#fffbeb" stroke="#b45309" stroke-width="2" stroke-linejoin="round"/>
+<line x1="156.0" y1="226.0" x2="156.0" y2="290.0" stroke="#dc2626" stroke-width="4" stroke-linecap="round" stroke-dasharray="6 5"/>
+<text x="156.0" y="316.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#dc2626" text-anchor="middle" font-weight="bold">루트가 안 녹음 ✗</text>
+<text x="156.0" y="376.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="bold">한쪽 V — 부분용입</text>
+<text x="156.0" y="400.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#5b6472" text-anchor="middle" font-weight="normal">완전용입 아님</text>
+<rect x="246.0" y="112.0" width="252.0" height="300.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="372.0" y="142.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="20" fill="#475569" text-anchor="middle" font-weight="bold">②</text>
+<rect x="274.0" y="162.0" width="88.0" height="128.0" rx="4" fill="#e2e8f0" stroke="#475569" stroke-width="2"/>
+<rect x="382.0" y="162.0" width="88.0" height="128.0" rx="4" fill="#e2e8f0" stroke="#475569" stroke-width="2"/>
+<polygon points="346.0,162.0 398.0,162.0 376.0,214.0 368.0,214.0" fill="#fffbeb" stroke="#b45309" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="368.0,238.0 376.0,238.0 398.0,290.0 346.0,290.0" fill="#fffbeb" stroke="#b45309" stroke-width="2" stroke-linejoin="round"/>
+<line x1="372.0" y1="214.0" x2="372.0" y2="238.0" stroke="#dc2626" stroke-width="4" stroke-linecap="round" stroke-dasharray="6 5"/>
+<text x="372.0" y="316.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#dc2626" text-anchor="middle" font-weight="bold">가운데가 안 이어짐 ✗</text>
+<text x="372.0" y="376.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="bold">부분용입(루트 미용입)</text>
+<text x="372.0" y="400.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#5b6472" text-anchor="middle" font-weight="normal">완전용입 아님</text>
+<rect x="462.0" y="112.0" width="252.0" height="300.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="588.0" y="142.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="20" fill="#475569" text-anchor="middle" font-weight="bold">③</text>
+<rect x="484.0" y="214.0" width="104.0" height="44.0" rx="4" fill="#e2e8f0" stroke="#475569" stroke-width="2"/>
+<rect x="588.0" y="160.0" width="44.0" height="148.0" rx="4" fill="#e2e8f0" stroke="#475569" stroke-width="2"/>
+<polygon points="588.0,214.0 562.0,214.0 588.0,188.0" fill="#fffbeb" stroke="#b45309" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="588.0,258.0 562.0,258.0 588.0,284.0" fill="#fffbeb" stroke="#b45309" stroke-width="2" stroke-linejoin="round"/>
+<line x1="588.0" y1="214.0" x2="588.0" y2="258.0" stroke="#dc2626" stroke-width="4" stroke-linecap="round" stroke-dasharray="6 5"/>
+<text x="588.0" y="328.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#dc2626" text-anchor="middle" font-weight="bold">목두께가 판 두께보다 얇음 ✗</text>
+<text x="588.0" y="376.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="bold">T형 필릿 이음</text>
+<text x="588.0" y="400.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#5b6472" text-anchor="middle" font-weight="normal">완전용입 아님</text>
+<rect x="678.0" y="112.0" width="252.0" height="300.0" rx="14" fill="#f0fdf4" stroke="#86efac" stroke-width="3"/>
+<text x="804.0" y="142.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="20" fill="#15803d" text-anchor="middle" font-weight="bold">④</text>
+<rect x="700.0" y="214.0" width="104.0" height="44.0" rx="4" fill="#e2e8f0" stroke="#475569" stroke-width="2"/>
+<rect x="804.0" y="160.0" width="44.0" height="148.0" rx="4" fill="#e2e8f0" stroke="#475569" stroke-width="2"/>
+<polygon points="804.0,160.0 778.0,214.0 804.0,214.0" fill="#fffbeb" stroke="#b45309" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="804.0,258.0 778.0,258.0 804.0,312.0" fill="#fffbeb" stroke="#b45309" stroke-width="2" stroke-linejoin="round"/>
+<rect x="802.0" y="214.0" width="6.0" height="44.0" rx="2" fill="#b45309" stroke="#b45309" stroke-width="2"/>
+<text x="804.0" y="334.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#15803d" text-anchor="middle" font-weight="bold">판 두께 전체가 이어짐 ✓</text>
+<text x="804.0" y="376.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#15803d" text-anchor="middle" font-weight="bold">T형 홈 완전용입 ★</text>
+<text x="804.0" y="400.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#15803d" text-anchor="middle" font-weight="bold">정답 ④</text>
+<rect x="32.0" y="428.0" width="896.0" height="118.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="458.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="18" fill="#2563eb" text-anchor="middle" font-weight="bold">왜 ④가 완전용입인가</text>
+<text x="480.0" y="486.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">· 판 두께 전체를 녹여 붙어야 큰 하중·충격·교번하중·저온을 견딘다</text>
+<text x="480.0" y="511.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">· ①②는 루트가 안 녹은 부분용입, ③은 목두께가 판 두께보다 얇은 필릿</text>
+<text x="480.0" y="536.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#15803d" text-anchor="middle" font-weight="bold">· ④는 양쪽에서 판 두께 전체를 녹인 T형 홈 완전용입 이음 ★ 정답</text>
+<rect x="32.0" y="568.0" width="896.0" height="54.0" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="480.0" y="600.2" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#7f1d1d" text-anchor="middle" font-weight="bold">정답 ④ — 큰 하중·충격·교번하중이나 저온에 쓰는 이음은 판 두께 전체를 녹인 완전용입 이음이다</text>
+<rect x="32.0" y="626.0" width="896.0" height="60.0" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="662.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#334155" text-anchor="middle" font-weight="bold">큰 하중·충격·교번하중·저온 = 완전용입 이음 (판 두께 전체를 양쪽에서 녹여 붙임)</text>
+</svg>

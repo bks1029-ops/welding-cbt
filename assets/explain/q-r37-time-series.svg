@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" width="960" height="700">
+<rect x="0.0" y="0.0" width="960.0" height="700.0" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="480.0" y="44.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">시계열 변동 4요소 — 추세 · 순환 · 계절 · 우연</text>
+<text x="480.0" y="76.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#6b7280" text-anchor="middle" font-weight="normal">판매변동은 시계열 변동의 구성 요소가 아니다 (정답 ④)</text>
+<line x1="40.0" y1="96.0" x2="920.0" y2="96.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<rect x="30.0" y="112.0" width="900.0" height="196.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<line x1="80.0" y1="252.0" x2="890.0" y2="160.0" stroke="#dc2626" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="8 6"/>
+<path d="M 80 255 C 130 250, 140 225, 200 235 S 270 255, 330 240 S 400 210, 470 215 S 540 240, 600 215 S 670 175, 740 185 S 820 168, 890 152" fill="none" stroke="#2563eb" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="80.0" y="138.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">― 빨간 점선 = 추세(장기 방향)</text>
+<text x="470.0" y="138.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">― 파란 곡선 = 주기적 파동 + 우연한 삐침</text>
+<text x="80.0" y="290.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#5b6472" text-anchor="start" font-weight="normal">실제 데이터 = 추세 + 순환 + 계절 + 우연이 겹쳐 나타난다</text>
+<rect x="30.0" y="324.0" width="214.5" height="222.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="137.2" y="356.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="17" fill="#2563eb" text-anchor="middle" font-weight="bold">추세 변동</text>
+<line x1="44.0" y1="374.0" x2="230.5" y2="374.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="137.2" y="396.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="normal">장기간 상승·하강</text>
+<text x="137.2" y="426.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="normal">오랜 기간의 방향</text>
+<text x="137.2" y="456.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#5b6472" text-anchor="middle" font-weight="normal">예: 매출의 성장</text>
+<rect x="258.5" y="324.0" width="214.5" height="222.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="365.8" y="356.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="17" fill="#2563eb" text-anchor="middle" font-weight="bold">순환 변동</text>
+<line x1="272.5" y1="374.0" x2="459.0" y2="374.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="365.8" y="396.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="normal">몇 년 주기의 파도</text>
+<text x="365.8" y="426.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="normal">경기 순환에 따름</text>
+<text x="365.8" y="456.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#5b6472" text-anchor="middle" font-weight="normal">예: 불황과 호황</text>
+<rect x="487.0" y="324.0" width="214.5" height="222.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="594.2" y="356.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="17" fill="#2563eb" text-anchor="middle" font-weight="bold">계절 변동</text>
+<line x1="501.0" y1="374.0" x2="687.5" y2="374.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="594.2" y="396.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="normal">1년 주기 반복</text>
+<text x="594.2" y="426.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="normal">계절·월별 패턴</text>
+<text x="594.2" y="456.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#5b6472" text-anchor="middle" font-weight="normal">예: 여름 성수기</text>
+<rect x="715.5" y="324.0" width="214.5" height="222.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="822.8" y="356.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="17" fill="#2563eb" text-anchor="middle" font-weight="bold">우연 변동</text>
+<line x1="729.5" y1="374.0" x2="916.0" y2="374.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="822.8" y="396.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="normal">불규칙·예측 불가</text>
+<text x="822.8" y="426.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="normal">우발적 원인</text>
+<text x="822.8" y="456.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#5b6472" text-anchor="middle" font-weight="normal">예: 돌발 사고</text>
+<rect x="32.0" y="568.0" width="896.0" height="54.0" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="480.0" y="600.2" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#7f1d1d" text-anchor="middle" font-weight="bold">정답 ④ 판매변동 — 시계열 변동은 추세·순환·계절·우연 변동으로 나뉜다</text>
+<rect x="32.0" y="626.0" width="896.0" height="60.0" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="662.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#334155" text-anchor="middle" font-weight="bold">시계열 변동 = 추세 · 순환 · 계절 · 우연 / '판매변동'은 구성 요소가 아니다</text>
+</svg>

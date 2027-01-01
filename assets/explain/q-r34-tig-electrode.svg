@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" width="960" height="700">
+<rect x="0.0" y="0.0" width="960.0" height="700.0" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="480.0" y="44.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">TIG 전극의 구비 조건 — 녹지 않아야 전극이다</text>
+<text x="480.0" y="76.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#6b7280" text-anchor="middle" font-weight="normal">텅스텐은 융점 약 3,400℃ / 조건 4가지 중 ‘저 용융점’만 틀린 조건</text>
+<line x1="40.0" y1="96.0" x2="920.0" y2="96.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<rect x="30.0" y="112.0" width="214.5" height="286.0" rx="14" fill="#f0fdf4" stroke="#86efac" stroke-width="2"/>
+<text x="137.2" y="144.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="17" fill="#15803d" text-anchor="middle" font-weight="bold">높은 융점</text>
+<text x="137.2" y="172.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="normal">✓ 조건</text>
+<line x1="44.0" y1="188.0" x2="230.5" y2="188.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="137.2" y="210.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#15803d" text-anchor="middle" font-weight="bold">텅스텐 3,400℃</text>
+<text x="137.2" y="234.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="normal">아크 열에 녹지 않음</text>
+<text x="137.2" y="258.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#5b6472" text-anchor="middle" font-weight="normal">비소모성 전극</text>
+<rect x="258.5" y="112.0" width="214.5" height="286.0" rx="14" fill="#f0fdf4" stroke="#86efac" stroke-width="2"/>
+<text x="365.8" y="144.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="17" fill="#15803d" text-anchor="middle" font-weight="bold">전자 방출</text>
+<text x="365.8" y="172.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="normal">✓ 잘 될 것</text>
+<line x1="272.5" y1="188.0" x2="459.0" y2="188.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="365.8" y="210.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="normal">열전자를 잘 내보냄</text>
+<text x="365.8" y="234.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="normal">아크가 안정됨</text>
+<text x="365.8" y="258.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#5b6472" text-anchor="middle" font-weight="normal">전자 방출이 잘 되는 금속</text>
+<rect x="487.0" y="112.0" width="214.5" height="286.0" rx="14" fill="#f0fdf4" stroke="#86efac" stroke-width="2"/>
+<text x="594.2" y="144.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="17" fill="#15803d" text-anchor="middle" font-weight="bold">전기 저항률</text>
+<text x="594.2" y="172.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="normal">✓ 적을 것</text>
+<line x1="501.0" y1="188.0" x2="687.5" y2="188.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="594.2" y="210.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="normal">전류가 잘 흐름</text>
+<text x="594.2" y="234.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="normal">전극이 덜 뜨거워짐</text>
+<text x="594.2" y="258.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#5b6472" text-anchor="middle" font-weight="normal">저항률이 적은 금속</text>
+<rect x="715.5" y="112.0" width="214.5" height="286.0" rx="14" fill="#f0fdf4" stroke="#86efac" stroke-width="2"/>
+<text x="822.8" y="144.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="17" fill="#15803d" text-anchor="middle" font-weight="bold">열전도성</text>
+<text x="822.8" y="172.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="normal">✓ 좋을 것</text>
+<line x1="729.5" y1="188.0" x2="916.0" y2="188.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="822.8" y="210.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="normal">열을 빨리 빼냄</text>
+<text x="822.8" y="234.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="normal">전극이 덜 손상됨</text>
+<text x="822.8" y="258.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#5b6472" text-anchor="middle" font-weight="normal">열 전도성이 좋은 금속</text>
+<rect x="30.0" y="414.0" width="900.0" height="122.0" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="480.0" y="450.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="18" fill="#dc2626" text-anchor="middle" font-weight="bold">✗ 저 용융점의 금속 — 정답 ① (틀린 조건)</text>
+<text x="480.0" y="482.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="normal">융점이 낮으면 아크 열에 전극이 녹아 용착금속에 섞여 들어간다</text>
+<text x="480.0" y="512.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="normal">그래서 TIG 전극은 텅스텐처럼 융점이 매우 높은 금속을 쓴다</text>
+<rect x="32.0" y="568.0" width="896.0" height="54.0" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="480.0" y="600.2" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#7f1d1d" text-anchor="middle" font-weight="bold">정답 ① 저 용융점 — TIG 전극은 융점 높고 · 전자방출 잘되고 · 저항률 적고 · 열전도 좋아야</text>
+<rect x="32.0" y="626.0" width="896.0" height="60.0" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="662.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#334155" text-anchor="middle" font-weight="bold">TIG 전극 조건 = 융점 높음(텅스텐) · 전자방출 · 저항률 적음 · 열전도 좋음</text>
+</svg>

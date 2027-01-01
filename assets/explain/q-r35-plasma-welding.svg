@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" width="960" height="700">
+<rect x="0.0" y="0.0" width="960.0" height="700.0" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="480.0" y="44.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">플라스마 젯트 용접 — 이온화된 기체를 노즐로 압축해 뿜는다</text>
+<text x="480.0" y="76.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#6b7280" text-anchor="middle" font-weight="normal">기체를 가열해 양이온·전자가 섞인 도전성 가스체(플라스마)로 만들어 분출</text>
+<line x1="40.0" y1="96.0" x2="920.0" y2="96.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<rect x="30.0" y="112.0" width="420.0" height="424.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="240.0" y="142.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="18" fill="#2563eb" text-anchor="middle" font-weight="bold">플라스마 토치</text>
+<rect x="180.0" y="160.0" width="120.0" height="70.0" rx="6" fill="#cbd5e1" stroke="#475569" stroke-width="2"/>
+<rect x="226.0" y="200.0" width="28.0" height="62.0" rx="3" fill="#334155" stroke="#475569" stroke-width="2"/>
+<polygon points="196.0,230.0 284.0,230.0 262.0,272.0 218.0,272.0" fill="#94a3b8" stroke="#475569" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="218.0,272.0 262.0,272.0 250.0,340.0 230.0,340.0" fill="#93c5fd" stroke="#2563eb" stroke-width="2" stroke-linejoin="round"/>
+<rect x="80.0" y="340.0" width="320.0" height="60.0" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<ellipse cx="240.0" cy="340.0" rx="16.0" ry="22.0" fill="#ef4444" stroke="#991b1b" stroke-width="2"/>
+<text x="240.0" y="184.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="bold">토치</text>
+<text x="320.0" y="214.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">전극</text>
+<line x1="300.0" y1="214.0" x2="256.0" y2="214.0" stroke="#475569" stroke-width="1.5" stroke-linecap="round"/>
+<text x="320.0" y="262.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">노즐</text>
+<line x1="300.0" y1="256.0" x2="278.0" y2="252.0" stroke="#475569" stroke-width="1.5" stroke-linecap="round"/>
+<text x="330.0" y="300.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">플라스마 제트</text>
+<text x="330.0" y="318.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12" fill="#2563eb" text-anchor="start" font-weight="normal">10,000~30,000℃</text>
+<line x1="300.0" y1="304.0" x2="272.0" y2="304.0" stroke="#2563eb" stroke-width="1.5" stroke-linecap="round"/>
+<text x="150.0" y="366.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">키홀</text>
+<line x1="166.0" y1="364.0" x2="222.0" y2="350.0" stroke="#dc2626" stroke-width="1.5" stroke-linecap="round"/>
+<text x="240.0" y="428.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">모재</text>
+<text x="240.0" y="462.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#5b6472" text-anchor="middle" font-weight="normal">좁고 곧은 아크가 판을 뚫고 들어가 깊게 용입</text>
+<text x="240.0" y="486.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#5b6472" text-anchor="middle" font-weight="normal">절단에도 그대로 이용</text>
+<rect x="466.0" y="112.0" width="464.0" height="144.0" rx="14" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="698.0" y="144.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="17.5" fill="#dc2626" text-anchor="middle" font-weight="bold">플라스마 젯트 용접 — 정답 ④</text>
+<line x1="480.0" y1="162.0" x2="916.0" y2="162.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="668.1" y="178.0" width="59.7" height="24.0" rx="12" fill="#dc2626" stroke="none" stroke-width="0"/>
+<text x="698.0" y="195.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">정답 ④</text>
+<text x="698.0" y="226.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">기체를 가열해 이온화(양이온+전자)</text>
+<text x="698.0" y="251.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">도전성을 띤 가스체로 분출</text>
+<rect x="466.0" y="268.0" width="464.0" height="128.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="698.0" y="300.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="18" fill="#2563eb" text-anchor="middle" font-weight="bold">아크 특성</text>
+<line x1="480.0" y1="318.0" x2="916.0" y2="318.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="698.0" y="340.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">좁고 곧은 아크 → 키홀 용입</text>
+<text x="698.0" y="365.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">금속 절단·내화물 절단에도 이용</text>
+<rect x="466.0" y="408.0" width="464.0" height="128.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="698.0" y="440.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="18" fill="#2563eb" text-anchor="middle" font-weight="bold">다른 용접과 구분</text>
+<line x1="480.0" y1="458.0" x2="916.0" y2="458.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="698.0" y="480.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">SAW·MIG·피복아크 = 전극을 녹이는 아크</text>
+<text x="698.0" y="505.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">플라스마 = 이온화 기체의 제트</text>
+<rect x="32.0" y="568.0" width="896.0" height="54.0" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="480.0" y="600.2" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#7f1d1d" text-anchor="middle" font-weight="bold">정답 ④ 플라스마 젯트 용접 — 이온화된 기체를 노즐로 압축 분출해 좁고 곧은 아크로 용접·절단</text>
+<rect x="32.0" y="626.0" width="896.0" height="60.0" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="662.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#334155" text-anchor="middle" font-weight="bold">플라스마 젯트 = 가스 가열 → 이온화 → 노즐 압축 분출 → 좁고 곧은 아크·키홀</text>
+</svg>

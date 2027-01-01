@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" width="960" height="700">
+<rect x="0.0" y="0.0" width="960.0" height="700.0" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="480.0" y="44.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">초음파 탐상(UT) 주파수 — 0.5 ~ 15㎒</text>
+<text x="480.0" y="76.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#6b7280" text-anchor="middle" font-weight="normal">높으면 작은 결함 잘 찾지만 감쇠 큼 → 두꺼운 재료는 낮은 주파수를 쓴다</text>
+<line x1="40.0" y1="96.0" x2="920.0" y2="96.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<rect x="100.0" y="236.0" width="227.8" height="52.0" rx="6" fill="#fee2e2" stroke="#fca5a5" stroke-width="2"/>
+<rect x="327.8" y="236.0" width="280.7" height="52.0" rx="6" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+<rect x="608.5" y="236.0" width="271.5" height="52.0" rx="6" fill="#fee2e2" stroke="#fca5a5" stroke-width="2"/>
+<text x="213.9" y="268.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#dc2626" text-anchor="middle" font-weight="bold">너무 낮음 ✗</text>
+<text x="468.1" y="268.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15.5" fill="#15803d" text-anchor="middle" font-weight="bold">적정 범위 — 정답 ①</text>
+<text x="744.2" y="268.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#dc2626" text-anchor="middle" font-weight="bold">너무 높음 ✗</text>
+<text x="480.0" y="220.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#5b6472" text-anchor="middle" font-weight="bold">초음파 탐상 주파수(㎒) — 로그 눈금</text>
+<line x1="137.8" y1="288.0" x2="137.8" y2="302.0" stroke="#6b7280" stroke-width="1.5" stroke-linecap="round"/>
+<text x="137.8" y="322.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">0.05㎒</text>
+<line x1="327.8" y1="288.0" x2="327.8" y2="302.0" stroke="#6b7280" stroke-width="1.5" stroke-linecap="round"/>
+<text x="327.8" y="322.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">0.5㎒</text>
+<line x1="517.8" y1="288.0" x2="517.8" y2="302.0" stroke="#6b7280" stroke-width="1.5" stroke-linecap="round"/>
+<text x="517.8" y="322.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">5㎒</text>
+<line x1="608.5" y1="288.0" x2="608.5" y2="302.0" stroke="#6b7280" stroke-width="1.5" stroke-linecap="round"/>
+<text x="608.5" y="322.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">15㎒</text>
+<line x1="707.8" y1="288.0" x2="707.8" y2="302.0" stroke="#6b7280" stroke-width="1.5" stroke-linecap="round"/>
+<text x="707.8" y="322.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">50㎒</text>
+<line x1="798.5" y1="288.0" x2="798.5" y2="302.0" stroke="#6b7280" stroke-width="1.5" stroke-linecap="round"/>
+<text x="798.5" y="322.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="bold">150㎒</text>
+<text x="327.8" y="232.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#15803d" text-anchor="middle" font-weight="bold">0.5</text>
+<text x="608.5" y="232.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#15803d" text-anchor="middle" font-weight="bold">15</text>
+<rect x="30.0" y="356.0" width="290.7" height="190.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="175.3" y="388.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="17" fill="#2563eb" text-anchor="middle" font-weight="bold">높은 주파수</text>
+<text x="175.3" y="416.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="normal">15㎒ 초과</text>
+<line x1="44.0" y1="432.0" x2="306.7" y2="432.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="175.3" y="454.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="normal">파장 짧음 → 작은 결함 검출</text>
+<text x="175.3" y="478.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="normal">재료 속 감쇠 큼</text>
+<text x="175.3" y="502.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#5b6472" text-anchor="middle" font-weight="normal">두꺼운 재료에는 부적합</text>
+<rect x="334.7" y="356.0" width="290.7" height="190.0" rx="14" fill="#f0fdf4" stroke="#86efac" stroke-width="2"/>
+<text x="480.0" y="388.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="17" fill="#15803d" text-anchor="middle" font-weight="bold">적정 주파수</text>
+<text x="480.0" y="416.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="normal">0.5 ~ 15㎒ — 정답 ①</text>
+<line x1="348.7" y1="432.0" x2="611.3" y2="432.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="480.0" y="454.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#15803d" text-anchor="middle" font-weight="bold">UT에 쓰는 주파수 범위</text>
+<text x="480.0" y="478.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="normal">얕은 결함·얇은 판은 높게</text>
+<text x="480.0" y="502.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="normal">두꺼운 재료는 낮게</text>
+<rect x="639.3" y="356.0" width="290.7" height="190.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="784.7" y="388.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="17" fill="#2563eb" text-anchor="middle" font-weight="bold">낮은 주파수</text>
+<text x="784.7" y="416.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#6b7280" text-anchor="middle" font-weight="normal">0.5㎒ 미만</text>
+<line x1="653.3" y1="432.0" x2="916.0" y2="432.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="784.7" y="454.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="normal">감쇠 작음</text>
+<text x="784.7" y="478.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="normal">두꺼운 재료에 유리</text>
+<text x="784.7" y="502.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#5b6472" text-anchor="middle" font-weight="normal">작은 결함 검출은 약함</text>
+<rect x="32.0" y="568.0" width="896.0" height="54.0" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="480.0" y="600.2" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#7f1d1d" text-anchor="middle" font-weight="bold">정답 ① 0.5 - 15㎒ — 보기 ②·③은 너무 높고, ④ 0.05~0.5㎒는 너무 낮다</text>
+<rect x="32.0" y="626.0" width="896.0" height="60.0" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="662.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#334155" text-anchor="middle" font-weight="bold">UT 주파수 = 0.5~15㎒ / 높으면 작은 결함·감쇠 큼 → 두꺼운 재료는 낮게</text>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 740" width="960" height="740">
+<rect x="0.0" y="0.0" width="960.0" height="740.0" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="480.0" y="44.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">저항 점용접 — 큰 전류를 한 점에 순간으로</text>
+<text x="480.0" y="76.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#6b7280" text-anchor="middle" font-weight="normal">접촉저항 발열 주울열 I²RT · 큰 전류·낮은 전압 · HAZ 1mm 안팎</text>
+<line x1="40.0" y1="96.0" x2="920.0" y2="96.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<rect x="34.0" y="112.0" width="440.0" height="480.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="254.0" y="146.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="21" fill="#2563eb" text-anchor="middle" font-weight="bold">저항 점용접의 원리</text>
+<text x="254.0" y="170.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#6b7280" text-anchor="middle" font-weight="normal">겹친 두 판의 접촉면만 녹인다</text>
+<line x1="50.0" y1="182.0" x2="458.0" y2="182.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="246.0" y="200.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#475569" text-anchor="middle" font-weight="bold">가압 ↓</text>
+<polygon points="206.0,212.0 286.0,212.0 270.0,306.0 222.0,306.0" fill="#64748b" stroke="#334155" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="206.0,548.0 286.0,548.0 270.0,432.0 222.0,432.0" fill="#64748b" stroke="#334155" stroke-width="2" stroke-linejoin="round"/>
+<rect x="88.0" y="306.0" width="336.0" height="52.0" rx="2" fill="#cbd5e1" stroke="#64748b" stroke-width="2"/>
+<rect x="88.0" y="358.0" width="336.0" height="52.0" rx="2" fill="#cbd5e1" stroke="#64748b" stroke-width="2"/>
+<ellipse cx="246.0" cy="358.0" rx="46.0" ry="26.0" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<polygon points="220.0,348.0 272.0,348.0 264.0,368.0 228.0,368.0" fill="#fb923c" stroke="#ea580c" stroke-width="2" stroke-linejoin="round"/>
+<text x="100.0" y="296.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#5b6472" text-anchor="start" font-weight="normal">겹친 두 판</text>
+<text x="292.0" y="354.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#c2410c" text-anchor="start" font-weight="bold">용융점(너깃)</text>
+<text x="292.0" y="392.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#2563eb" text-anchor="start" font-weight="bold">HAZ 1mm 안팎</text>
+<text x="292.0" y="238.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#475569" text-anchor="start" font-weight="bold">전극</text>
+<text x="158.0" y="486.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#b45309" text-anchor="middle" font-weight="bold">I²RT 발열</text>
+<text x="158.0" y="510.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#5b6472" text-anchor="middle" font-weight="normal">전압 낮고 전류 큼</text>
+<rect x="488.0" y="112.0" width="438.0" height="480.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="707.0" y="146.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="21" fill="#2563eb" text-anchor="middle" font-weight="bold">특징과 재료</text>
+<text x="707.0" y="170.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#6b7280" text-anchor="middle" font-weight="normal">점용접 · HAZ · 재료</text>
+<line x1="504.0" y1="182.0" x2="910.0" y2="182.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="506.0" y="196.0" width="402.0" height="168.0" rx="10" fill="#f0fdf4" stroke="#86efac" stroke-width="2"/>
+<text x="522.0" y="224.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">○ 가열이 짧아 HAZ가 가장 좁다</text>
+<text x="522.0" y="250.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#15803d" text-anchor="start" font-weight="normal">   → 1mm 안팎, 용접법 중 최소 (32-45)</text>
+<text x="522.0" y="276.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="start" font-weight="normal">○ 전극 가압(단압) → 용착부 치밀</text>
+<text x="522.0" y="302.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="start" font-weight="normal">○ 장치 복잡 · 시설비 비쌈</text>
+<rect x="506.0" y="376.0" width="402.0" height="96.0" rx="10" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="522.0" y="404.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#dc2626" text-anchor="start" font-weight="bold">틀린 설명 (정답 ②)</text>
+<text x="522.0" y="430.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#7f1d1d" text-anchor="start" font-weight="bold">× “아크용접보다 적은 전류가 필요”</text>
+<text x="522.0" y="454.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#7f1d1d" text-anchor="start" font-weight="normal">→ 주울열은 전류의 제곱 — 아크용접보다 훨씬 큰 전류</text>
+<rect x="506.0" y="484.0" width="402.0" height="90.0" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="2"/>
+<text x="522.0" y="512.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#2563eb" text-anchor="start" font-weight="bold">재료 — 비저항이 큰 철강 (정답 ① · 32-53)</text>
+<text x="522.0" y="538.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#5b6472" text-anchor="start" font-weight="normal">구리는 전극 재료, 알루미늄·두랄루민은 전도·열전도가 커서 어렵다</text>
+<text x="718.0" y="590.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#5b6472" text-anchor="middle" font-weight="normal"></text>
+<rect x="32.0" y="666.0" width="896.0" height="60.0" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="702.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#334155" text-anchor="middle" font-weight="bold">점용접 = 큰 전류·짧은 가열·좁은 HAZ·가압 / 재료는 철강 (32-22·32-45·32-53)</text>
+</svg>

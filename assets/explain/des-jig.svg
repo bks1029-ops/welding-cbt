@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+<rect width="1200" height="760" fill="#f7f9fc"/>
+<text x="60" y="72" font-size="40" font-weight="bold" fill="#1f2937" style="font-family:'Noto Sans CJK KR',sans-serif">순서와 지그 — 열을 어디로 보낼지 미리 정한다</text>
+<text x="60" y="112" font-size="24" fill="#5b6472" style="font-family:'Noto Sans CJK KR',sans-serif">전진·후퇴·스킵, 그리고 스트롱백·터닝롤러</text>
+<rect x="60" y="150" width="340" height="190" rx="16" fill="#fff" stroke="#cbd5e1" stroke-width="2"/>
+<text x="230" y="202" font-size="30" fill="#dc2626" text-anchor="middle" font-weight="bold" style="font-family:'Noto Sans CJK KR',sans-serif">전진법</text>
+<text x="230" y="252" font-size="24" fill="#1f2937" text-anchor="middle"  style="font-family:'Noto Sans CJK KR',sans-serif">앞으로 밀며 감</text>
+<text x="230" y="298" font-size="23" fill="#dc2626" text-anchor="middle" font-weight="bold" style="font-family:'Noto Sans CJK KR',sans-serif">끝에 수축·잔류응력 남음</text>
+<rect x="430" y="150" width="340" height="190" rx="16" fill="#fff" stroke="#cbd5e1" stroke-width="2"/>
+<text x="600" y="202" font-size="30" fill="#16a34a" text-anchor="middle" font-weight="bold" style="font-family:'Noto Sans CJK KR',sans-serif">후퇴법</text>
+<text x="600" y="252" font-size="24" fill="#1f2937" text-anchor="middle"  style="font-family:'Noto Sans CJK KR',sans-serif">끌면서 감</text>
+<text x="600" y="298" font-size="23" fill="#16a34a" text-anchor="middle" font-weight="bold" style="font-family:'Noto Sans CJK KR',sans-serif">잔류응력 가장 적음 ★</text>
+<rect x="800" y="150" width="340" height="190" rx="16" fill="#fff" stroke="#cbd5e1" stroke-width="2"/>
+<text x="970" y="202" font-size="30" fill="#2563eb" text-anchor="middle" font-weight="bold" style="font-family:'Noto Sans CJK KR',sans-serif">스킵법</text>
+<text x="970" y="252" font-size="24" fill="#1f2937" text-anchor="middle"  style="font-family:'Noto Sans CJK KR',sans-serif">띄엄띄엄 건너뜀</text>
+<text x="970" y="298" font-size="23" fill="#2563eb" text-anchor="middle" font-weight="bold" style="font-family:'Noto Sans CJK KR',sans-serif">입열 분산 → 변형 감소</text>
+<text x="60" y="392" font-size="27" fill="#1f2937" text-anchor="start" font-weight="bold" style="font-family:'Noto Sans CJK KR',sans-serif">지그 — 자세와 변형을 다스린다</text>
+<rect x="60" y="420" width="255" height="150" rx="16" fill="#f0fdfa" stroke="#5eead4" stroke-width="2"/>
+<text x="187" y="468" font-size="26" fill="#0d9488" text-anchor="middle" font-weight="bold" style="font-family:'Noto Sans CJK KR',sans-serif">스트롱백</text>
+<text x="187" y="510" font-size="22" fill="#1f2937" text-anchor="middle"  style="font-family:'Noto Sans CJK KR',sans-serif">변형 강제 억제</text>
+<text x="187" y="546" font-size="22" fill="#1f2937" text-anchor="middle"  style="font-family:'Noto Sans CJK KR',sans-serif">(자세 설비 아님!)</text>
+<rect x="335" y="420" width="255" height="150" rx="16" fill="#f0fdfa" stroke="#5eead4" stroke-width="2"/>
+<text x="462" y="468" font-size="26" fill="#0d9488" text-anchor="middle" font-weight="bold" style="font-family:'Noto Sans CJK KR',sans-serif">터닝롤러</text>
+<text x="462" y="510" font-size="22" fill="#1f2937" text-anchor="middle"  style="font-family:'Noto Sans CJK KR',sans-serif">원통을 돌려</text>
+<text x="462" y="546" font-size="22" fill="#1f2937" text-anchor="middle"  style="font-family:'Noto Sans CJK KR',sans-serif">원주 연속 용접</text>
+<rect x="610" y="420" width="255" height="150" rx="16" fill="#f0fdfa" stroke="#5eead4" stroke-width="2"/>
+<text x="737" y="468" font-size="26" fill="#0d9488" text-anchor="middle" font-weight="bold" style="font-family:'Noto Sans CJK KR',sans-serif">포지셔너</text>
+<text x="737" y="510" font-size="22" fill="#1f2937" text-anchor="middle"  style="font-family:'Noto Sans CJK KR',sans-serif">용접물을 원하는</text>
+<text x="737" y="546" font-size="22" fill="#1f2937" text-anchor="middle"  style="font-family:'Noto Sans CJK KR',sans-serif">자세로 돌림</text>
+<rect x="885" y="420" width="255" height="150" rx="16" fill="#f0fdfa" stroke="#5eead4" stroke-width="2"/>
+<text x="1012" y="468" font-size="26" fill="#0d9488" text-anchor="middle" font-weight="bold" style="font-family:'Noto Sans CJK KR',sans-serif">매니퓰레이터</text>
+<text x="1012" y="510" font-size="22" fill="#1f2937" text-anchor="middle"  style="font-family:'Noto Sans CJK KR',sans-serif">용접 헤드를</text>
+<text x="1012" y="546" font-size="22" fill="#1f2937" text-anchor="middle"  style="font-family:'Noto Sans CJK KR',sans-serif">움직임</text>
+<rect x="60" y="606" width="1080" height="76" rx="16" fill="#fff7ed" stroke="#fdba74" stroke-width="2"/>
+<text x="600" y="638" font-size="25" fill="#ea580c" text-anchor="middle" font-weight="bold" style="font-family:'Noto Sans CJK KR',sans-serif">가접 = 본용접 전 임시 고정: 가는 봉 · 본용접사급 기량 · 중요한 힘 받는 곳 피함</text>
+<text x="600" y="668" font-size="22" fill="#5b6472" text-anchor="middle"  style="font-family:'Noto Sans CJK KR',sans-serif">긴 대형 강관 원주 자동용접 → 터닝롤러</text>
+<text x="60" y="716" font-size="22" fill="#5b6472" text-anchor="start"  style="font-family:'Noto Sans CJK KR',sans-serif">함정: 잔류응력 최소는 전진법이 아니라 후퇴법 · 가접에 굵은 봉은 틀림</text>
+</svg>

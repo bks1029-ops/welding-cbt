@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" width="960" height="700">
+<rect x="0.0" y="0.0" width="960.0" height="700.0" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="480.0" y="44.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">노내 응력제거 열처리 — 온도·시간·두께 기준</text>
+<text x="480.0" y="76.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#6b7280" text-anchor="middle" font-weight="normal">625±25℃ · 판 두께 25mm당 1시간 · 두께가 다르면 가장 두꺼운 것 기준</text>
+<line x1="40.0" y1="96.0" x2="920.0" y2="96.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<rect x="30.0" y="112.0" width="360.0" height="424.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<rect x="70.0" y="150.0" width="280.0" height="270.0" rx="12" fill="#fff7ed" stroke="#fdba74" stroke-width="3"/>
+<text x="210.0" y="184.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="17" fill="#c2410c" text-anchor="middle" font-weight="bold">전기로(노내)</text>
+<rect x="108.0" y="214.0" width="204.0" height="34.0" rx="4" fill="#fca5a5" stroke="#b91c1c" stroke-width="2"/>
+<text x="210.0" y="237.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#7f1d1d" text-anchor="middle" font-weight="bold">두꺼운 판</text>
+<rect x="108.0" y="262.0" width="204.0" height="16.0" rx="4" fill="#bfdbfe" stroke="#2563eb" stroke-width="2"/>
+<text x="210.0" y="275.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#2563eb" text-anchor="middle" font-weight="bold">얇은 판</text>
+<text x="210.0" y="320.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="30" fill="#dc2626" text-anchor="middle" font-weight="bold">625 ± 25℃</text>
+<text x="210.0" y="354.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="bold">판 두께 25mm당 1시간 유지</text>
+<text x="210.0" y="384.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#475569" text-anchor="middle" font-weight="normal">→ 25mm 강판이면 1시간</text>
+<text x="210.0" y="410.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#475569" text-anchor="middle" font-weight="normal">→ 그 뒤 노 안에서 서냉</text>
+<rect x="406.0" y="112.0" width="524.0" height="128.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="668.0" y="144.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="18" fill="#2563eb" text-anchor="middle" font-weight="bold">온도 — 625±25℃</text>
+<line x1="420.0" y1="162.0" x2="916.0" y2="162.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="668.0" y="184.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">잔류응력을 풀 만큼 뜨겁되 결정립은 키우지 않는 온도</text>
+<rect x="406.0" y="252.0" width="524.0" height="128.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="668.0" y="284.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="17.5" fill="#2563eb" text-anchor="middle" font-weight="bold">시간 — 25mm당 1시간 (35-40 정답 ①)</text>
+<line x1="420.0" y1="302.0" x2="916.0" y2="302.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="668.0" y="324.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">두께 25mm인 보일러용 강판 → 625±25℃에서 1시간</text>
+<text x="668.0" y="349.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#5b6472" text-anchor="middle" font-weight="normal">두께가 두 배면 시간도 두 배</text>
+<rect x="406.0" y="392.0" width="524.0" height="144.0" rx="14" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="668.0" y="424.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#dc2626" text-anchor="middle" font-weight="bold">두께가 다를 때 — 가장 두꺼운 기준 (35-31 정답 ①)</text>
+<line x1="420.0" y1="442.0" x2="916.0" y2="442.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="638.1" y="458.0" width="59.7" height="24.0" rx="12" fill="#dc2626" stroke="none" stroke-width="0"/>
+<text x="668.0" y="475.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">정답 ①</text>
+<text x="668.0" y="506.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">두꺼운 쪽은 심부까지 데우고 식는 데 오래 걸림</text>
+<text x="668.0" y="531.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#5b6472" text-anchor="middle" font-weight="normal">얇은 것·평균 기준 → 두꺼운 쪽이 부족</text>
+<rect x="32.0" y="568.0" width="896.0" height="54.0" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="480.0" y="600.2" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#7f1d1d" text-anchor="middle" font-weight="bold">35-40 정답 ① 625±25℃에서 1시간 / 35-31 정답 ① 가장 두꺼운 용접물 기준</text>
+<rect x="32.0" y="626.0" width="896.0" height="60.0" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="662.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#334155" text-anchor="middle" font-weight="bold">노내 응력제거 = 625±25℃ · 두께 25mm당 1시간 · 두께 다르면 가장 두꺼운 것 기준</text>
+</svg>

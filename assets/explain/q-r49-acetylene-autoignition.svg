@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" width="960" height="700">
+<rect x="0.0" y="0.0" width="960.0" height="700.0" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="480.0" y="44.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">아세틸렌 자연발화 온도 — 406~408℃에서 불꽃 없이도 탄다</text>
+<text x="480.0" y="76.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#6b7280" text-anchor="middle" font-weight="normal">보기 네 온도 중 406~408℃만 실제 자연발화 온도 — 용접 불꽃·뜨거운 슬래그가 닿아도 위험</text>
+<line x1="40.0" y1="96.0" x2="920.0" y2="96.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<rect x="30.0" y="122.0" width="204.0" height="112.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="132.0" y="162.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="20" fill="#475569" text-anchor="middle" font-weight="bold">①</text>
+<text x="132.0" y="196.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="23" fill="#1f2937" text-anchor="middle" font-weight="bold">306~308℃</text>
+<text x="132.0" y="220.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#5b6472" text-anchor="middle" font-weight="normal">보기</text>
+<rect x="246.0" y="122.0" width="204.0" height="112.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="348.0" y="162.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="20" fill="#475569" text-anchor="middle" font-weight="bold">②</text>
+<text x="348.0" y="196.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="23" fill="#1f2937" text-anchor="middle" font-weight="bold">355~358℃</text>
+<text x="348.0" y="220.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#5b6472" text-anchor="middle" font-weight="normal">보기</text>
+<rect x="462.0" y="122.0" width="204.0" height="112.0" rx="14" fill="#f0fdf4" stroke="#86efac" stroke-width="3"/>
+<text x="564.0" y="162.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="20" fill="#15803d" text-anchor="middle" font-weight="bold">③</text>
+<text x="564.0" y="196.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="23" fill="#15803d" text-anchor="middle" font-weight="bold">406~408℃</text>
+<text x="564.0" y="220.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#15803d" text-anchor="middle" font-weight="bold">정답 ③</text>
+<rect x="678.0" y="122.0" width="204.0" height="112.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="780.0" y="162.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="20" fill="#475569" text-anchor="middle" font-weight="bold">④</text>
+<text x="780.0" y="196.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="23" fill="#1f2937" text-anchor="middle" font-weight="bold">455~458℃</text>
+<text x="780.0" y="220.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#5b6472" text-anchor="middle" font-weight="normal">보기</text>
+<line x1="90.0" y1="330.0" x2="870.0" y2="330.0" stroke="#475569" stroke-width="3" stroke-linecap="round"/>
+<line x1="830.0" y1="330.0" x2="878.0" y2="330.0" stroke="#475569" stroke-width="3" stroke-linecap="round"/>
+<polygon points="878.0,330.0 867.4,335.6 867.4,324.4" fill="#475569" stroke="none"/>
+<text x="860.0" y="360.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#475569" text-anchor="end" font-weight="bold">온도 ↑</text>
+<line x1="246.0" y1="316.0" x2="246.0" y2="344.0" stroke="#5b6472" stroke-width="3" stroke-linecap="round"/>
+<text x="246.0" y="364.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#5b6472" text-anchor="middle" font-weight="bold">306~308</text>
+<line x1="382.5" y1="316.0" x2="382.5" y2="344.0" stroke="#5b6472" stroke-width="3" stroke-linecap="round"/>
+<text x="382.5" y="392.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#5b6472" text-anchor="middle" font-weight="bold">355~358</text>
+<line x1="524.6" y1="316.0" x2="524.6" y2="344.0" stroke="#15803d" stroke-width="3" stroke-linecap="round"/>
+<text x="524.6" y="364.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#15803d" text-anchor="middle" font-weight="bold">406~408</text>
+<line x1="661.1" y1="316.0" x2="661.1" y2="344.0" stroke="#5b6472" stroke-width="3" stroke-linecap="round"/>
+<text x="661.1" y="392.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#5b6472" text-anchor="middle" font-weight="bold">455~458</text>
+<rect x="520.6" y="270.0" width="17.6" height="46.0" rx="10" fill="#f0fdf4" stroke="#86efac" stroke-width="2"/>
+<text x="529.4" y="300.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15.5" fill="#15803d" text-anchor="middle" font-weight="bold">자연발화!</text>
+<line x1="524.6" y1="316.0" x2="526.6" y2="330.0" stroke="#15803d" stroke-width="4" stroke-linecap="round"/>
+<rect x="32.0" y="420.0" width="896.0" height="126.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="452.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="18" fill="#2563eb" text-anchor="middle" font-weight="bold">왜 406~408℃가 위험한가</text>
+<text x="480.0" y="484.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">· 아세틸렌은 이 온도에 이르면 불씨 없이 스스로 타기 시작한다(자연발화)</text>
+<text x="480.0" y="512.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#1f2937" text-anchor="middle" font-weight="normal">· 다른 연료가스보다 낮아 불꽃·슬래그·뜨거운 금속이 가까이만 가도 위험</text>
+<text x="480.0" y="538.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#5b6472" text-anchor="middle" font-weight="normal">· 그래서 아세틸렌 용기·배관 주위는 화기와 멀리 둔다</text>
+<rect x="32.0" y="568.0" width="896.0" height="54.0" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="480.0" y="600.2" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#7f1d1d" text-anchor="middle" font-weight="bold">정답 ③ 406~408℃ — 아세틸렌의 자연발화 온도, 이 온도에 이르면 불꽃 없이도 스스로 탄다</text>
+<rect x="32.0" y="626.0" width="896.0" height="60.0" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="662.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#334155" text-anchor="middle" font-weight="bold">아세틸렌 자연발화 온도 = 406~408℃ — 불꽃 없이도 스스로 타기 시작</text>
+</svg>

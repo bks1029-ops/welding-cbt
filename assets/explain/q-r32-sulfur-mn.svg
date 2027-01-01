@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" width="960" height="700">
+<rect x="0.0" y="0.0" width="960.0" height="700.0" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="480.0" y="44.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">황(S)과 망간(Mn) — 망간이 황을 먼저 붙잡는다</text>
+<text x="480.0" y="76.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#6b7280" text-anchor="middle" font-weight="normal">FeS는 결정립 경계에 붙어 적열취성 / MnS는 둥글게 떠올라 해가 적다</text>
+<line x1="40.0" y1="96.0" x2="920.0" y2="96.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<rect x="34.0" y="112.0" width="436.0" height="480.0" rx="14" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="252.0" y="146.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="20" fill="#dc2626" text-anchor="middle" font-weight="bold">황(S) 단독 → FeS</text>
+<text x="252.0" y="170.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#6b7280" text-anchor="middle" font-weight="normal">적열취성 — 붉게 달군 상태에서 부서짐</text>
+<line x1="50.0" y1="182.0" x2="454.0" y2="182.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="70.0" y="210.0" width="364.0" height="156.0" rx="4" fill="#334155" stroke="#1e293b" stroke-width="1.5"/>
+<rect x="78.0" y="218.0" width="108.0" height="62.0" rx="8" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+<rect x="196.0" y="218.0" width="108.0" height="62.0" rx="8" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+<rect x="314.0" y="218.0" width="108.0" height="62.0" rx="8" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+<rect x="78.0" y="290.0" width="108.0" height="62.0" rx="8" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+<rect x="196.0" y="290.0" width="108.0" height="62.0" rx="8" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+<rect x="314.0" y="290.0" width="108.0" height="62.0" rx="8" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="252.0" y="392.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#7f1d1d" text-anchor="middle" font-weight="bold">결정립 경계마다 FeS가 막처럼 붙음</text>
+<text x="252.0" y="420.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">→ 적열 상태에서 입계가 미끄러져 균열</text>
+<text x="252.0" y="452.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#dc2626" text-anchor="middle" font-weight="bold">= 적열취성(고온취성)</text>
+<text x="252.0" y="494.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#5b6472" text-anchor="middle" font-weight="normal">황은 철과 만나 FeS를 만들고 열간가공성을 해친다</text>
+<rect x="490.0" y="112.0" width="436.0" height="480.0" rx="14" fill="#f0fdf4" stroke="#86efac" stroke-width="2"/>
+<text x="708.0" y="146.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="20" fill="#15803d" text-anchor="middle" font-weight="bold">Mn 첨가 → MnS</text>
+<text x="708.0" y="170.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#6b7280" text-anchor="middle" font-weight="normal">망간이 황보다 먼저 결합</text>
+<line x1="506.0" y1="182.0" x2="910.0" y2="182.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="526.0" y="210.0" width="364.0" height="156.0" rx="4" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>
+<rect x="534.0" y="218.0" width="108.0" height="62.0" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<rect x="652.0" y="218.0" width="108.0" height="62.0" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<rect x="770.0" y="218.0" width="108.0" height="62.0" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<rect x="534.0" y="290.0" width="108.0" height="62.0" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<rect x="652.0" y="290.0" width="108.0" height="62.0" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<rect x="770.0" y="290.0" width="108.0" height="62.0" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+<circle cx="648.0" cy="290.0" r="9.0" fill="#fbbf24" stroke="#b45309" stroke-width="1.5"/>
+<circle cx="766.0" cy="290.0" r="9.0" fill="#fbbf24" stroke="#b45309" stroke-width="1.5"/>
+<circle cx="825.0" cy="290.0" r="9.0" fill="#fbbf24" stroke="#b45309" stroke-width="1.5"/>
+<circle cx="707.0" cy="290.0" r="9.0" fill="#fbbf24" stroke="#b45309" stroke-width="1.5"/>
+<circle cx="645.0" cy="340.0" r="7.0" fill="#fbbf24" stroke="#b45309" stroke-width="1.5"/>
+<text x="708.0" y="392.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#15803d" text-anchor="middle" font-weight="bold">Mn이 S를 먼저 붙잡아 MnS(둥근 황화물)</text>
+<text x="708.0" y="420.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#15803d" text-anchor="middle" font-weight="bold">→ 둥글게 떠올라 입계를 해치지 않음</text>
+<text x="708.0" y="452.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#15803d" text-anchor="middle" font-weight="bold">= 적열취성 방지 (정답 ① Mn)</text>
+<text x="708.0" y="494.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#5b6472" text-anchor="middle" font-weight="normal">철보다 황과 화합하기 쉬운 원소 = 망간(Mn)</text>
+<rect x="32.0" y="626.0" width="896.0" height="60.0" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="662.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#334155" text-anchor="middle" font-weight="bold">적열취성 방지 = 망간(Mn) → MnS / 구리·니켈·규소는 아님 (36-25·75-31)</text>
+</svg>

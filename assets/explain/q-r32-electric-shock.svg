@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" width="960" height="700">
+<rect x="0.0" y="0.0" width="960.0" height="700.0" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="480.0" y="44.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">전격과 전격방지기 — 25V 이하로 기다린다</text>
+<text x="480.0" y="76.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#6b7280" text-anchor="middle" font-weight="normal">전격 위험 요인 3가지 vs 안전 조건 / 전격방지기는 휴지시간 전압을 낮춘다</text>
+<line x1="40.0" y1="96.0" x2="920.0" y2="96.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<rect x="34.0" y="112.0" width="440.0" height="480.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="254.0" y="146.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="21" fill="#2563eb" text-anchor="middle" font-weight="bold">전격 위험 요인</text>
+<text x="254.0" y="170.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#6b7280" text-anchor="middle" font-weight="normal">몸으로 전류가 흐를 길이 있을 때</text>
+<line x1="50.0" y1="182.0" x2="458.0" y2="182.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="52.0" y="196.0" width="404.0" height="66.0" rx="10" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="66.0" y="222.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#dc2626" text-anchor="start" font-weight="bold">× 무부하전압이 높은 용접기</text>
+<text x="66.0" y="245.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#5b6472" text-anchor="start" font-weight="normal">교류 60~95V — 대기 중에도 위험</text>
+<rect x="52.0" y="272.0" width="404.0" height="66.0" rx="10" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="66.0" y="298.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#dc2626" text-anchor="start" font-weight="bold">× 용접케이블의 노출부</text>
+<text x="66.0" y="321.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#5b6472" text-anchor="start" font-weight="normal">피복이 벗겨진 곳에 닿으면 감전</text>
+<rect x="52.0" y="348.0" width="404.0" height="66.0" rx="10" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="66.0" y="374.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#dc2626" text-anchor="start" font-weight="bold">× 접지가 불완전</text>
+<text x="66.0" y="397.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#5b6472" text-anchor="start" font-weight="normal">누전 전류가 사람을 통해 흐름</text>
+<rect x="52.0" y="424.0" width="404.0" height="66.0" rx="10" fill="#f0fdf4" stroke="#86efac" stroke-width="2"/>
+<text x="66.0" y="450.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#15803d" text-anchor="start" font-weight="bold">○ 완전 절연된 홀더</text>
+<text x="66.0" y="473.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#15803d" text-anchor="start" font-weight="normal">위험 요인이 아니라 예방 조건 — 정답 ②</text>
+<text x="254.0" y="528.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#5b6472" text-anchor="middle" font-weight="normal">전격은 높은 전압·노출·불완전 접지에서 위험이 커진다</text>
+<rect x="488.0" y="112.0" width="438.0" height="480.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="707.0" y="146.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="21" fill="#2563eb" text-anchor="middle" font-weight="bold">전격방지기</text>
+<text x="707.0" y="170.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#6b7280" text-anchor="middle" font-weight="normal">휴지시간에는 25V 이하로</text>
+<line x1="504.0" y1="182.0" x2="910.0" y2="182.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="506.0" y="198.0" width="186.0" height="96.0" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="2"/>
+<text x="599.0" y="228.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">휴지시간</text>
+<text x="599.0" y="254.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">2차 무부하전압</text>
+<text x="599.0" y="280.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="19" fill="#2563eb" text-anchor="middle" font-weight="bold">25V 이하</text>
+<rect x="730.0" y="198.0" width="178.0" height="96.0" rx="10" fill="#fffbeb" stroke="#fcd34d" stroke-width="2"/>
+<text x="819.0" y="228.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#b45309" text-anchor="middle" font-weight="bold">용접봉이 닿는 순간</text>
+<text x="819.0" y="254.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">전압을 올려</text>
+<text x="819.0" y="280.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#b45309" text-anchor="middle" font-weight="bold">아크 발생</text>
+<line x1="694.0" y1="246.0" x2="728.0" y2="246.0" stroke="#475569" stroke-width="3" stroke-linecap="round"/>
+<polygon points="728.0,246.0 719.2,250.7 719.2,241.3" fill="#475569" stroke="none"/>
+<line x1="852.0" y1="304.0" x2="700.0" y2="304.0" stroke="#475569" stroke-width="2.5" stroke-linecap="round"/>
+<polygon points="700.0,304.0 707.9,299.8 707.9,308.2" fill="#475569" stroke="none"/>
+<text x="776.0" y="326.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#5b6472" text-anchor="middle" font-weight="normal">아크가 끝나면 다시 25V 이하</text>
+<text x="508.0" y="372.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="start" font-weight="normal">○ 휴지시간 전압을 낮춰 감전 방지 (정답 ①)</text>
+<text x="508.0" y="398.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="start" font-weight="normal">○ 용접봉이 모재에 닿을 때만 전압 상승</text>
+<text x="508.0" y="424.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="start" font-weight="normal">○ 밀폐·습한·좁은 곳은 장소 불문 필수</text>
+<rect x="506.0" y="470.0" width="402.0" height="104.0" rx="10" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="526.0" y="496.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#dc2626" text-anchor="start" font-weight="bold">아닌 것</text>
+<text x="526.0" y="520.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#7f1d1d" text-anchor="start" font-weight="normal">× 아크 전류를 낮추는 장치 아님</text>
+<text x="526.0" y="544.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#7f1d1d" text-anchor="start" font-weight="normal">× 아크 길이·아크 전압 조정 장치 아님</text>
+<rect x="32.0" y="626.0" width="896.0" height="60.0" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="662.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#334155" text-anchor="middle" font-weight="bold">전격 위험 3요소(고전압·노출·접지불량) / 전격방지기 = 휴지시간 25V 이하 (32-21·32-25)</text>
+</svg>

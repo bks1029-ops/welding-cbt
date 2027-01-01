@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" width="960" height="700">
+<rect x="0.0" y="0.0" width="960.0" height="700.0" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="480.0" y="44.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">주철 용접이 어려운 까닭 — 급랭하면 백선, 수축하면 균열</text>
+<text x="480.0" y="76.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#6b7280" text-anchor="middle" font-weight="normal">탄소 3~4% · 수축이 크다 · 급랭 시 시멘타이트(백선) 조직</text>
+<line x1="40.0" y1="96.0" x2="920.0" y2="96.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<rect x="34.0" y="112.0" width="460.0" height="480.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="264.0" y="146.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="21" fill="#2563eb" text-anchor="middle" font-weight="bold">주철 용접부에 일어나는 일</text>
+<text x="264.0" y="170.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#6b7280" text-anchor="middle" font-weight="normal">녹았다가 빨리 식으면</text>
+<line x1="50.0" y1="182.0" x2="478.0" y2="182.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="56.0" y="196.0" width="416.0" height="56.0" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="2"/>
+<text x="264.0" y="230.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#2563eb" text-anchor="middle" font-weight="bold">① 용접열로 녹음 — 탄소 3~4%</text>
+<line x1="264.0" y1="254.0" x2="264.0" y2="282.0" stroke="#475569" stroke-width="3" stroke-linecap="round"/>
+<polygon points="264.0,282.0 259.3,273.2 268.7,273.2" fill="#475569" stroke="none"/>
+<text x="278.0" y="274.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#dc2626" text-anchor="start" font-weight="bold">급랭</text>
+<rect x="56.0" y="286.0" width="416.0" height="76.0" rx="10" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="264.0" y="316.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#dc2626" text-anchor="middle" font-weight="bold">② 급랭 → 탄소가 시멘타이트(백선)로 굳음</text>
+<text x="264.0" y="342.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#7f1d1d" text-anchor="middle" font-weight="normal">단단하고 부서지기 쉬운 조직</text>
+<line x1="264.0" y1="364.0" x2="264.0" y2="392.0" stroke="#475569" stroke-width="3" stroke-linecap="round"/>
+<polygon points="264.0,392.0 259.3,383.2 268.7,383.2" fill="#475569" stroke="none"/>
+<rect x="56.0" y="396.0" width="416.0" height="76.0" rx="10" fill="#fffbeb" stroke="#fcd34d" stroke-width="2"/>
+<text x="264.0" y="426.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#b45309" text-anchor="middle" font-weight="bold">③ 수축이 큼 → 구속된 곳에 균열</text>
+<text x="264.0" y="452.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#1f2937" text-anchor="middle" font-weight="normal">그래서 예열·저전류·가는 봉·짧은 비드·서랭</text>
+<text x="264.0" y="520.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#dc2626" text-anchor="middle" font-weight="bold">정답 ④ — 수축 시 급랭으로 균열이 생긴다</text>
+<text x="264.0" y="556.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#5b6472" text-anchor="middle" font-weight="normal">유동성 좋고 용융점 낮은 것은 주철의 성질일 뿐</text>
+<rect x="506.0" y="112.0" width="420.0" height="480.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="716.0" y="146.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="21" fill="#2563eb" text-anchor="middle" font-weight="bold">원인과 대책</text>
+<text x="716.0" y="170.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#6b7280" text-anchor="middle" font-weight="normal">왜 어렵나</text>
+<line x1="522.0" y1="182.0" x2="910.0" y2="182.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="526.0" y="206.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#dc2626" text-anchor="start" font-weight="bold">○ 수축 시 급랭으로 균열 (정답 ④)</text>
+<text x="526.0" y="234.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#5b6472" text-anchor="start" font-weight="normal">× 유동성 좋고 용융점 낮음</text>
+<text x="526.0" y="262.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#5b6472" text-anchor="start" font-weight="normal">   → 성질이지 어려운 이유 아님</text>
+<text x="526.0" y="290.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#5b6472" text-anchor="start" font-weight="normal">× 규소·망간 함량 많음 — 조성 특징</text>
+<text x="526.0" y="318.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#5b6472" text-anchor="start" font-weight="normal">× 압축강도 큼 — 인장·연성이 약함</text>
+<rect x="520.0" y="356.0" width="392.0" height="110.0" rx="10" fill="#f0fdf4" stroke="#86efac" stroke-width="2"/>
+<text x="536.0" y="384.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#15803d" text-anchor="start" font-weight="bold">대책</text>
+<text x="536.0" y="410.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="start" font-weight="bold">예열 · 서랭(천천히 식히기)</text>
+<text x="536.0" y="436.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="start" font-weight="normal">저전류 · 가는 용접봉 · 짧은 비드</text>
+<text x="536.0" y="460.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="12.5" fill="#5b6472" text-anchor="start" font-weight="normal">필요 이상으로 크게 용접하지 않는다 (74-27)</text>
+<text x="716.0" y="500.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#5b6472" text-anchor="middle" font-weight="normal">주철은 탄소가 많아 냉각이 빠르면 백선이 생기고 수축도 커서</text>
+<text x="716.0" y="520.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13.5" fill="#5b6472" text-anchor="middle" font-weight="normal">균열이 잘 난다</text>
+<rect x="32.0" y="626.0" width="896.0" height="60.0" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="662.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#334155" text-anchor="middle" font-weight="bold">주철 = 급랭 시 백선화 + 수축 균열 → 예열·서랭 (74-27)</text>
+</svg>

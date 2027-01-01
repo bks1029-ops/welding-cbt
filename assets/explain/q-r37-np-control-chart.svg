@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" width="960" height="700">
+<rect x="0.0" y="0.0" width="960.0" height="700.0" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="480.0" y="44.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">nP 관리도 UCL — 불량개수 관리도의 관리상한선</text>
+<text x="480.0" y="76.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#6b7280" text-anchor="middle" font-weight="normal">n = 100, k = 20, ΣnP = 77 → nP̄ = 3.85, p̄ = 0.0385</text>
+<line x1="40.0" y1="96.0" x2="920.0" y2="96.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<rect x="36.0" y="116.0" width="270.0" height="156.0" rx="14" fill="#eff6ff" stroke="#93c5fd" stroke-width="2"/>
+<text x="171.0" y="150.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="17" fill="#2563eb" text-anchor="middle" font-weight="bold">① 중심선 nP̄</text>
+<line x1="52.0" y1="164.0" x2="290.0" y2="164.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="171.0" y="198.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="normal">nP̄ = ΣnP ÷ k</text>
+<text x="171.0" y="226.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="normal">= 77 ÷ 20</text>
+<text x="171.0" y="254.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#2563eb" text-anchor="middle" font-weight="bold">= 3.85</text>
+<rect x="345.0" y="116.0" width="270.0" height="156.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="150.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="17" fill="#475569" text-anchor="middle" font-weight="bold">② p̄ (불량률)</text>
+<line x1="361.0" y1="164.0" x2="599.0" y2="164.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="480.0" y="198.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="normal">p̄ = nP̄ ÷ n</text>
+<text x="480.0" y="226.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="normal">= 3.85 ÷ 100</text>
+<text x="480.0" y="254.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#475569" text-anchor="middle" font-weight="bold">= 0.0385</text>
+<rect x="654.0" y="116.0" width="270.0" height="156.0" rx="14" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="789.0" y="150.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="17" fill="#dc2626" text-anchor="middle" font-weight="bold">③ UCL — 정답 ④</text>
+<line x1="670.0" y1="164.0" x2="908.0" y2="164.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="789.0" y="198.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="normal">nP̄ + 3√(nP̄(1−p̄))</text>
+<text x="789.0" y="226.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15" fill="#1f2937" text-anchor="middle" font-weight="normal">3.85 + 3√(3.85×0.9615)</text>
+<text x="789.0" y="254.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#dc2626" text-anchor="middle" font-weight="bold">= 3.85 + 5.77 = 9.62</text>
+<line x1="306.0" y1="194.0" x2="341.0" y2="194.0" stroke="#475569" stroke-width="3" stroke-linecap="round"/>
+<polygon points="341.0,194.0 331.3,199.2 331.3,188.8" fill="#475569" stroke="none"/>
+<line x1="615.0" y1="194.0" x2="650.0" y2="194.0" stroke="#475569" stroke-width="3" stroke-linecap="round"/>
+<polygon points="650.0,194.0 640.3,199.2 640.3,188.8" fill="#475569" stroke="none"/>
+<rect x="30.0" y="290.0" width="443.0" height="242.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="251.5" y="322.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="18" fill="#2563eb" text-anchor="middle" font-weight="bold">계산 순서</text>
+<line x1="44.0" y1="340.0" x2="459.0" y2="340.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="251.5" y="362.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">nP̄ = 77 ÷ 20 = 3.85</text>
+<text x="251.5" y="389.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">p̄ = 3.85 ÷ 100 = 0.0385</text>
+<text x="251.5" y="416.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">1 − p̄ = 0.9615</text>
+<text x="251.5" y="443.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">√(3.85 × 0.9615) = 1.9238</text>
+<text x="251.5" y="470.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">3σ = 3 × 1.9238 = 5.77</text>
+<text x="251.5" y="497.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#15803d" text-anchor="middle" font-weight="bold">UCL = 3.85 + 5.77 = 9.62</text>
+<rect x="487.0" y="290.0" width="443.0" height="242.0" rx="14" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="708.5" y="322.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="18" fill="#dc2626" text-anchor="middle" font-weight="bold">보기 함정</text>
+<line x1="501.0" y1="340.0" x2="916.0" y2="340.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="643.4" y="356.0" width="130.2" height="24.0" rx="12" fill="#dc2626" stroke="none" stroke-width="0"/>
+<text x="708.5" y="373.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">정답 ④ UCL = 9.62</text>
+<text x="708.5" y="404.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">① 8.94 — 계산이 어긋난 값</text>
+<text x="708.5" y="434.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">② 3.85 — 중심선(CL) 값</text>
+<text x="708.5" y="464.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">③ 5.77 — 3σ 부분만</text>
+<text x="708.5" y="494.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">→ UCL = CL + 3σ = 9.62</text>
+<rect x="32.0" y="568.0" width="896.0" height="54.0" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="480.0" y="600.2" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#7f1d1d" text-anchor="middle" font-weight="bold">정답 ④ UCL = 9.62 — 3.85 + 3√(3.85 × 0.9615) = 3.85 + 5.77 = 9.62</text>
+<rect x="32.0" y="626.0" width="896.0" height="60.0" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="662.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#334155" text-anchor="middle" font-weight="bold">nP 관리도 UCL = nP̄ + 3√(nP̄(1−p̄)) · nP̄=77/20=3.85, p̄=0.0385 → 9.62</text>
+</svg>

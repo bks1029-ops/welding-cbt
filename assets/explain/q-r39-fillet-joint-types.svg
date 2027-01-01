@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" width="960" height="700">
+<rect x="0.0" y="0.0" width="960.0" height="700.0" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="480.0" y="44.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">필렛 용접 이음이 아닌 것 — (3) 맞대기 이음</text>
+<text x="480.0" y="76.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#6b7280" text-anchor="middle" font-weight="normal">필렛은 두 판이 직각·T·겹치기로 만나는 모서리를 채우는 용접 / (3)은 홈을 파고 맞대어 붙인다</text>
+<line x1="40.0" y1="96.0" x2="920.0" y2="96.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<rect x="30.0" y="112.0" width="214.5" height="346.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<rect x="40.0" y="122.0" width="194.5" height="30.0" rx="10" fill="#2563eb" stroke="none" stroke-width="0"/>
+<text x="137.2" y="143.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15.5" fill="#ffffff" text-anchor="middle" font-weight="bold">(1) T 이음</text>
+<rect x="52.2" y="330.0" width="170.0" height="24.0" rx="2" fill="#cbd5e1" stroke="#1f2937" stroke-width="2.5"/>
+<rect x="125.2" y="190.0" width="24.0" height="140.0" rx="2" fill="#cbd5e1" stroke="#1f2937" stroke-width="2.5"/>
+<polygon points="125.2,330.0 125.2,300.0 95.2,330.0" fill="#c2410c" stroke="#1f2937" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="149.2,330.0 149.2,300.0 179.2,330.0" fill="#c2410c" stroke="#1f2937" stroke-width="2" stroke-linejoin="round"/>
+<text x="137.2" y="386.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#5b6472" text-anchor="middle" font-weight="normal">수직판이 수평판 위에 선다</text>
+<text x="137.2" y="410.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#2563eb" text-anchor="middle" font-weight="bold">양쪽 모서리에 필릿 ✓</text>
+<rect x="258.5" y="112.0" width="214.5" height="346.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<rect x="268.5" y="122.0" width="194.5" height="30.0" rx="10" fill="#2563eb" stroke="none" stroke-width="0"/>
+<text x="365.8" y="143.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15.5" fill="#ffffff" text-anchor="middle" font-weight="bold">(2) 겹치기 이음</text>
+<rect x="280.8" y="306.0" width="170.0" height="24.0" rx="2" fill="#cbd5e1" stroke="#1f2937" stroke-width="2.5"/>
+<rect x="335.8" y="282.0" width="115.0" height="24.0" rx="2" fill="#cbd5e1" stroke="#1f2937" stroke-width="2.5"/>
+<polygon points="335.8,306.0 335.8,282.0 305.8,306.0" fill="#c2410c" stroke="#1f2937" stroke-width="2" stroke-linejoin="round"/>
+<text x="365.8" y="386.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#5b6472" text-anchor="middle" font-weight="normal">두 판을 겹쳐 놓는다</text>
+<text x="365.8" y="410.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#2563eb" text-anchor="middle" font-weight="bold">겹친 끝 모서리에 필릿 ✓</text>
+<rect x="487.0" y="112.0" width="214.5" height="346.0" rx="14" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<rect x="497.0" y="122.0" width="194.5" height="30.0" rx="10" fill="#dc2626" stroke="none" stroke-width="0"/>
+<text x="594.2" y="143.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15.5" fill="#ffffff" text-anchor="middle" font-weight="bold">(3) 맞대기 이음</text>
+<rect x="506.2" y="294.0" width="72.0" height="24.0" rx="2" fill="#cbd5e1" stroke="#1f2937" stroke-width="2.5"/>
+<rect x="610.2" y="294.0" width="72.0" height="24.0" rx="2" fill="#cbd5e1" stroke="#1f2937" stroke-width="2.5"/>
+<polygon points="578.2,294.0 610.2,294.0 602.2,318.0 586.2,318.0" fill="#dc2626" stroke="#1f2937" stroke-width="2" stroke-linejoin="round"/>
+<text x="594.2" y="262.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">홈을 파고 마주 붙임</text>
+<text x="594.2" y="386.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#5b6472" text-anchor="middle" font-weight="normal">판 끝을 맞대고 홈에 용착</text>
+<text x="594.2" y="410.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#dc2626" text-anchor="middle" font-weight="bold">필렛 이음이 아니다 ✗</text>
+<rect x="715.5" y="112.0" width="214.5" height="346.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<rect x="725.5" y="122.0" width="194.5" height="30.0" rx="10" fill="#2563eb" stroke="none" stroke-width="0"/>
+<text x="822.8" y="143.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15.5" fill="#ffffff" text-anchor="middle" font-weight="bold">(4) 모서리 이음</text>
+<rect x="760.8" y="200.0" width="24.0" height="130.0" rx="2" fill="#cbd5e1" stroke="#1f2937" stroke-width="2.5"/>
+<rect x="784.8" y="306.0" width="110.0" height="24.0" rx="2" fill="#cbd5e1" stroke="#1f2937" stroke-width="2.5"/>
+<polygon points="784.8,306.0 784.8,276.0 814.8,306.0" fill="#c2410c" stroke="#1f2937" stroke-width="2" stroke-linejoin="round"/>
+<text x="822.8" y="386.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#5b6472" text-anchor="middle" font-weight="normal">두 판이 ㄱ자로 만난다</text>
+<text x="822.8" y="410.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#2563eb" text-anchor="middle" font-weight="bold">안쪽 모서리에 필릿 ✓</text>
+<rect x="32.0" y="474.0" width="896.0" height="54.0" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="480.0" y="506.2" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#7f1d1d" text-anchor="middle" font-weight="bold">정답 ③ (3) — 홈을 파고 맞대어 붙이는 맞대기 이음이라 필렛 용접 이음이 아니다</text>
+<text x="480.0" y="552.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15.5" fill="#1f2937" text-anchor="middle" font-weight="bold">필렛 이음 = T 이음(1) · 겹치기 이음(2) · 모서리 이음(4) — 판과 판이 만나는 모서리를 채운다</text>
+<rect x="32.0" y="626.0" width="896.0" height="60.0" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="662.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#334155" text-anchor="middle" font-weight="bold">필렛 이음 = T · 겹치기 · 모서리 이음 / (3)은 홈을 파고 맞대는 맞대기 이음 ✗</text>
+</svg>

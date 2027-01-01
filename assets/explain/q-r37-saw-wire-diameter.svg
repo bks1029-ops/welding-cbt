@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" width="960" height="700">
+<rect x="0.0" y="0.0" width="960.0" height="700.0" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="480.0" y="44.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="30" fill="#1f2937" text-anchor="middle" font-weight="bold">SAW 와이어 지름 — 가늘수록 전류밀도가 높아 깊이 파고든다</text>
+<text x="480.0" y="76.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16.5" fill="#6b7280" text-anchor="middle" font-weight="normal">전류·전압이 같아도 와이어 지름이 작으면 용입은 깊고 비드 폭은 좁아진다 (정답 ②)</text>
+<line x1="40.0" y1="96.0" x2="920.0" y2="96.0" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+<rect x="30.0" y="112.0" width="443.0" height="218.0" rx="14" fill="#eff6ff" stroke="#93c5fd" stroke-width="2"/>
+<text x="251.0" y="142.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="18" fill="#2563eb" text-anchor="middle" font-weight="bold">와이어 지름 작다 — 전류밀도 ↑</text>
+<text x="251.0" y="164.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#5b6472" text-anchor="middle" font-weight="normal">전류 ÷ 단면적 = 전류밀도가 높아진다</text>
+<rect x="90.0" y="228.0" width="320.0" height="62.0" rx="4" fill="#f8fafc" stroke="#475569" stroke-width="2"/>
+<polygon points="236.0,206.0 268.0,206.0 260.0,288.0 243.0,288.0" fill="#2563eb" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="252.0" cy="200.0" r="7.0" fill="#2563eb" stroke="none" stroke-width="2"/>
+<text x="251.0" y="312.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15.5" fill="#2563eb" text-anchor="middle" font-weight="bold">용입 깊다 · 비드 폭 좁다 — 정답 ②</text>
+<rect x="487.0" y="112.0" width="443.0" height="218.0" rx="14" fill="#fffbeb" stroke="#fcd34d" stroke-width="2"/>
+<text x="708.0" y="142.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="18" fill="#b45309" text-anchor="middle" font-weight="bold">와이어 지름 굵다 — 전류밀도 ↓</text>
+<text x="708.0" y="164.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="13" fill="#5b6472" text-anchor="middle" font-weight="normal">같은 전류가 넓게 퍼져 아크가 얕다</text>
+<rect x="550.0" y="228.0" width="320.0" height="62.0" rx="4" fill="#f8fafc" stroke="#475569" stroke-width="2"/>
+<polygon points="640.0,206.0 780.0,206.0 742.0,250.0 678.0,250.0" fill="#b45309" stroke="none" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="710.0" cy="200.0" r="7.0" fill="#b45309" stroke="none" stroke-width="2"/>
+<text x="708.0" y="312.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="15.5" fill="#b45309" text-anchor="middle" font-weight="bold">용입 얕다 · 비드 폭 넓다</text>
+<rect x="30.0" y="346.0" width="443.0" height="186.0" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="251.5" y="378.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="17" fill="#2563eb" text-anchor="middle" font-weight="bold">왜 그런가</text>
+<line x1="44.0" y1="396.0" x2="459.0" y2="396.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="251.5" y="418.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#2563eb" text-anchor="middle" font-weight="bold">전류 · 전압은 동일</text>
+<text x="251.5" y="446.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">지름 ↓ → 단면적 ↓ → 전류밀도 ↑</text>
+<text x="251.5" y="474.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">→ 아크가 좁고 깊게 파고든다</text>
+<text x="251.5" y="502.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#15803d" text-anchor="middle" font-weight="bold">→ 용입 깊고 비드 폭 좁다</text>
+<rect x="487.0" y="346.0" width="443.0" height="186.0" rx="14" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="708.5" y="378.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="17" fill="#dc2626" text-anchor="middle" font-weight="bold">보기 정리 — 네 조합</text>
+<line x1="501.0" y1="396.0" x2="916.0" y2="396.0" stroke="#e2e8f0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="708.5" y="418.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">① 용입 얕 · 폭 좁 ✗</text>
+<text x="708.5" y="446.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#dc2626" text-anchor="middle" font-weight="bold">② 용입 깊 · 폭 좁 ✓ 정답</text>
+<text x="708.5" y="474.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">③ 용입 깊 · 폭 넓 ✗</text>
+<text x="708.5" y="502.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="normal">④ 용입 얕 · 폭 넓 ✗</text>
+<rect x="32.0" y="568.0" width="896.0" height="54.0" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+<text x="480.0" y="600.2" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="14.5" fill="#7f1d1d" text-anchor="middle" font-weight="bold">정답 ② 용입은 깊고, 비드 폭은 좁아진다 — 와이어 지름 ↓ → 전류밀도 ↑ → 깊은 용입</text>
+<rect x="32.0" y="626.0" width="896.0" height="60.0" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<text x="480.0" y="662.0" font-family="'Noto Sans CJK KR','Malgun Gothic',sans-serif" font-size="16" fill="#334155" text-anchor="middle" font-weight="bold">SAW 와이어 지름 ↓ → 전류밀도 ↑ → 용입 깊고 비드 폭 좁다 (지름 ↑ → 얕고 넓다)</text>
+</svg>
