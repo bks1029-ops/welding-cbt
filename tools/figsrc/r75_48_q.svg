@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 620" width="820" height="620">
+  <!-- KS B ISO 2553 (구 KS B 0052) 오목 필릿용접 기호 — 기준선 · 지시선(화살표) · 필릿 기본기호(직각삼각형) · 빗변 바깥의 오목 곡선 보조기호 -->
+  <rect x="0" y="0" width="820" height="620" fill="#ffffff"/>
+  <g fill="none" stroke="#000000" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+    <!-- 기준선 -->
+    <line x1="210" y1="210" x2="750" y2="210"/>
+    <!-- 지시선(화살표) : 기준선 왼쪽 끝에서 왼쪽 아래로 -->
+    <line x1="210" y1="210" x2="70" y2="510"/>
+    <!-- 필릿 기본기호 : 세로변 왼쪽 · 직각은 기준선 위 왼쪽 아래 -->
+    <path d="M 380 210 L 380 60 L 530 210"/>
+    <!-- 오목 보조기호 : 빗변 바깥쪽에서 빗변 쪽으로 볼록하게(바깥은 오목하게) 휘어진 호 -->
+    <path d="M 480 35 A 150 150 0 0 0 630 185"/>
+  </g>
+  <!-- 화살표 머리 -->
+  <polygon points="55,545 60.8,499.2 86.2,511.0" fill="#000000"/>
+</svg>

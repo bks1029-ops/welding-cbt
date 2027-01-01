@@ -18,7 +18,7 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
-from study_topics import TOPICS  # noqa: E402
+from study_topics import TOPICS, MAP_RULES, MAP_GLOBAL  # noqa: E402
 
 RECENT_MIN = 57
 GROUPS = ["공학", "재료", "설계", "검사", "경영"]
@@ -63,12 +63,40 @@ def main():
             print("  -", p)
         sys.exit(1)
 
+    # 문항 → 학습실 주제 매핑 검증(복습 모드의 ‘학습실·그림으로 이해하기’ 연결)
+    SUB2G = {"용접공학": "공학", "용접재료": "재료", "용접설계시공": "설계",
+             "용접검사": "검사", "용접자동화": "검사", "공업경영": "경영"}
+    curated = {}
+    for t in out:
+        for qid in t["q"]:
+            curated.setdefault(qid, t["id"])
+    g_rules = [(g, re.compile(pat), tid) for g, pat, tid in MAP_RULES]
+    g_global = [(re.compile(pat), tid) for pat, tid in MAP_GLOBAL]
+    for _, _, tid in MAP_RULES:
+        assert tid in {t["id"] for t in out}, f"매핑 규칙의 없는 주제 {tid}"
+    for _, tid in MAP_GLOBAL:
+        assert tid in {t["id"] for t in out}, f"전역 매핑 규칙의 없는 주제 {tid}"
+    matched, unmatched = 0, []
+    for q in qs:
+        if q["id"] in curated:
+            matched += 1
+            continue
+        g = SUB2G.get(q["subject"])
+        label = q.get("topic") or ""
+        if any(gg == g and rx.search(label) for gg, rx, _ in g_rules) or any(rx.search(label) for rx, _ in g_global):
+            matched += 1
+        else:
+            unmatched.append(q["topic"])
+    print(f"복습 모드 주제 매핑 — {matched}/{len(qs)}문항 연결 ({len(qs) - matched}문항은 원본 해설로)")
+
     payload = {
-        "version": "1.0.6",
+        "version": "1.0.7",
         "built": "2027-01-01",
         "recentRounds": recent_rounds,
         "groups": [["all", "전체"]] + [[g, GROUP_LABEL[g]] for g in GROUPS],
         "topics": out,
+        "mapRules": [list(r) for r in MAP_RULES],
+        "mapGlobal": [list(r) for r in MAP_GLOBAL],
     }
     js = "/* 학습실 — 최근 기출 원리 공부. build_study.py 가 questions.json 과 대조해 만든다. */\n" \
          "window.CBT_STUDY=" + json.dumps(payload, ensure_ascii=False, separators=(",", ":")) + ";\n"

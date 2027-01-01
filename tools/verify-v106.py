@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""v1.0.6 검증 — 그림으로 이해하기 전 30토픽 · 보기 선택 즉시 정오답 피드백(기본 ON).
+"""v1.0.6 기능 회귀 검증 — 그림으로 이해하기 전 30토픽 · 보기 선택 즉시 정오답 피드백(기본 ON).
 
 검사 항목
  A. 데이터 — CBT_MATERIALS 29장(30토픽) · OX 96(공학33 재료27 설계15 검사9 경영12) · 학습실 30주제 연결 100%
@@ -13,7 +13,7 @@
     · 정답 즉시: 정답이에요 배지 · 토글 OFF 저장/유지 · 수동 [정답·해설 보기] · OMR/제출/채점
  G. 오답 노트 — 기본 ON(저장값 없음 상태) · 오답 즉시 피드백 화면
  H. 콘솔 오류 0 · 390/360px 가로 넘침 0
- I. download.html — v1.0.6 APK 링크 200
+ I. download.html — v1.0.7 APK 링크 200
 
 실행: python3 tools/verify-v106.py [--live]
 """
@@ -433,10 +433,15 @@ def main():
         check('다시 탭하면 접힘 · 강조 사라짐', not page.locator('#solBody').is_visible()
               and page.locator('#opts .ans, #opts .wrongpick').count() == 0)
 
-        # 새로고침 후에도 OFF 유지
+        # 새로고침 후: 홈의 [이어서 풀기] 배너(자동 저장) → 이어서 풀기 → 토글 OFF 유지
         page.reload(wait_until='networkidle')
         page.wait_for_timeout(450)
-        check('새로고침 후 시험 복원 · 토글 OFF 유지', page.evaluate('() => view') == 'exam'
+        check('새로고침 후 홈 이어서 풀기 배너 · 자동 진입 안 함',
+              page.evaluate('() => view') == 'home' and page.locator('#resumeExam').count() == 1
+              and page.locator('[data-act="resume-exam"]').count() == 1)
+        page.locator('[data-act="resume-exam"]').click()
+        page.wait_for_timeout(450)
+        check('이어서 풀기 후 시험 복원 · 토글 OFF 유지', page.evaluate('() => view') == 'exam'
               and page.locator('.autotog').get_attribute('aria-pressed') == 'false')
         page.locator('.autotog').click()
         page.wait_for_timeout(150)
@@ -515,11 +520,11 @@ def main():
         # ── I. download.html ────────────────────────────────────
         page.goto(BASE + 'download.html', wait_until='networkidle')
         href = page.locator('#apkBtn').get_attribute('href')
-        check('APK 링크 v1.0.6', 'welding-cbt-v1.0.6.apk' in href, href)
-        resp = page.request.get(BASE + 'downloads/welding-cbt-v1.0.6.apk')
+        check('APK 링크 v1.0.7', 'welding-cbt-v1.0.7.apk' in href, href)
+        resp = page.request.get(BASE + 'downloads/welding-cbt-v1.0.7.apk')
         check('APK 200 · 8MB 이상', resp.ok and len(resp.body()) > 8 * 1024 * 1024,
               f'{resp.status} · {len(resp.body()) / 1048576:.2f}MB')
-        check('다운로드 페이지 v1.0.6 표기', 'v1.0.6' in page.content() and 'v1.0.5' not in page.content())
+        check('다운로드 페이지 v1.0.7 표기', 'v1.0.7' in page.content() and 'v1.0.5' not in page.content())
 
         browser.close()
     if httpd:

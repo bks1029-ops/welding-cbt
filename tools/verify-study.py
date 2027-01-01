@@ -12,7 +12,7 @@
  G. AI 복사 — 클립보드에 주제·원리·공식이 들어간다
  H. 뒤로가기 — 상세→목록→홈, cbtBack/cbtIsHome
  I. 콘솔 오류 0 · 390/360px 가로 넘침 0
- J. download.html — v1.0.6 APK 링크 200·6MB 이상
+ J. download.html — v1.0.7 APK 링크 200·6MB 이상
 
 실행: python3 tools/verify-study.py [--live]
 """
@@ -220,11 +220,11 @@ def main():
         # ── J. download.html ────────────────────────────────────
         page.goto(BASE + 'download.html', wait_until='networkidle')
         href = page.locator('#apkBtn').get_attribute('href')
-        check('APK 링크 v1.0.6', 'welding-cbt-v1.0.6.apk' in href, href)
-        resp = page.request.get(BASE + 'downloads/welding-cbt-v1.0.6.apk')
+        check('APK 링크 v1.0.7', 'welding-cbt-v1.0.7.apk' in href, href)
+        resp = page.request.get(BASE + 'downloads/welding-cbt-v1.0.7.apk')
         check('APK 200 · 6MB 이상', resp.ok and len(resp.body()) > 6 * 1024 * 1024,
               f'{resp.status} · {len(resp.body()) / 1048576:.2f}MB')
-        check('다운로드 페이지 v1.0.6 표기', 'v1.0.6' in page.content())
+        check('다운로드 페이지 v1.0.7 표기', 'v1.0.7' in page.content())
 
         browser.close()
     if httpd:

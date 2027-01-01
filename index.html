@@ -664,6 +664,69 @@ img{max-width:100%;height:auto}
 .matfilter{margin-top:0}
 .matfilter button b{font-size:10.5px;font-weight:800;opacity:.75;margin-left:4px}
 .mat-empty{padding:22px 8px;text-align:center;font-size:12.5px;color:var(--muted)}
+
+/* ── v1.0.7: 이어서 풀기 배너 · 복습 모드 · 버전 ── */
+.appver{display:inline-block;margin-top:6px;font-size:10.5px;color:var(--muted);opacity:.85}
+.resume-card{margin:0 0 12px;border-radius:16px;padding:14px 14px 12px;background:linear-gradient(140deg,#0f2338,#1a3450);color:#fff;box-shadow:var(--shadow);border:1.5px solid #2f6f9f}
+.resume-card.rv{background:linear-gradient(140deg,#3b2a12,#6b4a1a);border-color:#c98a2b}
+.resume-card .rc-top{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.resume-card .rc-tag{font-size:10.5px;font-weight:800;letter-spacing:.06em;border-radius:999px;padding:2px 8px;background:rgba(255,255,255,.16);color:#fff}
+.resume-card .rc-title{font-size:15.5px;font-weight:800;letter-spacing:-.01em}
+.resume-card .rc-sub{font-size:12px;color:#bcd6ea;margin-top:5px;line-height:1.5}
+.resume-card.rv .rc-sub{color:#f2dfbf}
+.resume-card .rc-btns{display:flex;gap:8px;margin-top:11px}
+.resume-card .rc-btns .btn{height:44px;font-size:14px}
+.resume-card .rc-btns .btn.primary{background:#fff;border-color:#fff;color:#0f2338}
+.resume-card .rc-btns .btn.ghost{color:#dbe9f6;border-color:rgba(255,255,255,.3);background:rgba(255,255,255,.06)}
+.rvbadge{display:inline-flex;align-items:center;font-size:10.5px;font-weight:800;letter-spacing:.04em;color:#fff;background:var(--book);border-radius:999px;padding:2px 8px;white-space:nowrap}
+.rvgo{display:flex;align-items:center;gap:11px;width:100%;margin-top:12px;text-align:left;border-radius:16px;padding:14px;background:linear-gradient(140deg,#7a4d10,#a66a17);color:#fff;border:0;box-shadow:var(--shadow)}
+.rvgo:active{transform:scale(.995)}
+.rvgo .ic{flex:0 0 auto;width:34px;height:34px;border-radius:10px;background:rgba(255,255,255,.16);display:grid;place-items:center;font-size:17px}
+.rvgo .tx{flex:1 1 auto;min-width:0}
+.rvgo .tx b{display:block;font-size:15px;font-weight:800}
+.rvgo .tx span{display:block;font-size:11.5px;color:#fbe6c3;margin-top:2px;line-height:1.45}
+.rvgo .go{flex:0 0 auto;font-size:19px;color:#fbe6c3}
+.rvgo.small .tx b{font-size:14px}
+.rvnone{margin-top:12px;border-radius:13px;border:1px dashed var(--line-2);background:var(--paper-2);padding:12px 13px;font-size:13px;font-weight:700;color:var(--ok);text-align:center}
+.rvflag{flex:0 0 auto;font-size:11px;font-weight:800;color:#fff;background:var(--book);border-radius:999px;padding:3px 9px}
+.rvwait{margin-top:13px;font-size:12.5px;color:var(--muted);line-height:1.55;background:var(--paper-2);border:1px dashed var(--line);border-radius:11px;padding:10px 12px}
+.rvfb{margin-top:12px}
+.rvstudy{margin-top:4px;background:var(--paper);border:1.5px solid var(--book-2);border-radius:16px;padding:13px 13px 14px;box-shadow:var(--shadow)}
+.rvstudy-head{display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin-bottom:6px}
+.rvstudy-k{font-size:11px;font-weight:800;letter-spacing:.05em;color:var(--book)}
+.rvstudy-fig-tag{font-size:10.5px;font-weight:700;color:#0d4a5c;background:#eef9fc;border:1px solid #b9dce6;border-radius:999px;padding:1px 8px}
+@media (prefers-color-scheme: dark){.rvstudy-fig-tag{background:#0f2a35;border-color:#234653;color:#bfe8f2}}
+.rvstudy-t{font-size:16.5px;font-weight:800;line-height:1.35;letter-spacing:-.01em;margin:0 0 4px;overflow-wrap:anywhere}
+.rvstudy-lead{font-size:12.5px;color:var(--muted);line-height:1.5;margin-bottom:8px}
+.rvfig{display:block;width:100%;margin:4px 0 10px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:6px}
+.rvfig:active{transform:scale(.997)}
+.rvfig img{display:block;width:100%;height:auto;border-radius:8px}
+.rvfig .zoomhint{display:block;text-align:right;font-size:10.5px;font-weight:700;color:#3f6b7a;padding:5px 4px 1px}
+.rvwhy{padding:0;margin:0 0 8px}
+.rvwhy p{font-size:13.6px;line-height:1.72;color:var(--ink-2);margin:0 0 8px;overflow-wrap:anywhere}
+.rvwhy p:last-child{margin-bottom:0}
+.rvwhy b{color:var(--ink);font-weight:700}
+.rvpts{margin-top:4px}
+.rvmore{margin:4px 0 8px;border:1px dashed var(--line-2);border-radius:11px;background:var(--paper-2);padding:2px 11px}
+.rvmore summary{font-size:12.5px;font-weight:700;color:var(--steel);padding:9px 0;cursor:pointer}
+.rvmore .rvwhy{padding-bottom:4px}
+.rvdevlinks{display:flex;gap:7px;flex-wrap:wrap;margin-top:11px}
+.rvdevlinks .mat-more{margin-top:0;flex:1 1 auto;min-width:140px;font-size:12px}
+.rvexp{margin-top:11px;border:1px solid var(--line);border-radius:12px;background:var(--paper-2);padding:2px 12px}
+.rvexp summary{font-size:12.5px;font-weight:700;color:var(--muted);padding:10px 0;cursor:pointer;line-height:1.45}
+.rvexp-body{padding:2px 0 10px;border-top:1px dashed var(--line)}
+.rvexp-body .sol-exp{font-size:13.5px;line-height:1.68;color:var(--ink-2);overflow-wrap:anywhere;margin-top:9px}
+.rvexp-body .aibtn{margin-top:10px}
+.rvnomatch{font-size:12.5px;color:var(--muted);margin:2px 0 0;line-height:1.55}
+.rvresult{border-radius:20px;padding:18px 16px 16px;background:linear-gradient(160deg,var(--navy),var(--navy-2) 70%,#264f6d);color:#fff;box-shadow:var(--shadow)}
+.rvresult .rvr-head{display:flex;align-items:center;gap:8px;font-size:11.5px;color:#bcd6ea;letter-spacing:.06em}
+.rvresult .rvr-score{display:flex;align-items:baseline;gap:7px;margin:8px 0 4px}
+.rvresult .rvr-score b{font-size:44px;line-height:1;font-weight:700}
+.rvresult .rvr-score span{font-size:14px;color:#a9c6de}
+.rvresult .rvr-sub{font-size:13px;color:#cfe1f1;line-height:1.55}
+.rvresult .rvr-sub b{color:#fff}
+.rvresult .scbar{margin-top:14px}
+.rvr-links{display:flex;flex-direction:column;gap:8px;margin-top:12px}
 </style>
 </head>
 <body>
@@ -683,7 +746,8 @@ const SD = window.CBT_STUDY || { topics: [], groups: [["all", "전체"]] };
 const ALL = D.questions;
 const BY_ID = new Map(ALL.map(q => [q.id, q]));
 const SUBJECTS = D.meta.subjects;
-const K = { hist: "cbt_history", wrong: "cbt_wrong_ids", last: "cbt_last_wrong", study: "cbt_study_done", auto: "cbt_exam_auto" };
+const K = { hist: "cbt_history", wrong: "cbt_wrong_ids", last: "cbt_last_wrong", study: "cbt_study_done", auto: "cbt_exam_auto", session: "cbt_session", review: "cbt_review" };
+const APP_VERSION = "1.0.7";
 const CIRC = ["①", "②", "③", "④"];
 
 function read(k, fb) { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : fb; } catch (e) { return fb; } }
@@ -708,6 +772,10 @@ let timerId = null;
 let sheetOpen = false;
 let modal = null;       // {title, body, klass, actions:[{label,act,primary,round}]}
 let review = null;      // {round, title, score, items:[{q,my,ok}]}  회차 오답만 보기
+let rve = null;         // 복습 풀이(틀린 문제만 다시 풀기) {round, title, ids, ans, i, startedAt}
+let rvRes = null;       // 복습 결과 {round, title, total, ok, wrongIds, items}
+let rvPending = null;   // 복습 이어서/처음부터 선택 대기 {round, ids, title}
+let studyReturn = null; // 학습실 상세에서 돌아갈 화면("rv" 이면 복습으로)
 let examExpShown = false;  // 현재 문항의 정답·해설 펼침 — 문제를 넘기면 다시 접힘
 let examAuto = read(K.auto, true) !== false;  // 선택 즉시 정답·해설 보기 — 기본값 ON (사용자가 명시적으로 끈 경우만 OFF)
 
@@ -731,38 +799,84 @@ function matCards(g) { return (MT.topics || []).map((t, i) => [t, i]).filter(x =
 function matQuiz(g) { return (MT.quiz || []).filter(q => g === "all" || (q.g || "재료") === g); }
 function matTopicCount(g) { return matCards(g).reduce((n, x) => n + (x[0].topicIds || []).length, 0); }
 
-/* ── in-progress exam survives a reload (per device only) ── */
-const SK = "cbt_session";
+/* ── 풀이 중 자동 저장(localStorage) — 앱을 꺼도 이어서 풀 수 있게 ── */
 function saveSession() {
   try {
-    if (!exam) { sessionStorage.removeItem(SK); return; }
-    sessionStorage.setItem(SK, JSON.stringify({
-      done: !!exam.done, mode: exam.mode, title: exam.title, sub: exam.sub, round: exam.round,
+    if (!exam || exam.done) { localStorage.removeItem(K.session); return; }
+    localStorage.setItem(K.session, JSON.stringify({
+      mode: exam.mode, title: exam.title, sub: exam.sub, round: exam.round,
       ids: exam.qs.map(q => q.id), ans: exam.ans, i: exam.i, left: exam.left,
-      minutes: exam.minutes, startedAt: exam.startedAt
+      minutes: exam.minutes, startedAt: exam.startedAt, savedAt: Date.now()
     }));
   } catch (e) {}
 }
-function clearSession() { try { sessionStorage.removeItem(SK); } catch (e) {} }
-function restoreSession() {
-  let s = null; try { s = JSON.parse(sessionStorage.getItem(SK) || "null"); } catch (e) { return false; }
-  if (!s || !Array.isArray(s.ids) || !s.ids.length) return false;
-  const qs = s.ids.map(id => BY_ID.get(id)).filter(Boolean);
-  if (qs.length !== s.ids.length) return false;
+function clearSession() {
+  try { localStorage.removeItem(K.session); sessionStorage.removeItem("cbt_session"); } catch (e) {}
+}
+function readSavedExam() {
+  let s = null;
+  try { s = JSON.parse(localStorage.getItem(K.session) || "null"); } catch (e) { return null; }
+  if (!s || !Array.isArray(s.ids) || !s.ids.length) return null;
+  if (s.ids.some(id => !BY_ID.has(id))) return null;
+  return s;
+}
+function savedAnswered(s) { return (s.ans || []).filter(a => a != null).length; }
+function resumeExam() {
+  const s = readSavedExam();
+  if (!s) return false;
+  const qs = s.ids.map(id => BY_ID.get(id));
+  const ans = (s.ans || []).slice(0, qs.length);
+  while (ans.length < qs.length) ans.push(null);
   exam = {
-    mode: s.mode, title: s.title, sub: s.sub, round: s.round, qs,
-    ans: (s.ans || []).slice(0, qs.length), i: Math.min(s.i || 0, qs.length - 1),
-    left: s.left, minutes: s.minutes, paused: false, done: !!s.done,
+    mode: s.mode, title: s.title, sub: s.sub, round: s.round, qs, ans,
+    i: Math.min(Math.max(0, s.i || 0), qs.length - 1),
+    left: s.left, minutes: s.minutes, paused: false, done: false,
     startedAt: s.startedAt || Date.now()
   };
-  if (s.done) {
-    result = computeResult();
-    view = "result"; rtab = result.items.some(x => !x.ok) ? "wrong" : "all";
-  } else {
-    view = "exam"; startTimer();
-  }
+  examExpShown = examAuto && exam.ans[exam.i] != null;
+  modal = null; sheetOpen = false;
+  view = "exam"; rtab = "wrong";
+  render();
+  startTimer();
   return true;
 }
+/* ── 복습(틀린 문제만 다시 풀기) 진행 저장 ── */
+function saveReview() {
+  try {
+    if (!rve || rve.done) { localStorage.removeItem(K.review); return; }
+    localStorage.setItem(K.review, JSON.stringify({
+      round: rve.round, title: rve.title, ids: rve.ids, ans: rve.ans, i: rve.i,
+      startedAt: rve.startedAt, savedAt: Date.now()
+    }));
+  } catch (e) {}
+}
+function clearReview() { try { localStorage.removeItem(K.review); } catch (e) {} }
+function readSavedReview() {
+  let s = null;
+  try { s = JSON.parse(localStorage.getItem(K.review) || "null"); } catch (e) { return null; }
+  if (!s || !Array.isArray(s.ids) || !s.ids.length) return null;
+  if (s.ids.some(id => !BY_ID.has(id))) return null;
+  return s;
+}
+function resumeReview() {
+  const s = readSavedReview();
+  if (!s) return false;
+  const ans = (s.ans || []).slice(0, s.ids.length);
+  while (ans.length < s.ids.length) ans.push(null);
+  rve = { round: s.round, title: s.title, ids: s.ids, ans, i: Math.min(Math.max(0, s.i || 0), s.ids.length - 1), done: false, startedAt: s.startedAt || Date.now() };
+  rvRes = null; modal = null; matZoom = -1;
+  view = "rv";
+  render();
+  return true;
+}
+/* 화면이 숨겨지거나 앱이 닫힐 때도 한 번 더 저장 */
+function saveAllActive() {
+  if (exam && !exam.done && view === "exam") saveSession();
+  if (rve && !rve.done && view === "rv") saveReview();
+}
+document.addEventListener("visibilitychange", saveAllActive);
+window.addEventListener("pagehide", saveAllActive);
+window.addEventListener("beforeunload", saveAllActive);
 
 /* ─────────────────────────  HOME  ───────────────────────── */
 function history() { return read(K.hist, []); }
@@ -789,6 +903,7 @@ function homeHTML() {
   const stat = (k, v, unit) => `<div class="stat"><div class="k">${k}</div><div class="v mono">${v}${unit ? `<small>${unit}</small>` : ""}</div></div>`;
 
   return `
+  ${resumeBannersHTML()}
   <header class="ticket">
     <div class="ticket-top">
       <span class="eyebrow">국가기술자격 · 기능장 필기</span>
@@ -850,6 +965,7 @@ function homeHTML() {
     <span class="badgei">출처</span>공개 기출 20회차 문제·보기·정답을 그대로 옮겼고, 도면·표·수식 문항은 원문 그림을 잘라 넣었습니다.
     원문에서 보기가 복원되지 않은 <b>${D.meta.excluded}문항</b>은 넣지 않았습니다.<br>
     2015년 제57회와 2016~2025년 제59·61·64·66·67·69·72·74·75·78회는 공단 비공개 회차의 <b>복원문제</b>입니다.
+    <br><span class="appver mono" id="appVer">용접기능장 CBT v${APP_VERSION}</span>
   </p>`;
 }
 
@@ -947,7 +1063,7 @@ function studyDetailHTML() {
   const prev = studyNextOf(t.id, -1), next = studyNextOf(t.id, 1);
   return `
   <div class="topbar">
-    <button class="back" data-act="study-list" aria-label="학습실 목록">‹</button>
+    <button class="back" data-act="${studyReturn === "rv" ? "rv-study-back" : "study-list"}" aria-label="학습실 목록">‹</button>
     <h2>학습실</h2>
     <span class="count mono">${i + 1} / ${SD.topics.length}</span>
   </div>
@@ -1186,12 +1302,14 @@ function recWrongIds(rec) {
 
 function roundsHTML() {
   const h = history();
+  const saved = readSavedExam();
   const rows = D.rounds.map(r => {
     const recs = h.filter(x => x.mode === "round" && x.round === r.round);
     const last = recs.length ? recs[recs.length - 1] : null;
     const best = recs.length ? Math.max.apply(null, recs.map(x => x.score)) : null;
     const wids = recWrongIds(last);
     const nwTxt = wids ? (wids.length ? ` · 오답 ${wids.length}` : " · 전부 정답") : "";
+    const svTxt = saved && saved.mode === "round" && saved.round === r.round ? " · <b>진행 중</b>" : "";
     let badge = `<span class="badge none">미응시</span>`;
     if (last) badge = `<span class="badge ${last.score >= 60 ? "pass" : "fail"}">최근 ${last.score}점</span>`;
     return `
@@ -1199,7 +1317,7 @@ function roundsHTML() {
       <span class="rnum"><b class="mono">${r.round}</b><small>회</small></span>
       <span class="rmid">
         <span class="d">${esc(r.date || "2015")}${r.restored ? " · 복원문제" : ""}</span>
-        <span class="n mono">${r.count}문항${best != null ? ` · 최고 ${best}점` : ""}${nwTxt}</span>
+        <span class="n mono">${r.count}문항${best != null ? ` · 최고 ${best}점` : ""}${nwTxt}${svTxt}</span>
       </span>
       ${badge}
     </button>`;
@@ -1211,7 +1329,7 @@ function roundsHTML() {
     <h2>회차별 풀기</h2>
     <span class="count mono">${D.rounds.length}회차</span>
   </div>
-  <p class="hint">푼 회차를 누르면 <b>전체 60문항</b>과 <b>틀린 문항만 보기</b> 중에서 고를 수 있어요.</p>
+  <p class="hint">푼 회차를 누르면 <b>전체 60문항</b>, <b>틀린 문항만 보기</b>, <b>틀린 것만 복습하기</b> 중에서 고를 수 있어요. 풀다 만 회차는 <b>이어서 풀기</b>를 먼저 물어봅니다.</p>
   <div class="roundlist">${rows}</div>`;
 }
 
@@ -1236,6 +1354,20 @@ function startRandom() {
 function askRound(rn) {
   const r = D.rounds.find(x => x.round === rn);
   if (!r) return;
+  const saved = readSavedExam();
+  if (saved && saved.mode === "round" && saved.round === rn) {
+    modal = {
+      title: `${rn}회 진행 중`,
+      body: `<strong>${rn}회</strong>를 풀다가 멈춘 기록이 있어요.<br><b>${saved.i + 1} / ${saved.ids.length}번</b> · 답변 ${savedAnswered(saved)}개 · 남은 시간 <b>${fmtClock(saved.left)}</b><br><br>이어서 풀까요, 처음부터 다시 풀까요?`,
+      klass: "stacked",
+      actions: [
+        { label: "이어서 풀기", act: "resume-exam", primary: true },
+        { label: "처음부터 풀기", act: "round-full", round: rn },
+        { label: "닫기", act: "close" }
+      ]
+    };
+    renderLayers(); return;
+  }
   const rec = roundRec(rn);
   if (!rec) { startRound(r); return; }
   const wids = recWrongIds(rec);
@@ -1259,10 +1391,11 @@ function askRound(rn) {
   modal = {
     title: `${rn}회 · 최근 ${rec.score}점`,
     body: `<div class="rstat"><div>맞힌 문항<b>${rec.correct != null ? rec.correct : r.count - wids.length} / ${rec.total || r.count}</b></div><div>틀린 문항<b>${wids.length}</b></div></div>
-      <br>어떻게 볼까요? <strong>틀린 문항만 보기</strong>는 해설을 접었다 펼치며 복습할 수 있어요.`,
+      <br>어떻게 볼까요? <strong>틀린 문항만 보기</strong>는 해설을 접었다 펼치며, <strong>이 회차 틀린 것만 복습하기</strong>는 학습실 정리와 그림으로 바로 복습합니다.`,
     klass: "stacked",
     actions: [
       { label: "틀린 문항만 보기", act: "round-wrong", round: rn, primary: true },
+      { label: "이 회차 틀린 것만 복습하기", act: "round-review", round: rn },
       { label: `전체 ${r.count}문항 풀기`, act: "round-full", round: rn },
       { label: "닫기", act: "close" }
     ]
@@ -1305,7 +1438,7 @@ function startTimer() {
   timerId = setInterval(() => {
     if (!exam || exam.paused || exam.done) return;
     exam.left -= 1;
-    if (exam.left % 10 === 0) saveSession();
+    saveSession();
     if (exam.left <= 0) { exam.left = 0; updateClock(); autoSubmit(); return; }
     updateClock();
   }, 1000);
@@ -1471,7 +1604,7 @@ function renderLayers() {
       </div>`;
     }
   }
-  if (view === "materials" && matZoom >= 0) {
+  if ((view === "materials" || view === "rv" || view === "rvResult") && matZoom >= 0) {
     const t = (MT.topics || [])[matZoom];
     if (t) {
       html += `<div class="zoomveil" role="dialog" aria-label="그림 크게 보기">
@@ -1589,7 +1722,7 @@ function doSubmit() {
   result.resolved = resolved;
   result.added = added;
   exam.done = true;
-  saveSession();
+  clearSession();
   view = "result"; rtab = items.some(x => !x.ok) ? "wrong" : "all";
   window.scrollTo(0, 0);
   render();
@@ -1656,6 +1789,11 @@ function reviewHTML() {
     <span class="review-score">최근 <b class="mono">${v.score}점</b> · 틀린 ${v.items.length}문항만 모았습니다</span>
   </div>
   <p class="hint">문항마다 <b>해설 보기</b>를 눌러 원리를 확인하고, 막히면 <b>AI한테 추가 설명 질문하기</b>로 복사해 물어보세요.</p>
+  <button class="rvgo small" type="button" data-act="round-review" data-round="${v.round}">
+    <span class="ic" aria-hidden="true">📖</span>
+    <span class="tx"><b>이 회차 틀린 것만 복습하기 (${v.items.length}문항)</b><span>보기를 고르면 학습실 핵심 정리 + 그림으로 이해하기가 바로 열립니다</span></span>
+    <span class="go" aria-hidden="true">›</span>
+  </button>
   ${v.items.map(it => qcHTML(it, "wrong")).join("")}
   <div class="result-actions">
     <button class="btn ghost" data-act="round-full" data-round="${v.round}">이 회차 전체 풀기</button>
@@ -1702,7 +1840,17 @@ function resultHTML() {
   </button>
   <p class="ask-note">틀린 문항 ${wrongItems.length}개가 오답 노트에 쌓였습니다. 버튼을 누르면 클립보드에 복사됩니다.</p>` : "";
 
+  const unansN = wrongItems.filter(x => x.my == null).length;
+  const rvCta = wrongItems.length
+    ? `<button class="rvgo" type="button" data-act="review-start">
+        <span class="ic" aria-hidden="true">📖</span>
+        <span class="tx"><b>틀린 문제만 복습하기 (${wrongItems.length}문항)</b><span>${unansN ? `오답 ${wrongItems.length - unansN} · 미응답 ${unansN} · ` : ""}틀린 것만 다시 풀며 학습실 핵심 정리 + 그림으로 이해하기로 바로 정리</span></span>
+        <span class="go" aria-hidden="true">›</span>
+      </button>`
+    : `<div class="rvnone" id="rvNone">만점! 복습할 오답이 없어요 🎉</div>`;
+
   return `${head}
+  ${rvCta}
   <section class="panel"><h3>과목별 정답률</h3>${subjBars}</section>
   ${tabs}${body}${ask}
   <div class="result-actions">
@@ -1714,14 +1862,255 @@ function resultHTML() {
   <p class="foot">합격 기준은 100점 만점에 평균 60점 이상이며, 과목별 40% 미만이면 과락입니다. 이 화면의 합격 표시는 총점 60점 기준입니다.</p>`;
 }
 
+/* ─────────────────────────  v1.0.7 복습 모드 (틀린 문제만 다시 풀기 + 학습실·그림 바로 보기)  ───────────────────────── */
+function sortQids(ids) {
+  return ids.map(id => BY_ID.get(id)).filter(Boolean)
+    .sort((a, b) => (a.round - b.round) || (a.no - b.no)).map(q => q.id);
+}
+function beginReview(round, ids, title) {
+  const qids = sortQids(ids);
+  if (!qids.length) { toast("복습할 오답이 없습니다"); return; }
+  const saved = readSavedReview();
+  if (saved && saved.round === round) {
+    rvPending = { round, ids: qids, title };
+    modal = {
+      title: "복습하던 기록이 있어요",
+      body: `<strong>${esc(title || (round ? round + "회" : "복습"))}</strong> 복습을 하다가 멈췄어요.<br><b>${saved.i + 1} / ${saved.ids.length}번</b> · 답변 ${(saved.ans || []).filter(a => a != null).length}개<br><br>이어서 복습할까요, 처음부터 다시 볼까요?`,
+      klass: "stacked",
+      actions: [
+        { label: "이어서 복습하기", act: "resume-review", primary: true },
+        { label: "처음부터 복습하기", act: "review-fresh" },
+        { label: "닫기", act: "close" }
+      ]
+    };
+    renderLayers(); return;
+  }
+  startReviewRun(round, qids, title);
+}
+function startReviewRun(round, ids, title) {
+  const qids = sortQids(ids);
+  if (!qids.length) { toast("복습할 오답이 없습니다"); return; }
+  rvPending = null; modal = null; matZoom = -1; studyReturn = null;
+  rve = { round, title: title || (round ? round + "회" : "복습"), ids: qids,
+          ans: new Array(qids.length).fill(null), i: 0, done: false, startedAt: Date.now() };
+  rvRes = null;
+  view = "rv"; sheetOpen = false;
+  saveReview();
+  window.scrollTo(0, 0);
+  render();
+}
+let _rvRx = null;
+function studyRules() {
+  if (!_rvRx) _rvRx = {
+    g: (SD.mapRules || []).map(r => [r[0], new RegExp(r[1]), r[2]]),
+    a: (SD.mapGlobal || []).map(r => [new RegExp(r[0]), r[1]])
+  };
+  return _rvRx;
+}
+const STUDY_BY_ID = {}, STUDY_QID = {};
+(SD.topics || []).forEach(t => { STUDY_BY_ID[t.id] = t; (t.q || []).forEach(id => { if (!STUDY_QID[id]) STUDY_QID[id] = t.id; }); });
+const SUBJ_G = { "용접공학": "공학", "용접재료": "재료", "용접설계시공": "설계", "용접검사": "검사", "용접자동화": "검사", "공업경영": "경영" };
+function studyForQuestion(q) {
+  if (!q) return null;
+  if (STUDY_QID[q.id]) return STUDY_BY_ID[STUDY_QID[q.id]] || null;
+  const g = SUBJ_G[q.subject] || "", label = q.topic || "", R = studyRules();
+  for (const r of R.g) { if (r[0] === g && r[1].test(label)) return STUDY_BY_ID[r[2]] || null; }
+  for (const r of R.a) { if (r[0].test(label)) return STUDY_BY_ID[r[1]] || null; }
+  return null;
+}
+function rvStudyHTML(q) {
+  const st = studyForQuestion(q);
+  if (!st) return "";
+  const mi = MAT_OF_TOPIC[st.id] != null ? MAT_OF_TOPIC[st.id] : null;
+  const mt = mi != null ? (MT.topics || [])[mi] : null;
+  const why = st.why || [];
+  const first = why[0] ? `<div class="rvwhy"><p>${why[0]}</p></div>` : "";
+  const more = why.slice(1).map(x => `<p>${x}</p>`).join("");
+  const pts = (st.pts || []).map(p => `<div class="pt"><span class="k">${esc(p[0])}</span><span class="v">${esc(p[1])}</span></div>`).join("");
+  const fbox = st.f ? `<div class="fbox"><span class="fk">꼭 외울 공식·기준</span>${esc(st.f)}${st.fx ? `<span class="fx">${esc(st.fx)}</span>` : ""}</div>` : "";
+  const traps = (st.traps || []).map(x => `<li>${x}</li>`).join("");
+  return `<section class="rvstudy" data-rvtopic="${esc(st.id)}" data-mat="${mi == null ? "" : mi}">
+    <div class="rvstudy-head">
+      <span class="rvstudy-k">📖 학습실 · ${esc(st.gl || "")}</span>
+      ${mt ? `<span class="rvstudy-fig-tag">🖼️ 그림으로 이해하기</span>` : ""}
+    </div>
+    <h3 class="rvstudy-t">${st.e || "📖"} ${esc(st.t)}</h3>
+    <div class="rvstudy-lead">${esc(st.lead || "")}</div>
+    ${mt ? `<button class="rvfig" type="button" data-act="rv-zoom" data-i="${mi}" aria-label="${esc(mt.title)} 그림 크게 보기">
+      <img src="${esc(mt.img)}" alt="${esc(mt.alt || mt.title)}">
+      <span class="zoomhint">🔍 눌러서 크게 보기</span>
+    </button>` : ""}
+    ${first}
+    ${why.length > 1 ? `<details class="rvmore"><summary>원리 더 보기 (${why.length - 1}개)</summary><div class="rvwhy">${more}</div></details>` : ""}
+    ${pts ? `<div class="rvpts">${pts}</div>` : ""}
+    ${fbox}
+    ${traps ? `<ul class="traps">${traps}</ul>` : ""}
+    <div class="rvdevlinks">
+      <button class="mat-more" type="button" data-act="rv-study" data-topic="${esc(st.id)}">📖 이 주제를 학습실에서 전체 보기 ›</button>
+      ${mt ? `<button class="mat-more" type="button" data-act="rv-mat" data-i="${mi}">🖼️ 그림 전체 보기 ›</button>` : ""}
+    </div>
+  </section>`;
+}
+function rvFeedbackHTML(q, my) {
+  const ok = my === q.ans;
+  const res = `<div class="solres ${ok ? "ok" : "ng"}">${ok ? "✅ 정답이에요" : `❌ 오답이에요 — 정답은 ${CIRC[q.ans - 1]}번`}</div>`;
+  const st = studyForQuestion(q);
+  const study = rvStudyHTML(q);
+  const expBody = q.exp ? esc(q.exp) : "이 문항은 아직 해설이 없습니다. 아래 버튼으로 AI에게 원리를 물어보세요.";
+  const expHtml = `<details class="rvexp" id="rvExp"${st ? "" : " open"}>
+    <summary>${st ? "원본 해설 보기" : "원본 해설 보기 (학습실 연결이 없는 문항이라 기출 해설을 바로 보여 드려요)"}</summary>
+    <div class="rvexp-body">
+      <div class="sol-exp">${expBody}</div>
+      <button class="aibtn" type="button" data-act="ask-ai" data-qid="${esc(q.id)}" data-my="${my == null ? "" : my}">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M15 5.5A2.5 2.5 0 0 0 12.5 3H5a2 2 0 0 0-2 2v7.5A2.5 2.5 0 0 0 5.5 15"/></svg>
+        <span class="albl">AI한테 추가 설명 질문하기 (복사)</span>
+      </button>
+    </div>
+  </details>`;
+  return `<div class="rvfb" id="rvFb">${res}${study || `<p class="rvnomatch">이 문항은 연결된 학습실 주제가 없어 기출 해설을 바로 보여 드려요.</p>`}${expHtml}</div>`;
+}
+function rvCardHTML(q, my) {
+  const revealed = my != null;
+  const opts = q.choices.map((c, k) => {
+    const sel = my === k + 1, isAns = k + 1 === q.ans;
+    const ans = revealed && isAns;
+    const wrongpick = revealed && sel && !isAns;
+    const badge = ans ? `<span class="ansmark" aria-hidden="true">${revealed && my === q.ans ? "정답이에요" : "정답"}</span>`
+      : (wrongpick ? `<span class="ngmark" aria-hidden="true">오답이에요</span>` : "");
+    return `<button class="opt${sel ? " sel" : ""}${ans ? " ans" : ""}${wrongpick ? " wrongpick" : ""}" data-act="rv-pick" data-idx="${k}" aria-pressed="${sel}">
+      <span class="bub">${CIRC[k]}</span>
+      ${c.t ? `<span class="opt-t">${esc(c.t)}</span>` : `<span class="imgwrap"><img src="${esc(c.img)}" alt="보기 ${CIRC[k]} 그림"></span>`}
+      ${c.t && c.img ? `<span class="imgwrap"><img src="${esc(c.img)}" alt=""></span>` : ""}
+      ${badge}
+    </button>`;
+  }).join("");
+  return `
+  <div class="qmeta">
+    <span class="chip">${esc(q.subject)}</span>
+    <span class="topic">${esc(q.topic)}${q.round ? ` · ${q.round}회 ${q.no}번` : ""}</span>
+    <span class="rvbadge" id="rvBadge">복습</span>
+  </div>
+  <p class="qtext"><span class="qn mono">${String(q.no).padStart(2, "0")}</span>${esc(q.q)}</p>
+  ${q.fig ? `<div class="qfig"><img src="${esc(q.fig)}" alt="문제 그림"></div>` : ""}
+  <div class="opts" id="rvOpts">${opts}</div>
+  ${revealed ? rvFeedbackHTML(q, my) : `<p class="rvwait">보기를 고르면 정오답과 함께 <b>학습실 핵심 정리 + 그림으로 이해하기</b>가 바로 열립니다. 기출 원본 해설은 맨 아래에 접힌 채로 있어요.</p>`}`;
+}
+function rvHTML() {
+  if (!rve) return homeHTML();
+  const q = BY_ID.get(rve.ids[rve.i]);
+  const n = rve.ids.length, my = rve.ans[rve.i];
+  const answered = rve.ans.filter(a => a != null).length;
+  const last = rve.i >= n - 1;
+  return `
+  <div class="exam-top">
+    <button class="iconbtn" data-act="rv-exit" aria-label="복습 나가기">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+    <div class="exam-title"><b>${esc(rve.title)} · 틀린 문제 복습</b><span>보기를 고르면 학습실 정리와 그림이 바로 열려요 · 자동 저장됨</span></div>
+    <span class="rvflag">복습</span>
+  </div>
+  <div class="exam-status">
+    <span class="pageno mono"><b>${rve.i + 1}</b> / ${n}</span>
+    <span class="rvbadge">복습</span>
+    <span class="count mono" id="rvAnswered" style="margin-left:auto">답변 ${answered} / ${n}</span>
+  </div>
+  <div class="progline"><i style="width:${Math.round((rve.i + 1) / n * 100)}%"></i></div>
+  <div id="rvArea">${rvCardHTML(q, my)}</div>
+  <div class="bottombar"><div class="wrap">
+    <button class="btn ghost" data-act="rv-prev" ${rve.i === 0 ? "disabled" : ""}>이전</button>
+    ${last ? `<button class="btn primary" data-act="rv-finish">복습 완료</button>` : `<button class="btn primary" data-act="rv-next">다음</button>`}
+  </div></div>
+  <div style="height:6px"></div>`;
+}
+function rvResultHTML() {
+  const r = rvRes;
+  if (!r) return homeHTML();
+  const wrong = r.items.filter(x => !x.ok);
+  const pct = r.total ? Math.round(r.ok / r.total * 100) : 0;
+  const title = r.round ? `${r.round}회 복습` : (r.title || "복습");
+  return `
+  <div class="topbar">
+    <button class="back" data-act="home" aria-label="홈으로">‹</button>
+    <h2>📖 복습 결과</h2>
+    <span class="count mono">${esc(title)}</span>
+  </div>
+  <section class="rvresult">
+    <div class="rvr-head"><span class="rvbadge">복습 완료</span><span>${esc(title)} · 틀린 문제만 다시 풀기</span></div>
+    <div class="rvr-score"><b class="mono">${r.ok}</b><span>/ ${r.total}문항 맞춤</span></div>
+    <p class="rvr-sub">처음 틀렸던 <b>${r.total}문항</b> 중 이번에 <b>${r.ok}문항</b>을 맞혔어요. ${wrong.length ? `아직 틀린 문항은 <b>${wrong.length}문항</b>입니다.` : "전부 맞혔습니다! 🎉"}</p>
+    <div class="scbar"><i style="width:${pct}%"></i></div>
+  </section>
+  ${wrong.length
+    ? `<p class="hint" style="margin-top:12px">‘남은 오답만 다시 복습’을 누르면 아직 틀린 ${wrong.length}문항만 다시 풀 수 있어요. 원래 회차의 시험 기록과 점수는 그대로 보존됩니다.</p>`
+    : `<div class="perfect" style="margin-top:12px"><b>복습 완료 — 모두 맞혔습니다!</b><span>처음 틀렸던 ${r.total}문항을 전부 정리했습니다.</span></div>`}
+  <div class="result-actions">
+    <button class="btn ghost" type="button" data-act="home">홈으로</button>
+    ${wrong.length ? `<button class="btn primary" type="button" data-act="rv-again">남은 오답만 다시 복습 (${wrong.length})</button>`
+      : (r.round ? `<button class="btn primary" type="button" data-act="back-rounds">회차 목록으로</button>` : "")}
+  </div>`;
+}
+function rvPick(k) {
+  if (!rve || rve.done) return;
+  rve.ans[rve.i] = k + 1;
+  saveReview();
+  const area = document.getElementById("rvArea");
+  if (area) area.innerHTML = rvCardHTML(BY_ID.get(rve.ids[rve.i]), rve.ans[rve.i]);
+  const cnt = document.getElementById("rvAnswered");
+  if (cnt) cnt.textContent = `답변 ${rve.ans.filter(a => a != null).length} / ${rve.ids.length}`;
+}
+function rvGo(i) {
+  if (!rve || i < 0 || i >= rve.ids.length) return;
+  rve.i = i;
+  saveReview();
+  render();
+  window.scrollTo(0, 0);
+}
+function rvFinish() {
+  if (!rve) return;
+  const items = rve.ids.map((id, i) => { const q = BY_ID.get(id); const my = rve.ans[i]; return { q, my, ok: my === q.ans }; });
+  const ok = items.filter(x => x.ok).length;
+  rvRes = { round: rve.round, title: rve.title, total: items.length, ok, wrongIds: items.filter(x => !x.ok).map(x => x.q.id), items };
+  rve.done = true;
+  clearReview();
+  modal = null; matZoom = -1;
+  view = "rvResult";
+  window.scrollTo(0, 0);
+  render();
+}
+function resumeBannersHTML() {
+  const se = readSavedExam();
+  const sr = readSavedReview();
+  let h = "";
+  if (se) {
+    const n = se.ids.length, a = savedAnswered(se);
+    const title = se.mode === "round" ? `${se.round}회` : (se.title || "모의고사");
+    h += `<div class="resume-card" id="resumeExam">
+      <div class="rc-top"><span class="rc-tag">⏸ 진행 중</span><span class="rc-title">${esc(title)} 진행 중</span></div>
+      <div class="rc-sub"><b>${se.i + 1} / ${n}번</b> (답변 ${a}개) · 남은 시간 <b class="mono">${fmtClock(se.left)}</b><br>답안과 타이머가 자동 저장돼 있어요. 멈췄던 자리에서 그대로 이어 풀 수 있습니다.</div>
+      <div class="rc-btns"><button class="btn primary" type="button" data-act="resume-exam">이어서 풀기</button><button class="btn ghost" type="button" data-act="discard-exam">버리기(처음부터)</button></div>
+    </div>`;
+  }
+  if (sr) {
+    const n = sr.ids.length, a = (sr.ans || []).filter(x => x != null).length;
+    h += `<div class="resume-card rv" id="resumeReview">
+      <div class="rc-top"><span class="rc-tag">📖 복습 진행 중</span><span class="rc-title">${esc(sr.title || "복습")} 틀린 문제 복습</span></div>
+      <div class="rc-sub"><b>${sr.i + 1} / ${n}번</b> (답변 ${a}개) · 남은 ${n - a}문항</div>
+      <div class="rc-btns"><button class="btn primary" type="button" data-act="resume-review">이어서 복습하기</button><button class="btn ghost" type="button" data-act="discard-review">버리기(처음부터)</button></div>
+    </div>`;
+  }
+  return h;
+}
+
 /* ─────────────────────────  ROUTER  ───────────────────────── */
 function render() {
-  app.classList.toggle("no-bottom", view !== "exam");
+  app.classList.toggle("no-bottom", view !== "exam" && view !== "rv");
   if (view === "home") app.innerHTML = homeHTML();
   else if (view === "rounds") app.innerHTML = roundsHTML();
   else if (view === "exam") { app.innerHTML = examHTML(); updateClock(); }
   else if (view === "result") app.innerHTML = resultHTML();
   else if (view === "review") app.innerHTML = reviewHTML();
+  else if (view === "rv") app.innerHTML = rvHTML();
+  else if (view === "rvResult") app.innerHTML = rvResultHTML();
   else if (view === "study") app.innerHTML = studyHTML();
   else if (view === "studyDetail") app.innerHTML = studyDetailHTML();
   else if (view === "materials") app.innerHTML = materialsHTML();
@@ -1853,8 +2242,55 @@ function act(a, el) {
       if (view === "result") clearSession();
       view = "home"; clearInterval(timerId); render(); break;
     case "open-rounds": view = "rounds"; render(); break;
+    case "resume-exam": modal = null; if (!resumeExam()) { toast("이어서 풀 기록을 찾지 못했습니다"); render(); } break;
+    case "discard-exam":
+      modal = { title: "진행 중인 시험을 버릴까요?", body: "저장된 답안과 남은 시간이 지워지고, 그 회차를 처음부터 다시 풀게 됩니다.", actions: [{ label: "취소", act: "close" }, { label: "버리기", act: "discard-exam-yes", primary: true }] };
+      renderLayers(); break;
+    case "discard-exam-yes": clearSession(); exam = null; modal = null; clearInterval(timerId); toast("진행 중이던 시험을 버렸습니다"); view = "home"; render(); break;
+    case "resume-review": modal = null; if (!resumeReview()) { toast("이어서 복습할 기록을 찾지 못했습니다"); render(); } break;
+    case "discard-review":
+      modal = { title: "복습 진행을 버릴까요?", body: "저장된 복습 진행이 지워지고, 복습을 처음부터 다시 시작합니다.", actions: [{ label: "취소", act: "close" }, { label: "버리기", act: "discard-review-yes", primary: true }] };
+      renderLayers(); break;
+    case "discard-review-yes": clearReview(); rve = null; modal = null; toast("복습 진행을 버렸습니다"); view = "home"; render(); break;
+    case "review-start": {
+      if (!result) break;
+      const ids = result.items.filter(x => !x.ok).map(x => x.q.id);
+      beginReview(result.mode === "round" ? result.round : null, ids, result.mode === "round" ? `${result.round}회` : result.title);
+      break;
+    }
+    case "round-review": {
+      const rn = Number(el.dataset.round);
+      const rec = roundRec(rn), wids = recWrongIds(rec);
+      closeModal();
+      if (wids && wids.length) beginReview(rn, wids, `${rn}회`); else askRound(rn);
+      break;
+    }
+    case "review-fresh": {
+      const pp = rvPending; modal = null; rvPending = null;
+      if (pp) startReviewRun(pp.round, pp.ids, pp.title);
+      break;
+    }
+    case "rv-pick": rvPick(Number(el.dataset.idx)); break;
+    case "rv-prev": if (rve) rvGo(rve.i - 1); break;
+    case "rv-next": if (rve) rvGo(rve.i + 1); break;
+    case "rv-finish": rvFinish(); break;
+    case "rv-exit": saveReview(); view = "home"; render(); break;
+    case "rv-again": if (rvRes && rvRes.wrongIds.length) startReviewRun(rvRes.round, rvRes.wrongIds, rvRes.title); break;
+    case "rv-zoom": matZoom = Number(el.dataset.i); renderLayers(); break;
+    case "rv-study": studyReturn = "rv"; studyId = el.dataset.topic; view = "studyDetail"; window.scrollTo(0, 0); render(); break;
+    case "rv-study-back": studyReturn = null; view = "rv"; window.scrollTo(0, 0); render(); break;
+    case "rv-mat": {
+      const mi = Number(el.dataset.i); const mt = (MT.topics || [])[mi];
+      if (!mt) break;
+      matTab = "cards"; matReturn = "rv"; matZoom = -1; matFilter = mt.g || "all"; view = "materials"; render();
+      setTimeout(() => { const c = document.getElementById("mat-" + mi); if (c) c.scrollIntoView({ block: "start" }); }, 30);
+      break;
+    }
     case "study-open": view = "study"; window.scrollTo(0, 0); render(); break;
-    case "study-list": view = "study"; window.scrollTo(0, 0); render(); break;
+    case "study-list": {
+      if (studyReturn === "rv") { studyReturn = null; view = "rv"; window.scrollTo(0, 0); render(); break; }
+      view = "study"; window.scrollTo(0, 0); render(); break;
+    }
     case "study-filter": studyFilter = el.dataset.g || "all"; render(); break;
     case "study-topic": {
       const t = studyTopic(el.dataset.topic);
@@ -2073,16 +2509,17 @@ window.cbtBack = function () {
   if (exam && exam.paused) { exam.paused = false; saveSession(); renderLayers(); return true; }
   if (view === "exam") { askLeave(); return true; }
   if (view === "result") { clearSession(); view = "home"; clearInterval(timerId); render(); return true; }
+  if (view === "rv") { saveReview(); view = "home"; clearInterval(timerId); render(); return true; }
+  if (view === "rvResult") { view = "home"; clearInterval(timerId); render(); return true; }
   if (view === "review") { view = "rounds"; render(); return true; }
   if (view === "materials") { view = matReturn || "home"; render(); return true; }
-  if (view === "studyDetail") { view = "study"; render(); return true; }
+  if (view === "studyDetail") { view = studyReturn === "rv" ? "rv" : "study"; studyReturn = null; render(); return true; }
   if (view === "study") { view = "home"; render(); return true; }
   if (view === "rounds") { view = "home"; render(); return true; }
   return false;
 };
 
-restoreSession();   // a reload (mini-app state change, app resume) keeps the exam or the result
-render();
+render();   // 진행 중이던 시험·복습은 홈 상단의 [이어서 풀기] 배너로 이어서 복원한다
 </script>
 </body>
 </html>
