@@ -11,9 +11,9 @@
 | 저장소 | `bks1029-ops/welding-cbt` (public, `main` → GitHub Pages) |
 | 앱 이름 | **용접기능장 CBT** |
 | 패키지(applicationId) | `com.bks892.weldingcbt` |
-| 버전 | versionCode `6` · versionName `1.0.5` |
+| 버전 | versionCode `7` · versionName `1.0.6` |
 | SDK | minSdk 24 · targetSdk 36 · compileSdk 36 |
-| APK | `downloads/welding-cbt-v1.0.5.apk` (6.81MB · SHA-256 `cd176672e9354ae6a33c488216ebb1b9af9a54c69d04e2f4b5c7686fb21f982b`) |
+| APK | `downloads/welding-cbt-v1.0.6.apk` (8.31MB · SHA-256 `c4a4cbd922e87aea3477103b037dca3cbe93ce97d4438f68e185572e21b717eb`) |
 | 진입 화면 | `https://appassets.androidplatform.net/assets/www/index.html` (WebViewAssetLoader) |
 
 ## 파일
@@ -23,12 +23,14 @@
 | `index.html` | 화면 전체(HTML+CSS+JS 한 파일). `data.js`·`study.js`를 `<script>`로 읽는다 |
 | `data.js` | `questions.json` + 그림 137장(base64) — `pack.py`가 만든다 |
 | `study.js` | 학습실 30주제 원고(원리·함정·기출 ID·빈도) — `tools/build_study.py`가 `questions.json`과 대조해 만든다 |
-| `materials.js` | 그림으로 이해하기 · 용접재료 — 도해 5주제 요약 + 함정 OX 퀴즈 24문제(정답·해설) |
-| `assets/materials/*.png` | 개념 도해 5장(뮤즈·제미나이 2027-01-01 원문, 256색 최적화 PNG · 2778px) |
+| `materials.js` | 그림으로 이해하기 · 전 30토픽 — 도해 29장 요약 + 함정 OX 퀴즈 96문제(정답·해설). `tools/build_materials.py`가 ai-collab-hub 정리본 MD에서 만든다 |
+| `assets/materials/*.png` | 개념 도해 29장 — 기존 용접재료 5장(2778px) + 신규 24장(2000px · 256색 팔레트 PNG) |
 | `tools/study_topics.py` | 학습실 30주제 원고(편집용) |
 | `tools/build_study.py` | 원고 검증(문항 ID·빈도) → `study.js` 생성 |
 | `tools/verify-study.py` | 학습실 검증 — 홈 진입·필터·상세·기출 정답·이해 완료·뒤로가기·콘솔·가로 넘침 (`--live` 가능) |
 | `tools/verify-v105.py` | v1.0.5 검증 — 그림 5주제·OX 24·문제 풀이 중 정답·해설·오타 수정·기존 흐름 회귀 (`--live` 가능) |
+| `tools/build_materials.py` | 그림으로 이해하기 데이터 생성 — ai-collab-hub 정리본 MD 3개 → `materials.js`(30토픽·OX 96) + 도해 SVG 24장 → PNG 렌더(`--render`) |
+| `tools/verify-v106.py` | v1.0.6 검증 — 30토픽 29장 로드·챕터 필터·학습실 30주제 바로가기·OX 96문제·즉시 정오답 피드백(기본 ON)·오답 노트·회귀 (`--live` 가능) |
 | `questions.json` | 문항 원본(편집용). 회차를 추가하면 `pack.py`로 `data.js` 재생성 |
 | `pack.py` | `questions.json` → `data.js` (그림 인라인) |
 | `download.html` | 설치 안내 페이지(APK 내려받기·아이폰 웹 안내) |
@@ -45,6 +47,13 @@
 
 ## 웹/앱 공통 동작
 
+* **🖼️ 그림으로 이해하기 · 전 30토픽(v1.0.6)**: 홈의 그림 카드·학습실 목록 배너·**학습실 모든 30개 주제 상세의 [이 주제를 그림으로 보기]** 한 번으로 해당 주제 도해 카드로 바로 이동한다.
+  도해 29장(30주제): 용접공학 11 · 용접재료 6(도해 5, 기존 v1.0.5) · 용접설계시공 5 · 검사·자동화 3 · 공업경영 4.
+  챕터 필터 **전체/공학/재료/설계/검사/경영**, 그림 이동 칩, 그림을 누르면 크게 보기(1900px 가로 스크롤).
+  두 번째 탭 **함정 OX 96문제**(기존 용접재료 24 + 신규 72)는 O·X를 누르면 바로 정오답과 한 줄 해설, 챕터별 점수 `맞힘 X / N`·`오답만 다시 풀기`·`이 챕터 초기화`. 원문은 `projects/ai-collab-hub/welding/2027-01-01-*-explainer.md`.
+* **⚡ 보기 선택 즉시 정오답 피드백 — 기본값 ON(v1.0.6)**: 시험(회차·랜덤·오답만 보기·오답 노트)에서 보기를 고르면 즉시 피드백한다.
+  틀리면 선택한 보기에 **빨간 테두리 + `오답이에요` 배지**, 실제 정답은 초록 강조(`정답`), 해설 자동 펼침·`❌ 오답이에요 — 정답은 ③번` 안내. 맞으면 **초록 `정답이에요` 배지**와 해설 펼침.
+  화면 아래 **선택하면 바로 정답·해설** 토글이 기본 ON이며, 사용자가 끈 경우 `cbt_exam_auto`에 저장되어 실전처럼 가려서 푼다.
 * **🖼️ 그림으로 이해하기 · 용접재료(v1.0.5)**: 홈의 그림 카드(또는 학습실 목록 배너·용접재료 6개 주제 상세의 [이 주제를 그림으로 보기])로 들어간다.
   도해 5주제(철의 변태점 · 열처리 4형제 · 스테인리스 예민화 · 알루미늄과 주철 · 비철 이름표)를 그림 + 핵심 정리 카드로 읽고,
   그림을 누르면 크게(1900px, 가로 스크롤) 볼 수 있다. 두 번째 탭 **함정 OX 24문제**는 O·X를 누르면 바로 정오답과 한 줄 해설이 나오고,

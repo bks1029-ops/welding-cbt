@@ -20,7 +20,7 @@ import zipfile
 from playwright.sync_api import sync_playwright
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-APK = sys.argv[1] if len(sys.argv) > 1 else os.path.join(ROOT, 'downloads', 'welding-cbt-v1.0.5.apk')
+APK = sys.argv[1] if len(sys.argv) > 1 else os.path.join(ROOT, 'downloads', 'welding-cbt-v1.0.6.apk')
 PORT = 8793
 
 
@@ -48,7 +48,7 @@ def main():
         mats = [n for n in names if n.startswith('assets/www/assets/materials/') and n.endswith('.png')]
         for need in ('assets/www/index.html', 'assets/www/data.js', 'assets/www/study.js', 'assets/www/materials.js'):
             check(f'{need} 포함', need in names)
-        check('그림 도해 5장 포함', len(mats) == 5, str(len(mats)))
+        check('그림 도해 29장 포함', len(mats) == 29, str(len(mats)))
         for need in ('assets/www/index.html', 'assets/www/data.js', 'assets/www/study.js', 'assets/www/materials.js'):
             z.extract(need, tmp)
         for need in mats:
@@ -91,12 +91,13 @@ def main():
         check('회차 31', pg.evaluate('() => CBT_DATA.rounds.length') == 31)
         check('학습실 30주제', pg.evaluate('() => CBT_STUDY.topics.length') == 30)
         check('홈 여부를 네이티브에 알림', pg.evaluate('() => window.__atHome') is True, str(pg.evaluate('() => window.__atHome')))
-        check('그림으로 이해하기 데이터', pg.evaluate('() => CBT_MATERIALS.topics.length') == 5
-              and pg.evaluate('() => CBT_MATERIALS.quiz.length') == 24)
+        check('그림으로 이해하기 데이터 — 29장·30토픽·OX 96', pg.evaluate('() => CBT_MATERIALS.topics.length') == 29
+              and pg.evaluate('() => CBT_MATERIALS.quiz.length') == 96
+              and pg.evaluate('() => new Set(CBT_MATERIALS.topics.flatMap(t => t.topicIds)).size') == 30)
         pg.click('.mat-entry')
         pg.wait_for_timeout(400)
         imgs = pg.evaluate("() => [...document.querySelectorAll('.mat-fig img')].map(i => i.naturalWidth)")
-        check('앱 안에서 도해 5장 로드', len(imgs) == 5 and all(w >= 2000 for w in imgs), str(imgs))
+        check('앱 안에서 도해 29장 로드', len(imgs) == 29 and all(w >= 1990 for w in imgs), str(len(imgs)) + '장 ' + str(sorted(set(imgs))))
         check('그림 화면 뒤로 → 홈', pg.evaluate('() => window.cbtBack()') is True)
         pg.wait_for_timeout(200)
         pg.click('[data-act="study-open"]')

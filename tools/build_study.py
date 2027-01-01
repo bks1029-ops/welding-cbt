@@ -64,8 +64,8 @@ def main():
         sys.exit(1)
 
     payload = {
-        "version": "1.0.4",
-        "built": "2026-12-07",
+        "version": "1.0.6",
+        "built": "2027-01-01",
         "recentRounds": recent_rounds,
         "groups": [["all", "전체"]] + [[g, GROUP_LABEL[g]] for g in GROUPS],
         "topics": out,

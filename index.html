@@ -653,6 +653,17 @@ img{max-width:100%;height:auto}
 .opt.ans{border-color:var(--ok);background:var(--ok-soft)}
 .opt.ans .bub{background:var(--ok);border-color:var(--ok);color:#fff;font-weight:700}
 .opt.ans .ansmark{display:inline-block}
+.opt.wrongpick{border-color:var(--bad);background:var(--bad-soft);box-shadow:0 0 0 1.5px color-mix(in srgb,var(--bad) 55%,transparent)}
+.opt.wrongpick .bub{background:var(--bad);border-color:var(--bad);color:#fff;font-weight:700}
+.opt .ngmark{display:none;margin-left:auto;flex:0 0 auto;font-size:10.5px;font-weight:800;border-radius:6px;padding:2px 6px;background:var(--bad);color:#fff;align-self:flex-start;margin-top:2px;white-space:nowrap}
+.opt.wrongpick .ngmark{display:inline-block}
+.solres{display:flex;align-items:center;gap:6px;font-size:13.5px;font-weight:800;border-radius:9px;padding:8px 10px;margin-bottom:9px}
+.solres.ok{color:var(--ok);background:var(--ok-soft)}
+.solres.ng{color:var(--bad);background:var(--bad-soft)}
+.ox-tag{font-size:10.5px;font-weight:700;color:var(--muted);margin-left:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.matfilter{margin-top:0}
+.matfilter button b{font-size:10.5px;font-weight:800;opacity:.75;margin-left:4px}
+.mat-empty{padding:22px 8px;text-align:center;font-size:12.5px;color:var(--muted)}
 </style>
 </head>
 <body>
@@ -672,7 +683,7 @@ const SD = window.CBT_STUDY || { topics: [], groups: [["all", "전체"]] };
 const ALL = D.questions;
 const BY_ID = new Map(ALL.map(q => [q.id, q]));
 const SUBJECTS = D.meta.subjects;
-const K = { hist: "cbt_history", wrong: "cbt_wrong_ids", last: "cbt_last_wrong", study: "cbt_study_done" };
+const K = { hist: "cbt_history", wrong: "cbt_wrong_ids", last: "cbt_last_wrong", study: "cbt_study_done", auto: "cbt_exam_auto" };
 const CIRC = ["①", "②", "③", "④"];
 
 function read(k, fb) { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : fb; } catch (e) { return fb; } }
@@ -698,7 +709,7 @@ let sheetOpen = false;
 let modal = null;       // {title, body, klass, actions:[{label,act,primary,round}]}
 let review = null;      // {round, title, score, items:[{q,my,ok}]}  회차 오답만 보기
 let examExpShown = false;  // 현재 문항의 정답·해설 펼침 — 문제를 넘기면 다시 접힘
-let examAuto = false;      // 선택 즉시 정답·해설 보기
+let examAuto = read(K.auto, true) !== false;  // 선택 즉시 정답·해설 보기 — 기본값 ON (사용자가 명시적으로 끈 경우만 OFF)
 
 /* ── 학습실 상태 (화면 전환용, 저장하지 않음) ── */
 let studyFilter = "all";   // all | 공학 | 재료 | 설계 | 검사 | 경영
@@ -706,14 +717,19 @@ let studyId = null;        // 열린 주제 id
 const studyPicked = {};    // qid -> 고른 보기 index(0~3)
 const studyShown = {};     // qid -> 해설만 펼침
 
-/* ── 그림으로 이해하기(용접재료) 상태 ── */
+/* ── 그림으로 이해하기(전 30토픽) 상태 ── */
 const MT = window.CBT_MATERIALS || { topics: [], quiz: [] };
+const MCH = MT.chapters || [["all", "전체"]];
 const MAT_OF_TOPIC = {};
 (MT.topics || []).forEach((t, i) => (t.topicIds || []).forEach(id => { MAT_OF_TOPIC[id] = i; }));
 let matTab = "cards";      // cards | quiz
+let matFilter = "all";     // all | 공학 | 재료 | 설계 | 검사 | 경영
 let matReturn = "home";    // home | study | studyDetail
 let matZoom = -1;          // 크게 보는 그림 index
 let oxAns = {};            // OX 문제 번호 -> 고른 답 "O" | "X"
+function matCards(g) { return (MT.topics || []).map((t, i) => [t, i]).filter(x => g === "all" || x[0].g === g); }
+function matQuiz(g) { return (MT.quiz || []).filter(q => g === "all" || (q.g || "재료") === g); }
+function matTopicCount(g) { return matCards(g).reduce((n, x) => n + (x[0].topicIds || []).length, 0); }
 
 /* ── in-progress exam survives a reload (per device only) ── */
 const SK = "cbt_session";
@@ -1017,15 +1033,16 @@ function askStudyAI(t, el) {
 }
 
 
-/* ─────────────────────────  그림으로 이해하기 · 용접재료  ───────────────────────── */
+/* ─────────────────────────  그림으로 이해하기 · 전 30토픽  ───────────────────────── */
 function matCardHTML() {
   if (!MT.topics || !MT.topics.length) return "";
+  const gl = MCH.filter(g => g[0] !== "all").map(g => `${g[1]} ${matTopicCount(g[0])}`).join(" · ");
   return `<button class="mat-entry" data-act="mat-open" data-from="home">
     <span class="ic">🖼️</span>
     <span class="body">
-      <span class="t">그림으로 이해하기 <span class="tag">용접재료</span></span>
-      <span class="s">그림 ${MT.topics.length}장으로 잡는 원리 · 함정 OX 퀴즈 ${(MT.quiz || []).length}문제</span>
-      <span class="cnt mono">변태점 · 열처리 4형제 · 예민화 · 알루미늄·주철 · 비철</span>
+      <span class="t">그림으로 이해하기 <span class="tag">전 30토픽</span></span>
+      <span class="s">그림 ${MT.topics.length}장 · 30개 주제 원리 정리 · 함정 OX 퀴즈 ${(MT.quiz || []).length}문제</span>
+      <span class="cnt mono">${gl}</span>
     </span>
     <span class="go">›</span>
   </button>`;
@@ -1036,8 +1053,8 @@ function matBannerHTML() {
   return `<button class="mat-banner" data-act="mat-open" data-from="study">
     <span class="ic">🖼️</span>
     <span style="flex:1 1 auto;min-width:0">
-      <span class="t">그림으로 이해하기 · 용접재료</span>
-      <span class="s">그림 ${MT.topics.length}장 + 함정 OX 퀴즈 ${(MT.quiz || []).length}문제 — 용접재료 주제를 그림으로 먼저 잡기</span>
+      <span class="t">그림으로 이해하기 · 전 30토픽</span>
+      <span class="s">그림 ${MT.topics.length}장 + 함정 OX 퀴즈 ${(MT.quiz || []).length}문제 — 이해가 안 되면 그림으로 먼저 보기</span>
     </span>
     <span class="go">›</span>
   </button>`;
@@ -1051,8 +1068,8 @@ function matCardBody(t, i) {
   const lines = (t.lines || []).map(x => `<li>${x}</li>`).join("");
   const tk = (t.topicIds || []).map(studyTopic).find(Boolean);
   const more = tk ? `<button class="mat-more" type="button" data-act="mat-topic" data-topic="${esc(tk.id)}">📖 학습실 ‘${esc(tk.t)}’ 주제로 이어 보기 ›</button>` : "";
-  return `<article class="mat-card" id="mat-${i}" data-mat="${i}">
-    <div class="mat-top"><span class="mat-no mono">${String(t.no).padStart(2, "0")}</span><span class="mat-tag">용접재료 · 그림으로 이해하기</span></div>
+  return `<article class="mat-card" id="mat-${i}" data-mat="${i}" data-g="${esc(t.g || "")}">
+    <div class="mat-top"><span class="mat-no mono">${String(t.no).padStart(2, "0")}</span><span class="mat-tag">${esc(t.gl || "용접재료")} · 그림으로 이해하기</span></div>
     <h3 class="mat-title">${esc(t.title)}</h3>
     <button class="mat-fig" type="button" data-act="mat-zoom" data-i="${i}" aria-label="${esc(t.title)} 그림 크게 보기">
       <img src="${esc(t.img)}" alt="${esc(t.alt || t.title)}">
@@ -1064,8 +1081,8 @@ function matCardBody(t, i) {
   </article>`;
 }
 
-function oxScore() {
-  const list = MT.quiz || [];
+function oxScore(list) {
+  list = list || matQuiz(matFilter);
   let ok = 0, done = 0;
   list.forEach(x => { const v = oxAns[x.n]; if (v != null) { done++; if (v === x.a) ok++; } });
   return { ok, done, wrong: done - ok, total: list.length };
@@ -1078,13 +1095,14 @@ function oxHeadHTML() {
     : s.done < s.total ? `풀이 ${s.done} / ${s.total}문제 · 틀림 ${s.wrong}문제`
     : s.wrong === 0 ? `${s.total}문제 모두 맞혔습니다! 🎉`
     : `${s.total}문제 중 ${s.ok}문제 맞힘 · 틀린 ${s.wrong}문제만 다시 풀어 보세요.`;
+  const resetLabel = matFilter === "all" ? "전체 초기화" : "이 챕터 초기화";
   return `<div class="oxhead" id="oxHead">
-    <div class="oxscore"><span class="k">함정 OX 퀴즈</span><span class="v mono">맞힘 <b>${s.ok}</b> / ${s.total}</span></div>
+    <div class="oxscore"><span class="k">함정 OX 퀴즈${matFilter === "all" ? "" : " · " + esc(matFilter)}</span><span class="v mono">맞힘 <b>${s.ok}</b> / ${s.total}</span></div>
     <div class="oxsub">${sub}</div>
     <div class="oxbar"><i style="width:${pct}%"></i></div>
     <div class="oxacts">
       <button class="btn ghost" type="button" data-act="ox-retry" ${s.wrong ? "" : "disabled"}>오답만 다시 풀기${s.wrong ? ` (${s.wrong})` : ""}</button>
-      <button class="btn ghost" type="button" data-act="ox-reset" ${s.done ? "" : "disabled"}>전체 초기화</button>
+      <button class="btn ghost" type="button" data-act="ox-reset" ${s.done ? "" : "disabled"}>${resetLabel}</button>
     </div>
   </div>`;
 }
@@ -1101,8 +1119,9 @@ function oxCardHTML(n) {
     }
     return `<button class="${c}" type="button" data-act="ox-pick" data-n="${n}" data-v="${val}" aria-pressed="${v === val}"${done ? " disabled" : ""}>${label}</button>`;
   };
-  return `<div class="oxq${done ? (right ? " right" : " wrong") : ""}" data-ox="${n}">
-    <div class="ox-top"><span class="ox-num mono">Q${n}</span>${done ? `<span class="ox-res ${right ? "ok" : "ng"}">${right ? "정답" : "오답"}</span>` : ""}</div>
+  const tag = x.gl ? `<span class="ox-tag">${esc(x.gl)}${x.key ? " · " + esc(x.key) : ""}</span>` : "";
+  return `<div class="oxq${done ? (right ? " right" : " wrong") : ""}" data-ox="${n}" data-g="${esc(x.g || "재료")}">
+    <div class="ox-top"><span class="ox-num mono">Q${n}</span>${tag}${done ? `<span class="ox-res ${right ? "ok" : "ng"}">${right ? "정답" : "오답"}</span>` : ""}</div>
     <p class="ox-q">${esc(x.q)}</p>
     <div class="ox-btns">${btn("O", "O")}${btn("X", "X")}</div>
     ${done ? `<div class="ox-fb"><span class="r ${right ? "ok" : "ng"}">${right ? "✅ 맞았어요!" : "❌ 아쉬워요!"}</span> · <b>정답 ${x.a}</b> — ${esc(x.w)}</div>` : ""}
@@ -1126,26 +1145,33 @@ function oxRefresh(n) {
 
 function materialsHTML() {
   if (!MT.topics || !MT.topics.length) return `<div class="topbar"><button class="back" data-act="mat-back" aria-label="뒤로">‹</button><h2>🖼️ 그림으로 이해하기</h2></div><p class="hint">그림 자료를 읽지 못했습니다.</p>`;
-  const quizN = (MT.quiz || []).length;
+  const quizAll = (MT.quiz || []).length;
   const tabs = `<div class="tabs mat-tabs">
     <button class="tab${matTab === "cards" ? " on" : ""}" type="button" data-act="mat-tab" data-tab="cards">🖼️ 그림 정리 <span class="tcount mono">${MT.topics.length}</span></button>
-    <button class="tab${matTab === "quiz" ? " on" : ""}" type="button" data-act="mat-tab" data-tab="quiz">⭕ 함정 OX <span class="tcount mono">${quizN}</span></button>
+    <button class="tab${matTab === "quiz" ? " on" : ""}" type="button" data-act="mat-tab" data-tab="quiz">⭕ 함정 OX <span class="tcount mono">${quizAll}</span></button>
   </div>`;
+  const filt = `<div class="sfilter matfilter">${MCH.map(g => {
+    const n = matTab === "quiz" ? matQuiz(g[0]).length : matTopicCount(g[0]);
+    return `<button class="${matFilter === g[0] ? "on" : ""}" type="button" data-act="mat-filter" data-g="${esc(g[0])}">${esc(g[1])}<b class="mono">${n}</b></button>`;
+  }).join("")}</div>`;
   let inner = "";
   if (matTab === "quiz") {
-    inner = oxHeadHTML() + `<div class="oxlist">${(MT.quiz || []).map(q => oxCardHTML(q.n)).join("")}</div>`;
+    const list = matQuiz(matFilter);
+    inner = oxHeadHTML() + (list.length ? `<div class="oxlist">${list.map(q => oxCardHTML(q.n)).join("")}</div>` : `<p class="mat-empty">이 챕터에는 OX 문제가 없습니다.</p>`);
   } else {
-    const chips = MT.topics.map((t, i) => `<button type="button" data-act="mat-jump" data-i="${i}"><b class="mono">${String(t.no).padStart(2, "0")}</b>${esc(t.key || t.title)}</button>`).join("");
-    inner = `<div class="mat-chips">${chips}</div>${MT.topics.map(matCardBody).join("")}<p class="mat-note">${esc(MT.credit || "")}</p>`;
+    const cards = matCards(matFilter);
+    const chips = cards.map(([t, i]) => `<button type="button" data-act="mat-jump" data-i="${i}"><b class="mono">${String(t.no).padStart(2, "0")}</b>${esc(t.key || t.title)}</button>`).join("");
+    inner = `<div class="mat-chips">${chips}</div>${cards.map(([t, i]) => matCardBody(t, i)).join("")}<p class="mat-note">${esc(MT.credit || "")}</p>`;
   }
   return `
   <div class="topbar">
     <button class="back" data-act="mat-back" aria-label="뒤로">‹</button>
     <h2>🖼️ 그림으로 이해하기</h2>
-    <span class="count mono">용접재료 ${MT.topics.length}주제</span>
+    <span class="count mono">30주제 · ${MT.topics.length}장</span>
   </div>
   <p class="hint">${esc(MT.intro || "")}</p>
   ${tabs}
+  ${filt}
   ${inner}`;
 }
 
@@ -1268,7 +1294,7 @@ function openExam(cfg) {
     i: 0, left: cfg.minutes * 60, minutes: cfg.minutes,
     paused: false, done: false, startedAt: Date.now()
   };
-  examExpShown = false; examAuto = false;
+  examExpShown = false;
   view = "exam"; rtab = "wrong"; sheetOpen = false;
   render();
   saveSession();
@@ -1292,14 +1318,21 @@ function updateClock() {
 }
 
 function qCardHTML(q, i, ansSel, mode) {
+  const reveal = examExpShown;
+  const my = ansSel == null ? null : ansSel;
   const opts = q.choices.map((c, k) => {
-    const sel = ansSel === k + 1;
-    const ans = examExpShown && k + 1 === q.ans;
-    return `<button class="opt${sel ? " sel" : ""}${ans ? " ans" : ""}" data-act="pick" data-idx="${k}" aria-pressed="${sel}">
+    const sel = my === k + 1;
+    const isAns = k + 1 === q.ans;
+    const ans = reveal && isAns;
+    const wrongpick = reveal && sel && !isAns;
+    const badge = ans
+      ? `<span class="ansmark" aria-hidden="true">${reveal && my === q.ans ? "정답이에요" : "정답"}</span>`
+      : (wrongpick ? `<span class="ngmark" aria-hidden="true">오답이에요</span>` : "");
+    return `<button class="opt${sel ? " sel" : ""}${ans ? " ans" : ""}${wrongpick ? " wrongpick" : ""}" data-act="pick" data-idx="${k}" aria-pressed="${sel}">
       <span class="bub">${CIRC[k]}</span>
       ${c.t ? `<span class="opt-t">${esc(c.t)}</span>` : `<span class="imgwrap"><img src="${esc(c.img)}" alt="보기 ${CIRC[k]} 그림"></span>`}
       ${c.t && c.img ? `<span class="imgwrap"><img src="${esc(c.img)}" alt=""></span>` : ""}
-      ${k + 1 === q.ans ? `<span class="ansmark" aria-hidden="true">정답</span>` : ""}
+      ${badge}
     </button>`;
   }).join("");
   return `
@@ -1319,12 +1352,14 @@ function solHTML(q) {
   const shown = examExpShown;
   const ansTxt = lblOf(q, q.ans - 1);
   const mine = my == null ? "" : `<span class="my ${my === q.ans ? "ok" : "ng"}">내 선택 ${CIRC[my - 1]} · ${my === q.ans ? "정답" : "오답"}</span>`;
+  const res = my == null ? "" : `<div class="solres ${my === q.ans ? "ok" : "ng"}">${my === q.ans ? "✅ 정답이에요" : `❌ 오답이에요 — 정답은 ${CIRC[q.ans - 1]}번`}</div>`;
   const body = q.exp ? esc(q.exp) : "이 문항은 아직 해설이 없습니다. 아래 버튼으로 AI에게 원리를 물어보세요.";
   return `<div class="solarea" id="solArea">
     <button class="solbtn${shown ? " on" : ""}" type="button" data-act="exam-exp" aria-expanded="${shown}" aria-controls="solBody">
       <span class="ic" aria-hidden="true">📖</span><span class="lbl">${shown ? "정답·해설 숨기기" : "정답·해설 보기"}</span><span class="arw" aria-hidden="true">▼</span>
     </button>
     <div class="solbody" id="solBody"${shown ? "" : " hidden"}>
+      ${res}
       <div class="sol-ans"><span class="k">정답</span><span class="v">${esc(ansTxt)}</span>${mine}</div>
       <div class="sol-exp">${body}</div>
       <button class="aibtn" type="button" data-act="ask-ai" data-qid="${esc(q.id)}" data-my="${my == null ? "" : my}">
@@ -1336,16 +1371,10 @@ function solHTML(q) {
   </div>`;
 }
 
-function refreshSol() {
-  const q = exam && exam.qs[exam.i];
-  if (!q) return;
-  const area = document.getElementById("solArea");
-  if (area) {
-    const wrap = document.createElement("div");
-    wrap.innerHTML = solHTML(q);
-    area.replaceWith(wrap.firstElementChild);
-  }
-  document.querySelectorAll("#opts .opt").forEach((b, idx) => b.classList.toggle("ans", examExpShown && idx + 1 === q.ans));
+function rerenderQ() {
+  if (!exam) return;
+  const area = document.getElementById("qArea");
+  if (area) area.innerHTML = qCardHTML(exam.qs[exam.i], exam.i, exam.ans[exam.i], exam.mode);
 }
 
 function examHTML() {
@@ -1397,10 +1426,8 @@ function syncExam() {
 function pick(k) {
   exam.ans[exam.i] = k + 1;
   saveSession();
-  const opts = document.querySelectorAll("#opts .opt");
-  opts.forEach((b, idx) => { b.classList.toggle("sel", idx === k); b.setAttribute("aria-pressed", String(idx === k)); });
-  if (examAuto) { examExpShown = true; refreshSol(); }
-  else if (examExpShown) refreshSol();
+  if (examAuto) examExpShown = true;
+  rerenderQ();
   if (sheetOpen) drawSheet();
 }
 function go(i) {
@@ -1881,15 +1908,18 @@ function act(a, el) {
       matTab = "cards";
       matReturn = el.dataset.from || "home";
       matZoom = -1;
+      const mi = el.dataset.i == null ? -1 : Number(el.dataset.i);
+      matFilter = "all";
+      if (mi >= 0 && MT.topics[mi]) matFilter = MT.topics[mi].g || "all";
       view = "materials";
       window.scrollTo(0, 0);
       render();
-      const mi = el.dataset.i == null ? -1 : Number(el.dataset.i);
       if (mi >= 0) setTimeout(() => { const c = document.getElementById("mat-" + mi); if (c) c.scrollIntoView({ block: "start" }); }, 30);
       break;
     }
     case "mat-back": matZoom = -1; view = matReturn || "home"; render(); break;
     case "mat-tab": matTab = el.dataset.tab === "quiz" ? "quiz" : "cards"; render(); window.scrollTo(0, 0); break;
+    case "mat-filter": matFilter = el.dataset.g || "all"; render(); window.scrollTo(0, 0); break;
     case "mat-jump": {
       const c = document.getElementById("mat-" + Number(el.dataset.i));
       if (c) c.scrollIntoView({ block: "start" });
@@ -1918,21 +1948,21 @@ function act(a, el) {
     }
     case "ox-retry": {
       let k = 0;
-      Object.keys(oxAns).forEach(id => {
-        const x = (MT.quiz || []).find(q => q.n === Number(id));
-        if (x && oxAns[id] !== x.a) { delete oxAns[id]; k++; }
+      matQuiz(matFilter).forEach(x => {
+        if (oxAns[x.n] != null && oxAns[x.n] !== x.a) { delete oxAns[x.n]; k++; }
       });
       if (!k) { toast("틀린 문제가 없습니다"); break; }
       render();
       toast(`틀린 ${k}문제를 다시 풀 수 있게 했습니다`);
       break;
     }
-    case "ox-reset": oxAns = {}; render(); break;
-    case "exam-exp": examExpShown = !examExpShown; refreshSol(); break;
+    case "ox-reset": matQuiz(matFilter).forEach(x => delete oxAns[x.n]); render(); break;
+    case "exam-exp": examExpShown = !examExpShown; rerenderQ(); break;
     case "exam-auto": {
       examAuto = !examAuto;
+      write(K.auto, examAuto);
       if (examAuto && exam && exam.ans[exam.i] != null) examExpShown = true;
-      refreshSol();
+      rerenderQ();
       break;
     }
     case "start-round": askRound(Number(el.dataset.round)); break;
